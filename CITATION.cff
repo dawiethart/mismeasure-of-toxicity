@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this repository or the ToxTrace data, please cite the paper given under preferred-citation."
+title: "ToxTrace: converters, census aggregates and supplementary material"
+type: software
+authors:
+  - family-names: "Hartmann"
+    given-names: "David"
+    affiliation: "TU Berlin; Weizenbaum Institute for the Networked Society"
+    email: "d.hartmann@tu-berlin.de"
+  - family-names: "Luther"
+    given-names: "Anna Ricarda"
+    affiliation: "University of Bremen; ifib"
+  - family-names: "Seiling"
+    given-names: "LK"
+    affiliation: "Weizenbaum Institute for the Networked Society"
+  - family-names: "Staufer"
+    given-names: "Dimitri"
+    affiliation: "TU Berlin"
+  - family-names: "Tonneau"
+    given-names: "Manuel"
+    affiliation: "University of Oxford"
+  - family-names: "Batzner"
+    given-names: "Jan"
+    affiliation: "Weizenbaum Institute for the Networked Society; Technical University of Munich"
+repository-code: "https://github.com/dawiethart/mismeasure-of-toxicity"
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: unpublished
+  title: "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated"
+  authors:
+    - family-names: "Hartmann"
+      given-names: "David"
+      affiliation: "TU Berlin; Weizenbaum Institute for the Networked Society"
+      email: "d.hartmann@tu-berlin.de"
+    - family-names: "Luther"
+      given-names: "Anna Ricarda"
+      affiliation: "University of Bremen; ifib"
+    - family-names: "Seiling"
+      given-names: "LK"
+      affiliation: "Weizenbaum Institute for the Networked Society"
+    - family-names: "Staufer"
+      given-names: "Dimitri"
+      affiliation: "TU Berlin"
+    - family-names: "Tonneau"
+      given-names: "Manuel"
+      affiliation: "University of Oxford"
+    - family-names: "Batzner"
+      given-names: "Jan"
+      affiliation: "Weizenbaum Institute for the Networked Society; Technical University of Munich"
+  year: 2026
+  notes: "Preprint"

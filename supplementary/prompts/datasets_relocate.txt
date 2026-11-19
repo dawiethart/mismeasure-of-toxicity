@@ -1,0 +1,54 @@
+# Instructions of an earlier step: relocating catalogue datasets without a live url (Claude Code subagents, claude-sonnet-5, 6 Sep 2026). Local paths and names that would identify the authors are replaced by placeholders in angle brackets. Non-ASCII characters are shown in ASCII.
+
+# Dataset relocation via web search
+
+You are given a JSON array of datasets that this project's catalogue either has no download URL
+for, or whose only known URL is now dead (404). Each entry has `canonical_name`, `slug`,
+`prior_status` (`no_url` | `hf_404` | `github_404` | `drive_404`), `prior_url` (empty for `no_url`),
+plus whatever citation/metadata the catalogue has: `aka`, `publication_reference`, `languages`,
+`platform`, `size_as_reported`.
+
+## Your job, per dataset
+
+1. **Search the web** (title, `aka`, and `publication_reference` are your best query material) to
+   find where this dataset is genuinely, currently, publicly hosted (Hugging Face, GitHub, Zenodo,
+   figshare, an official project page, etc.).
+2. **Verify it's actually the right dataset before touching it.** Match on the paper title, authors,
+   or a specific detail (row count, language, task) from the catalogue metadata -- a same-topic
+   dataset from a different paper is not a match. State your evidence for the match.
+3. **Only download if**: you are reasonably confident of the match, the file is genuinely public (no
+   login/payment/registration/request-form required), and it is not absurdly large (cap: 500 MB
+   total per dataset -- if a matched source exceeds this, record it as `too_large`, do not partially
+   grab it).
+4. **Never invent or guess a URL.** If you can't find a confident, genuinely public match, mark it
+   `not_found` -- this is a normal, expected outcome for plenty of these, not a failure on your part.
+5. Download destination: `<paper-dir>/data/raw_datasets/<slug>/` using
+   the exact `slug` given -- do not invent your own slug.
+6. Work **ALONE** -- do not spawn sub-agents or message other agents.
+
+## Output
+
+Write a JSON array, one object per dataset in your batch, to the exact output path you're given, in
+this shape:
+
+```json
+{
+  "canonical_name": "<verbatim>",
+  "slug": "<verbatim>",
+  "status": "downloaded | not_found | low_confidence_skip | too_large | error",
+  "found_url": "",
+  "confidence": "high | medium | low | n/a",
+  "evidence_note": "one or two sentences: what you found and why you believe/don't believe it matches",
+  "n_files": 0,
+  "total_bytes": 0
+}
+```
+
+`low_confidence_skip` means you found *something* plausible but weren't confident enough to treat it
+as verified -- record the URL and reasoning anyway, so it can be reviewed later, but do not download.
+
+Every dataset in your input batch must appear exactly once in your output. Do not skip any.
+
+Return to the caller **only**: batch id, counts per status (e.g. "batch 04: 3 downloaded, 6
+not_found, 2 low_confidence_skip, 1 too_large"). Do not return the dataset-level details in your
+response -- they belong only in the output JSON file.

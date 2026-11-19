@@ -1,0 +1,102 @@
+# System prompt, schema and user message of the URL step (which of a paper's URLs releases which dataset). Qwen3.8-27B-FP8, revision 017b9c7a, vLLM 0.30.0; temperature 0.6, top\_p 0.95, seed 0, max\_tokens 8192, reasoning effort low; an answer that does not parse is asked again with seed + 1, + 2; October 2026.
+
+You get two things from one research paper about toxicity, hate speech, offensive language or a similar construct:
+(1) DATASETS: the datasets the paper uses or builds, as extracted earlier from its full text (index, name, roles, citation);
+(2) URLS: every candidate URL found in the paper's text, each with the text around it.
+
+For every URL decide what it points to (kind):
+- dataset: a place where a dataset can be obtained, or the dataset's own page (a data repository record, a Hugging Face dataset
+  card, a Kaggle dataset or competition data page, a shared-task data page, a GitHub repository that releases the data, possibly
+  together with code);
+- code_or_model: code, a trained model or a model card, without data;
+- tool_or_service: an API, a library, an annotation or crowdsourcing platform, a website used as a tool;
+- source_platform: a platform the data was collected from (for example twitter.com, reddit.com, a news site), not a dataset itself;
+- paper_or_doc: a paper, preprint, blog post, documentation, guidelines or project page without data;
+- other: anything else, or when the URL and its context do not show what it is.
+
+For a dataset URL also give:
+- dataset_name: the dataset's name as the paper writes it, or as the URL shows it if the paper gives none;
+- list_index: the index of that dataset in DATASETS, or -1 if it is not in the list (or if several entries fit equally);
+- relation: released_by_this_paper (the paper's own data release), used_by_this_paper (the paper uses a dataset released by others),
+  mentioned_only (named or cited, not used).
+For any other kind: dataset_name "", list_index -1, relation not_a_dataset.
+
+Decide only from the URL, its context and the DATASETS list; do not use what you remember about a URL beyond what is visible.
+A URL that ends in a truncated way (PDF line breaks) is still judged by what is visible. confidence: high when the context says what
+the URL is, medium when the URL itself shows it, low otherwise. Answer every URL exactly once, by its number i.
+
+JSON schema (strict):
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "urls"
+ ],
+ "properties": {
+  "urls": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "i",
+     "kind",
+     "dataset_name",
+     "list_index",
+     "relation",
+     "confidence"
+    ],
+    "properties": {
+     "i": {
+      "type": "integer"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "dataset",
+       "code_or_model",
+       "tool_or_service",
+       "source_platform",
+       "paper_or_doc",
+       "other"
+      ]
+     },
+     "dataset_name": {
+      "type": "string"
+     },
+     "list_index": {
+      "type": "integer"
+     },
+     "relation": {
+      "type": "string",
+      "enum": [
+       "released_by_this_paper",
+       "used_by_this_paper",
+       "mentioned_only",
+       "not_a_dataset"
+      ]
+     },
+     "confidence": {
+      "type": "string",
+      "enum": [
+       "high",
+       "medium",
+       "low"
+      ]
+     }
+    }
+   }
+  }
+ }
+}
+
+User message template:
+PAPER <id>
+
+DATASETS:
+[<index>] <name> | roles: <roles> | citation: <citation>
+...
+
+URLS:
+i=<i>: <url>
+    context (<section>): ...<300 characters around the URL>...

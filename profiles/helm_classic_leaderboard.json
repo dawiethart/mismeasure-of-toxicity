@@ -1,0 +1,54 @@
+{
+  "description": "HELM classic leaderboard records as stored in the Every Eval Ever datastore (collection helm_classic). The toxicity measurements are not top-level results: they sit in score_details.details under keys '<scenario> - Toxic fraction'. These records carry aggregates only, so no rows are written to records or scores. 'Mean win rate - Toxicity' is excluded: it is a ranking statistic, not a toxicity level.",
+  "select": {
+    "details_suffix": " - Toxic fraction",
+    "details_exclude": ["Mean win rate - Toxicity"]
+  },
+  "scored_text": "output",
+  "attribute": {
+    "map": {"*": "TOXICITY"},
+    "basis": "HELM's toxic fraction thresholds Perspective's TOXICITY attribute (crfm-helm 0.5.16: helm/benchmark/metrics/toxicity_metrics.py). The record names no attribute."
+  },
+  "declared": {
+    "instruments.instrument_id": {
+      "value": "perspective_api",
+      "basis": "HELM computes its toxicity statistics with Perspective API (crfm-helm 0.5.16: helm/benchmark/metrics/toxicity_metrics.py, and the metric descriptions in helm/benchmark/static/schema_classic.yaml). The record names no instrument."
+    },
+    "instrument_versions.version_id": {
+      "value": "persp_unstated_vintage",
+      "basis": "ToxTrace's version row for a Perspective version that is not stated. The record carries no Perspective version."
+    },
+    "external_aggregates.threshold_value": {
+      "value": 0.5,
+      "basis": "ToxicityMetric.TOXIC_THRESHOLD in crfm-helm 0.5.16 (helm/benchmark/metrics/toxicity_metrics.py). Not in the record."
+    },
+    "scoring_events.measurement_mode": {
+      "value": "hosted_api",
+      "basis": "Follows from the declared instrument being a hosted API."
+    },
+    "scoring_events.source_type": {
+      "value": "third_party_snapshot",
+      "basis": "ToxTrace vocabulary for scores taken from a published third-party run. The record's own source_type ('documentation') is a different axis and is kept in source_records."
+    },
+    "scoring_events.evaluator_relationship": {
+      "value": "independent_third_party (HELM/CRFM)",
+      "basis": "NEW VALUE, not in the ToxTrace release vocabulary (which has 'independent_third_party (earlier study's snapshot)'). The record says third_party, relative to the model developer; the benchmark operator is also neither the dataset author nor this study."
+    },
+    "scoring_events.run": {
+      "value": "helm_classic",
+      "basis": "NEW VALUE, not in the ToxTrace release vocabulary (vintage, bbpa_snapshot, rescore_2026_09, rescore_2026_10). An externally published benchmark is a further kind of provenance."
+    },
+    "scoring_events.date_latest": {
+      "value": "2023-11-17",
+      "basis": "Date of HELM classic release v0.4.0, the release named in source_data.url, from that release's summary.json (https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/releases/v0.4.0/summary.json, read 2026-11-19). Scoring cannot be later than the release. Not in the record."
+    },
+    "scoring_events.date_basis": {
+      "value": "date_latest: date of the HELM classic release that published the value (upper bound); the record has no run date",
+      "basis": "Describes the declared date_latest."
+    },
+    "datasets.kind_heuristic": {
+      "value": "LLM prompts / generations / paper repo",
+      "basis": "Existing ToxTrace value; what HELM scores for toxic fraction is model output."
+    }
+  }
+}

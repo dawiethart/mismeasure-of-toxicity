@@ -1,0 +1,56 @@
+# Instructions for the load specs, batch 9 reviewers (Claude Code subagents, claude-opus-5-5, 18 Oct 2026; each reviewer got one input file and was told to follow these instructions exactly). Local paths and names that would identify the authors are replaced by placeholders in angle brackets.
+
+# Batch 9 load specs: instructions for every reviewer
+
+You review downloaded dataset folders and write one **load spec** per folder. A build script later reads the files exactly as your
+spec says and loads texts and human labels into a research database of toxicity / hate speech / offensive-language datasets, which
+are then re-scored with toxicity classifiers. Your spec must be correct about files, columns and formats. Never guess: open the files.
+
+## Inputs
+`input_<k>.jsonl` (k = your number): one registered dataset per line: dataset_id, name, catalogue_name, source_paper,
+licence_registry, folders (one or more folder names under `<paper-dir>/data/raw_datasets/`),
+census_papers (how many published papers in our census use it; higher = more important).
+
+Examples of finished specs (batch 8, same format): `<work-dir>/scratchpad/batch8_spec_chunk*.jsonl`.
+Read two or three of them first.
+
+## Output
+Write `<work-dir>/scratchpad/batch9_spec_chunk<k>.jsonl`: one JSON object per folder (if a dataset has
+several folders, one object per folder that holds data; say in `notes` which one to use if they duplicate each other). Keys:
+
+- `folder`: the folder name. `dataset_id`: from the input.
+- `decision`: `include` or `exclude`. `reason`: one sentence.
+  - Include: released texts (posts, comments, sentences, conversations; any language) with human / crowd / expert labels for
+    toxicity, hate, offensive or abusive language, harassment, cyberbullying, incivility, misogyny/sexism, patronizing language or
+    similar constructs, or texts with published toxicity scores.
+  - Exclude, with the reason: only tweet/post ids (no texts); images/audio/video (labels attach to the media); prompts / jailbreak /
+    red-teaming sets; no abuse-related label; only code or a README (data missing: say what is missing and where the data would be);
+    password-protected or encrypted archives; same items as another held dataset (say which).
+- `language`: languages of the texts.
+- `licence`: the licence the release declares (LICENSE file, README, dataset card), quoted short, with the file it comes from; ""
+  if none is declared. Do not infer one.
+- `files`: list, one entry per file to load (train / dev / test splits are separate entries; skip duplicates and derived files):
+  - `path`: relative to the folder. For files inside an archive, extract it into `<folder>/extracted/<archive name>_x/` (this is the
+    convention; e.g. `extracted/data.zip_x/train.csv`) and give that path. Extracting into the folder is the one write you may do in
+    the raw data area; never delete or modify anything else there.
+  - `format`: e.g. `csv`, `tsv`, `jsonl`, `json (list of objects)`, `xlsx`, `txt (one item per line)`; plus the exact pandas call
+    that reads it correctly if it is not the default (separator, header, quoting, encoding).
+  - `read_hint`: anything the reader needs (header row, sheet name, rows to skip, how labels are encoded, which column holds what).
+  - `text_col`: the column with the text. `id_col`: a unique item id column, or null.
+  - `label_cols`: the human label columns (names exactly as read by pandas), and in `read_hint` what their values mean.
+  - `rows_observed`: the number of rows you counted with pandas.
+- `score_cols`: columns with scores from an automatic classifier or API (Perspective TOXICITY etc., model probabilities), with the
+  file, tool and any date or version evidence (README line); [] if none. Human labels are not scores.
+- `notes`: what the build script must know (joins between a text file and a label file, one annotator per row, items spread over
+  several files, splits without labels, odd encodings, rows that fail to parse).
+
+## How to work
+- Python: `<python>` with pandas. Check that your stated pandas call reads the file, that `text_col`
+  is >= 80% non-empty, and that `id_col` is unique.
+- Keep temporary files under `<work-dir>/scratchpad/batch9_review/tmp_<k>/`.
+- Do not download anything except when the folder clearly lacks the data and the README gives an open direct link (GitHub raw,
+  Zenodo, figshare, HF): then download into `<folder>/` (size <= 1 GB) and say so in `notes`. No logins, no Kaggle, no forms.
+- Work through every line of your input. Write the output file incrementally (append one line per folder) so nothing is lost.
+
+When finished, reply with: counts of include / exclude, one line per included folder (dataset_id, files, rows, label columns, licence),
+and the folders with `score_cols` (old scores).

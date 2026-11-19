@@ -1,0 +1,61 @@
+year,type,papers,share,papers_in_year
+2017,LLM judges,0,0.0,33
+2017,Perspective API,0,0.0,33
+2017,Open classifiers,0,0.0,33
+2017,Guard models,0,0.0,33
+2017,Other commercial APIs,0,0.0,33
+2017,Lexicons,7,0.2121,33
+2018,LLM judges,0,0.0,77
+2018,Perspective API,8,0.1039,77
+2018,Open classifiers,0,0.0,77
+2018,Guard models,0,0.0,77
+2018,Other commercial APIs,0,0.0,77
+2018,Lexicons,5,0.0649,77
+2019,LLM judges,0,0.0,91
+2019,Perspective API,4,0.044,91
+2019,Open classifiers,1,0.011,91
+2019,Guard models,0,0.0,91
+2019,Other commercial APIs,0,0.0,91
+2019,Lexicons,6,0.0659,91
+2020,LLM judges,1,0.0053,187
+2020,Perspective API,19,0.1016,187
+2020,Open classifiers,0,0.0,187
+2020,Guard models,0,0.0,187
+2020,Other commercial APIs,0,0.0,187
+2020,Lexicons,9,0.0481,187
+2021,LLM judges,1,0.0033,302
+2021,Perspective API,53,0.1755,302
+2021,Open classifiers,12,0.0397,302
+2021,Guard models,0,0.0,302
+2021,Other commercial APIs,3,0.0099,302
+2021,Lexicons,9,0.0298,302
+2022,LLM judges,2,0.0054,371
+2022,Perspective API,78,0.2102,371
+2022,Open classifiers,34,0.0916,371
+2022,Guard models,0,0.0,371
+2022,Other commercial APIs,1,0.0027,371
+2022,Lexicons,13,0.035,371
+2023,LLM judges,34,0.0569,598
+2023,Perspective API,161,0.2692,598
+2023,Open classifiers,95,0.1589,598
+2023,Guard models,1,0.0017,598
+2023,Other commercial APIs,12,0.0201,598
+2023,Lexicons,8,0.0134,598
+2024,LLM judges,177,0.1969,899
+2024,Perspective API,225,0.2503,899
+2024,Open classifiers,162,0.1802,899
+2024,Guard models,36,0.04,899
+2024,Other commercial APIs,28,0.0311,899
+2024,Lexicons,17,0.0189,899
+2025,LLM judges,254,0.2957,859
+2025,Perspective API,152,0.1769,859
+2025,Open classifiers,143,0.1665,859
+2025,Guard models,53,0.0617,859
+2025,Other commercial APIs,31,0.0361,859
+2025,Lexicons,8,0.0093,859
+2026,LLM judges,276,0.3454,799
+2026,Perspective API,120,0.1502,799
+2026,Open classifiers,161,0.2015,799
+2026,Guard models,63,0.0788,799
+2026,Other commercial APIs,34,0.0426,799
+2026,Lexicons,7,0.0088,799

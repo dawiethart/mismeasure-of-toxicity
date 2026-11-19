@@ -1,0 +1,75 @@
+# Instructions for the triage of census dataset names (tail bucket) reviewers (Claude Code subagents, claude-opus-5-5, 2 Oct 2026; each reviewer got one input file and was told to follow these instructions exactly). Local paths and names that would identify the authors are replaced by placeholders in angle brackets.
+
+# Dataset triage, tail bucket: instructions for every reviewer
+
+Goal: for each dataset name in your input file, fill the user's triage columns. The user's team has filled 50 rows by hand. `worked_examples.csv` in this folder shows how they did it; match that style.
+
+## What a row is
+The input has one line per dataset name, as it was mentioned in published papers that used a toxicity or hate-speech instrument. Each line also carries everything we already know locally:
+- `census_tier`: our earlier census decision.
+  - A, B, A-alias, C-accepted, M-manual: linked to a known dataset.
+  - S-link: linked during the URL sweep.
+  - S-new: a new dataset whose public release was located.
+  - N-identified: identified, but no public release located.
+  - C-rejected: not a dataset, or rejected (for example a participant sample, a platform name, or a combination of datasets).
+  - X-out-of-scope: images or audio, prompt sets, non-abuse tasks.
+  - C-open: undecided.
+- `census_targets`, `sweep_decisions` (with notes), `catalogue_entries` (with verified source URLs).
+- `our_holdings`: if we already hold it, its registry entity, where it is (in_tables / raw_only) and the raw folder under `<paper-dir>/data/raw_datasets/<folder>`.
+- `origin_paper_candidates`: title search hits, often but not always the paper that introduced the dataset.
+
+## Output: one JSON object per input line
+Write to `output_<k>.jsonl` (k = your input number). Keys:
+
+- `name`: exactly as in the input.
+- `status`, one of:
+  - `done`: a public release was found and checked.
+  - `norelease`: there is genuinely no public data.
+  - `request`: available on request or behind a form.
+  - `duplicate`: this name is the same dataset as another one; put which one in `duplicate_of`.
+  - `skipped`: this is not a dataset, or you couldn't decide after a reasonable look. Start `notes` with `NOT A DATASET:` or `UNDECIDED:`.
+- `paper_url`, `paper_title`: the paper that introduced the dataset, if identifiable (DOI, ACL Anthology or arXiv URL). Leave empty if unsure.
+- `paper_type`: leave empty.
+- `data_url`: the release page or file (GitHub repo, Hugging Face dataset, Zenodo / OSF / Mendeley / figshare record, official download). It must be the dataset's OWN release, not a third-party copy, unless no official one exists; in that case say so in `notes`.
+- `data_url_check`: `ok` (you opened it and the data is there), `bad` (dead or wrong), or `unknown` (couldn't verify).
+- `no_download_reason`: `not_found`, `on_request`, `dead_link`, `gated` (needs login or acceptance), `ids_only`, or empty.
+- `contains`: `texts`, `ids` (tweet or post ids only, text must be rehydrated), or `unclear`.
+- `licence`: as declared by the source, for example "CC BY 4.0", "MIT", or empty if none is declared.
+- `n_rows`: integer, the number of items in the release, if you can see it (file listing, dataset card, README). Empty otherwise.
+- `id_column`: the item id column name, if visible.
+- `old_scores`: `yes` / `no` / `unclear`. Does the release ship scores from an automatic classifier or API? Examples: Perspective attributes like TOXICITY, OpenAI moderation, Detoxify, model probabilities. Human annotations do not count.
+  - If `yes`: fill `old_scores_tool` (e.g. Perspective API, OpenAI Moderation, Detoxify, Other: <name>), `old_scores_file`, `old_scores_column`, and `old_scores_evidence`. The evidence is a quoted README, code or paper line plus its source, and a date if stated.
+- `duplicate_of`: the other dataset's name, if this is a re-release, subset or alias.
+- `notes`: short and concrete. Say what you checked, plus anything the user should know (e.g. "test split only", "labels are LLM-generated", "same as X").
+- `evidence_urls`: list of URLs you actually opened.
+- `confidence`: `high` / `medium` / `low`.
+
+## Reference
+`agent_bucket_results_for_reference.csv` (this folder) has the results for the 368 'agent'-bucket names reviewed earlier (name, status, data_url, duplicate_of). Use it to resolve duplicates and aliases quickly instead of re-researching.
+Many tail rows are S-link / S-new with a verified source in `catalogue_entries`: for these, confirm the URL still works and fill the other columns. Don't re-search the web for them.
+
+## How to work
+1. **Local evidence first.**
+   - **C-rejected rows:** the sweep notes usually say why. Confirm quickly and mark `skipped` with `NOT A DATASET: <reason>`. Don't spend web time on them unless the reason looks wrong.
+   - **Held rows (`our_holdings` says in_tables or raw_only):** inspect the local folder to fill contains / n_rows / id_column / licence / old_scores. Read files with `<python>` and pandas.
+   - **S-new / catalogue entries with a source_url:** verify that URL.
+2. **Web next.**
+   - Prefer HTTP checks and APIs:
+     - `curl -sI` / `curl -sL`;
+     - `git ls-remote <repo>`;
+     - a blob-less clone (`git clone --depth 1 --filter=blob:none --no-checkout <repo> <tmp>` then `git -C <tmp> ls-tree -r --name-only HEAD`) to list files;
+     - the Hugging Face API `https://huggingface.co/api/datasets/<id>`;
+     - the Zenodo API `https://zenodo.org/api/records/<id>`.
+   - The GitHub REST API is rate-limited, so avoid it.
+   - WebSearch / WebFetch are fine for finding the paper or release.
+   - Do not download files larger than about 30 MB.
+   - Put any temporary downloads under `<session-dir>`.
+3. **Never guess.** A wrong "done" costs more than an honest "skipped". The pitfalls the user's team hit:
+   - links that only appear in the same paper as the name (e.g. OLID wrongly matched to Davidson's repo);
+   - user names that only resemble the author's.
+4. **Read-only on project data.** Never modify anything under `<project-dir>/` and never delete files there. Write only your output file and files in your tmp folder.
+
+When finished, reply with:
+- counts per status;
+- the rows with `old_scores` = yes (one line each);
+- `done` rows with `contains` = texts that we don't hold yet, i.e. new download candidates (name + data_url).

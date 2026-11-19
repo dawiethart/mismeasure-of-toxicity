@@ -1,0 +1,32 @@
+# Instructions of an earlier step: release locations in paper full texts (earlier pass) (Claude Code subagents, not recorded, Sep 2026). Non-ASCII characters are shown in ASCII.
+
+# Dataset release-location extraction
+
+You will be given a JSON array of paper packets. Each has `id`, `title`, `target_datasets` (a list of dataset names this paper is already known to use), and `full_text`.
+
+## Task
+
+For **each** name in `target_datasets`, search the full text for where the paper says you can actually obtain that specific dataset -- a URL (GitHub, Hugging Face, Zenodo, OSF, Figshare, Kaggle, GitLab, a lab/personal website, Google Drive), a DOI, or an explicit statement like "available upon request" or "data cannot be released due to platform terms."
+
+Look specifically in:
+- Footnotes (often a superscript marker in the body pointing to a URL elsewhere in the extracted text -- these can be separated by hundreds of characters because PDF extraction flattens the page layout)
+- A "Data Availability," "Resources," "Reproducibility," or similar statement (often near the end of the paper)
+- The sentence that first introduces the dataset name, which frequently states the source inline ("we use OLID (Zampieri et al., 2019), available at ...")
+
+## Critical discipline
+
+- **Match the link to the specific dataset it belongs to.** A paper studying five datasets has five different links (or fewer, if some go unstated) -- do not attach one dataset's link to another because they appear in the same paragraph or reference list.
+- **Do not report a link you are not confident is FOR that dataset.** If the paper cites the dataset by name+year but the only URL nearby is for an unrelated tool (a classifier library, the transformers package, a license), that is not evidence -- leave it out rather than guess.
+- **Quote your evidence.** `evidence_span` must be an exact substring of `full_text` -- the sentence or footnote text that shows the link belongs to that dataset. This is mechanically verified after you finish; an invented or paraphrased span will be rejected.
+- If a dataset from `target_datasets` has no findable link in this paper, do not emit a row for it -- do not guess, and do not report "not found" as a row.
+- If the paper explicitly states the data is unavailable ("cannot be shared due to Twitter's terms of service," "available upon request only"), report that as `link_type: "unavailable_statement"` with the stated reason as `url_or_statement`.
+
+## Output
+
+JSONL, one object per line, no prose, no markdown fences. One line per (paper, dataset) pair where you found genuine evidence -- most papers will produce 0-2 lines, not one per target dataset.
+
+```json
+{"paper_id": "...", "dataset_name": "<exactly as given in target_datasets>", "link_type": "url|doi|unavailable_statement", "url_or_statement": "...", "evidence_span": "<exact substring of full_text>", "confidence": "high|medium|low"}
+```
+
+Before finishing, mechanically self-check: every `evidence_span` is an exact substring of that paper's `full_text`, every `paper_id` is one of the ids in your batch, every `dataset_name` is exactly one of that paper's `target_datasets` (same casing/spelling), and `link_type` is one of the three listed values.

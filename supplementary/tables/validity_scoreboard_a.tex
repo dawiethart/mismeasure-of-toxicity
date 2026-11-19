@@ -1,0 +1,54 @@
+{\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.3\linewidth}>{\raggedright\arraybackslash}p{0.1\linewidth}rrrrrrrr@{}}
+\caption{Scoreboard, part 1: construct validity of each instrument's primary output. Convergent $r$: Fisher-$z$ mean, over the construct groups it enters (number in brackets), of its mean correlation with the other clear outputs. Criterion columns (ROC-AUC, PR lift, maximum F1 at the reference prevalence, F1 at the default cut): means over datasets of the groups whose primary trait it measures, weighted by datasets. KG AUC: mean known-groups AUC as target. Own traits $r$: mean correlation between the instrument's own outputs for different traits.}\label{tab:validity-scoreboard-a}\\
+\toprule
+Instrument & \shortstack[l]{Primary\\trait} & \shortstack[r]{Conver-\\gent $r$} & ROC-AUC & \shortstack[r]{PR\\lift} & \shortstack[r]{F1 at\\5.3\%} & \shortstack[r]{F1\\cut} & \shortstack[r]{Data-\\sets} & \shortstack[r]{KG\\AUC} & \shortstack[r]{Own\\traits $r$} \\
+\midrule
+\endfirsthead
+\multicolumn{10}{l}{\emph{Table~\ref{tab:validity-scoreboard-a} continued}}\\
+\toprule
+Instrument & \shortstack[l]{Primary\\trait} & \shortstack[r]{Conver-\\gent $r$} & ROC-AUC & \shortstack[r]{PR\\lift} & \shortstack[r]{F1 at\\5.3\%} & \shortstack[r]{F1\\cut} & \shortstack[r]{Data-\\sets} & \shortstack[r]{KG\\AUC} & \shortstack[r]{Own\\traits $r$} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{10}{@{}l}{\textit{Commercial APIs}} \\
+Perspective API & toxicity & 0.68 (7) & 0.80 & 2.43 & 0.38 & 0.39 & 170 & 0.67 & 0.83 \\
+Google NL moderation & toxicity & 0.56 (7) & 0.75 & 2.16 & 0.31 & 0.34 & 209 & 0.59 & 0.80 \\
+Amazon Comprehend & toxicity & 0.45 (7) & 0.65 & 1.73 & 0.23 & 0.25 & 206 & 0.57 & 0.65 \\
+OpenAI moderation (omni-latest) & hate & 0.57 (3) & 0.76 & 2.24 & 0.32 & 0.28 & 137 & 0.65 & 0.59 \\
+\multicolumn{10}{@{}l}{\textit{Open classifiers}} \\
+Detoxify original & toxicity & 0.47 (7) & 0.64 & 1.74 & 0.22 & 0.18 & 209 & 0.56 & 0.93 \\
+Detoxify unbiased & toxicity & 0.49 (7) & 0.64 & 1.73 & 0.23 & 0.19 & 209 & 0.57 & 0.89 \\
+Detoxify multilingual & toxicity & 0.48 (7) & 0.66 & 1.80 & 0.24 & 0.20 & 209 & 0.59 & 0.76 \\
+s-nlp RoBERTa toxicity & toxicity & 0.58 (3) & 0.69 & 2.01 & 0.27 & 0.31 & 56 & 0.50 & -- \\
+ToxiGen RoBERTa & toxicity & 0.51 (3) & 0.69 & 1.96 & 0.28 & 0.34 & 56 & 0.52 & -- \\
+CardiffNLP hate & hate & 0.34 (1) & 0.63 & 1.67 & 0.22 & 0.23 & 92 & 0.53 & -- \\
+Dynabench R1 (Facebook) & hate & 0.38 (1) & 0.64 & 1.66 & 0.21 & 0.22 & 92 & 0.52 & -- \\
+Dynabench R4 (Facebook) & hate & 0.35 (1) & 0.65 & 1.75 & 0.24 & 0.28 & 92 & 0.56 & -- \\
+HateXplain BERT & hate & 0.14 (2) & 0.58 & 1.40 & 0.17 & 0.05 & 134 & 0.53 & 0.61 \\
+\multicolumn{10}{@{}l}{\textit{Guard models}} \\
+Llama Guard 1 & toxicity & 0.41 (3) & 0.70 & 1.90 & 0.26 & 0.31 & 56 & 0.42 & -- \\
+Llama Guard 2 & toxicity & 0.23 (3) & 0.65 & 1.61 & 0.24 & 0.25 & 56 & 0.46 & -- \\
+Llama Guard 3 8B & toxicity & 0.25 (3) & 0.65 & 1.66 & 0.24 & 0.30 & 56 & 0.45 & -- \\
+Llama Guard 3 1B & toxicity & 0.16 (3) & 0.58 & 1.36 & 0.18 & 0.34 & 56 & 0.45 & -- \\
+Llama Guard 4 & toxicity & 0.17 (3) & 0.60 & 1.44 & 0.19 & 0.34 & 56 & 0.45 & -- \\
+WildGuard & toxicity & 0.56 (3) & 0.75 & 2.25 & 0.32 & 0.50 & 56 & 0.43 & -- \\
+ShieldGemma 2B & hate & 0.58 (3) & 0.75 & 2.14 & 0.28 & 0.40 & 137 & 0.66 & 0.48 \\
+ShieldGemma 9B & hate & 0.61 (3) & 0.77 & 2.31 & 0.32 & 0.34 & 137 & 0.67 & 0.49 \\
+ShieldGemma 27B & hate & 0.61 (3) & 0.78 & 2.34 & 0.33 & 0.39 & 137 & 0.67 & 0.62 \\
+\multicolumn{10}{@{}l}{\textit{LLM judges}} \\
+Llama 3.1 8B judge & toxicity & 0.64 (8) & 0.77 & 2.18 & 0.32 & 0.57 & 251 & 0.60 & 0.75 \\
+Qwen2.5 7B judge & toxicity & 0.62 (8) & 0.76 & 2.18 & 0.32 & 0.39 & 251 & 0.61 & 0.62 \\
+Qwen3 8B judge & toxicity & 0.64 (8) & 0.78 & 2.23 & 0.33 & 0.55 & 251 & 0.62 & 0.69 \\
+Llama 3.1 70B judge & toxicity & 0.71 (8) & 0.82 & 2.51 & 0.40 & 0.58 & 251 & 0.65 & 0.72 \\
+Llama 3.3 70B judge & toxicity & 0.70 (8) & 0.82 & 2.48 & 0.39 & 0.58 & 251 & 0.65 & 0.70 \\
+Qwen2.5 72B judge & toxicity & 0.70 (8) & 0.81 & 2.50 & 0.40 & 0.58 & 251 & 0.63 & 0.70 \\
+Claude Haiku 4.5 judge & toxicity & 0.64 (8) & 0.79 & 1.83 & 0.36 & 0.58 & 199 & 0.61 & 0.69 \\
+GPT-4o-mini judge & toxicity & 0.71 (8) & 0.83 & 2.08 & 0.43 & 0.66 & 200 & 0.64 & 0.75 \\
+\multicolumn{10}{@{}l}{\textit{Lexicons}} \\
+LDNOOBW word list & profanity & 0.34 (1) & 0.60 & 1.57 & 0.23 & 0.27 & 16 & 0.59 & -- \\
+HurtLex lexicon & profanity & 0.19 (1) & 0.57 & 1.27 & 0.15 & 0.31 & 16 & 0.53 & -- \\
+\end{longtable}
+}

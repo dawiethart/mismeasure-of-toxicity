@@ -1,0 +1,21 @@
+# Chat template as applied to the judge prompts: Qwen3 8B, Qwen3.8 27B (FP8) (Qwen/Qwen3-8B@b968826d9c; Qwen/Qwen3.8-27B-FP8@017b9c7af6). \{user message\} is one of the prompts with the text filled in; the model answers after the last line. Template options: \{"enable\_thinking": false\}. Rendered from the pinned tokenizer files with transformers 5.18.0; the runs passed the same template's token ids to vLLM.
+
+### without a system message (the three prompts)
+<|im_start|>user
+{user message}<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+
+### with a system message (prompt variants only)
+<|im_start|>system
+{system message}<|im_end|>
+<|im_start|>user
+{user message}<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>

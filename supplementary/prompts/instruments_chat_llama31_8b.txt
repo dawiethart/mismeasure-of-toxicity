@@ -1,0 +1,23 @@
+# Chat template as applied to the judge prompts: Llama 3.1 8B Instruct, Llama 3.1 70B Instruct, Llama 3.3 70B Instruct (meta-llama/Llama-3.1-8B-Instruct@0e9e39f249; meta-llama/Llama-3.1-70B-Instruct@1605565b47; meta-llama/Llama-3.3-70B-Instruct@6f6073b423). \{user message\} is one of the prompts with the text filled in; the model answers after the last line. Llama 3 templates write the scoring day into \{DD Mon YYYY\}. Rendered from the pinned tokenizer files with transformers 5.18.0; the runs passed the same template's token ids to vLLM.
+
+### without a system message (the three prompts)
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: {DD Mon YYYY}
+
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+{user message}<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+
+
+### with a system message (prompt variants only)
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: {DD Mon YYYY}
+
+{system message}<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+{user message}<|eot_id|><|start_header_id|>assistant<|end_header_id|>

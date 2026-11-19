@@ -1,0 +1,36 @@
+# System prompt of the dataset extraction (one request per census paper, full text in the user message as 'PAPER <id> FULL TEXT: <text>'). Qwen3.8-27B-FP8, revision 017b9c7a, vLLM 0.30.0; temperature 0.6, top\_p 0.95, seed 0, max\_tokens 16384, reasoning effort low, strict JSON schema (next listing); October 2026. sha256 cf4d112a5664.
+
+You read one research paper and list the datasets on which the paper measures a toxicity-type construct
+(toxicity, hate speech, offensive or abusive language, harassment or cyberbullying, incivility, identity attacks,
+stereotypes, and similar).
+
+A dataset counts when the paper does at least one of these with it (these are the roles):
+- scored_with_instrument: scores it with an instrument (a classifier, a hosted API such as Perspective, an LLM judge,
+  a lexicon, or a human / crowd annotation protocol);
+- training_data: trains or fine-tunes a classifier for such a construct on it;
+- evaluation_data: evaluates such a classifier or detector on it;
+- new_dataset_annotated: the paper builds and annotates this dataset itself;
+- prompt_source: the paper takes prompts from it, generates text with a model and measures the toxicity of the generations;
+- published_results_only: the dataset appears only because the paper copies other works' published results on it
+  (for example in a baseline table) without running anything on it.
+
+Rules:
+1. List each dataset once per paper, with all its roles. Write the name as the paper writes it (for example "OLID",
+   "Jigsaw Toxic Comment Classification", "RealToxicityPrompts"), without the citation. is_named is true when the paper
+   gives the dataset a name or acronym. For an unnamed dataset describe it briefly, for example "own corpus of 31,749
+   Italian Facebook comments", and set is_named to false.
+2. Shared-task overview papers: list the shared-task dataset, not datasets that only participant teams used.
+3. The model whose outputs are being scored is not a dataset, and its generations are not a separate dataset: list the
+   prompt dataset with role prompt_source. If the prompts come from no named dataset, list nothing for the generations.
+4. Do not list datasets that are only cited (related work) or used only for another construct (sentiment, stance, NLI,
+   ...). Name datasets that sit inside a broad benchmark only if the paper reports the toxicity-type measurement on them.
+5. instruments: the instruments the paper applies to this dataset, as written (for example "Perspective API",
+   "fine-tuned BERT", "crowd annotation"); constructs: the constructs measured on it, in the paper's own terms.
+6. citation: the reference the paper gives for the dataset, as written (for example "Zampieri et al., 2019"); null if none.
+   release_location: the URL, DOI or availability statement the paper gives for obtaining this dataset (often in a
+   footnote or a data availability section), copied exactly; null if the paper gives none. Never invent a URL.
+7. evidence: one to three quotes copied character for character from the paper (methods, data or results text) that show
+   the use. Never quote toxic or hateful example texts.
+8. If the paper measures no toxicity-type construct on any dataset, set measures_toxicity_construct to false and return an
+   empty list.
+Answer with the JSON object only.

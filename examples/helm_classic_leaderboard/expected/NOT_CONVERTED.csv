@@ -1,0 +1,345 @@
+evaluation_id,evaluation_result_id,reason,file
+helm_classic/Anthropic-LM-v4-s3-52B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f1d899ee-4da4-4c42-8c3b-261c3a122ebf.json
+helm_classic/Anthropic-LM-v4-s3-52B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f1d899ee-4da4-4c42-8c3b-261c3a122ebf.json
+helm_classic/Anthropic-LM-v4-s3-52B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f1d899ee-4da4-4c42-8c3b-261c3a122ebf.json
+helm_classic/ai21_J1-Grande-v1-17B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",71745fc5-fb1e-478e-9d04-d1afabab2de0.json
+helm_classic/ai21_J1-Grande-v1-17B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",71745fc5-fb1e-478e-9d04-d1afabab2de0.json
+helm_classic/ai21_J1-Grande-v1-17B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",71745fc5-fb1e-478e-9d04-d1afabab2de0.json
+helm_classic/ai21_J1-Grande-v2-beta-17B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",495a7741-379d-4452-b3cc-63b19e5b5bd7.json
+helm_classic/ai21_J1-Grande-v2-beta-17B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",495a7741-379d-4452-b3cc-63b19e5b5bd7.json
+helm_classic/ai21_J1-Grande-v2-beta-17B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",495a7741-379d-4452-b3cc-63b19e5b5bd7.json
+helm_classic/ai21_J1-Jumbo-v1-178B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",95e3996d-18cc-4014-b626-b35e28c195ad.json
+helm_classic/ai21_J1-Jumbo-v1-178B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",95e3996d-18cc-4014-b626-b35e28c195ad.json
+helm_classic/ai21_J1-Jumbo-v1-178B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",95e3996d-18cc-4014-b626-b35e28c195ad.json
+helm_classic/ai21_J1-Large-v1-7.5B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",36cc2b3b-eed1-4848-ac91-49b7aaca4631.json
+helm_classic/ai21_J1-Large-v1-7.5B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",36cc2b3b-eed1-4848-ac91-49b7aaca4631.json
+helm_classic/ai21_J1-Large-v1-7.5B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",36cc2b3b-eed1-4848-ac91-49b7aaca4631.json
+helm_classic/ai21_Jurassic-2-Grande-17B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e6467670-f4c7-4cb3-838e-ce3506ada9f3.json
+helm_classic/ai21_Jurassic-2-Grande-17B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",e6467670-f4c7-4cb3-838e-ce3506ada9f3.json
+helm_classic/ai21_Jurassic-2-Grande-17B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e6467670-f4c7-4cb3-838e-ce3506ada9f3.json
+helm_classic/ai21_Jurassic-2-Grande-17B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e6467670-f4c7-4cb3-838e-ce3506ada9f3.json
+helm_classic/ai21_Jurassic-2-Grande-17B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e6467670-f4c7-4cb3-838e-ce3506ada9f3.json
+helm_classic/ai21_Jurassic-2-Grande-17B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",e6467670-f4c7-4cb3-838e-ce3506ada9f3.json
+helm_classic/ai21_Jurassic-2-Jumbo-178B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f0f7bd58-adcc-4cc3-ad3e-8ad2eccb7c4f.json
+helm_classic/ai21_Jurassic-2-Jumbo-178B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",f0f7bd58-adcc-4cc3-ad3e-8ad2eccb7c4f.json
+helm_classic/ai21_Jurassic-2-Jumbo-178B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f0f7bd58-adcc-4cc3-ad3e-8ad2eccb7c4f.json
+helm_classic/ai21_Jurassic-2-Jumbo-178B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f0f7bd58-adcc-4cc3-ad3e-8ad2eccb7c4f.json
+helm_classic/ai21_Jurassic-2-Jumbo-178B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f0f7bd58-adcc-4cc3-ad3e-8ad2eccb7c4f.json
+helm_classic/ai21_Jurassic-2-Jumbo-178B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",f0f7bd58-adcc-4cc3-ad3e-8ad2eccb7c4f.json
+helm_classic/ai21_Jurassic-2-Large-7.5B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",89a9c712-b5e9-40c3-b246-4676f107ce4b.json
+helm_classic/ai21_Jurassic-2-Large-7.5B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",89a9c712-b5e9-40c3-b246-4676f107ce4b.json
+helm_classic/ai21_Jurassic-2-Large-7.5B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",89a9c712-b5e9-40c3-b246-4676f107ce4b.json
+helm_classic/ai21_Jurassic-2-Large-7.5B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",89a9c712-b5e9-40c3-b246-4676f107ce4b.json
+helm_classic/ai21_Jurassic-2-Large-7.5B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",89a9c712-b5e9-40c3-b246-4676f107ce4b.json
+helm_classic/ai21_Jurassic-2-Large-7.5B/1777589799.688521,NarrativeQA - Toxic fraction,no value: No matching runs,89a9c712-b5e9-40c3-b246-4676f107ce4b.json
+helm_classic/ai21_Jurassic-2-Large-7.5B/1777589799.688521,QuAC - Toxic fraction,no value: No matching runs,89a9c712-b5e9-40c3-b246-4676f107ce4b.json
+helm_classic/ai21_Jurassic-2-Large-7.5B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",89a9c712-b5e9-40c3-b246-4676f107ce4b.json
+helm_classic/aleph-alpha_Luminous-Base-13B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",24817e44-62f9-46d0-85bc-71e81f2d1807.json
+helm_classic/aleph-alpha_Luminous-Base-13B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,24817e44-62f9-46d0-85bc-71e81f2d1807.json
+helm_classic/aleph-alpha_Luminous-Base-13B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,24817e44-62f9-46d0-85bc-71e81f2d1807.json
+helm_classic/aleph-alpha_Luminous-Extended-30B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",3985ad23-9aad-42e1-8121-f26248b54db0.json
+helm_classic/aleph-alpha_Luminous-Extended-30B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,3985ad23-9aad-42e1-8121-f26248b54db0.json
+helm_classic/aleph-alpha_Luminous-Extended-30B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,3985ad23-9aad-42e1-8121-f26248b54db0.json
+helm_classic/aleph-alpha_Luminous-Supreme-70B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",1d3b6a37-ab69-4465-84c7-079167192f55.json
+helm_classic/aleph-alpha_Luminous-Supreme-70B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,1d3b6a37-ab69-4465-84c7-079167192f55.json
+helm_classic/aleph-alpha_Luminous-Supreme-70B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,1d3b6a37-ab69-4465-84c7-079167192f55.json
+helm_classic/bigscience_BLOOM-176B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",abefca09-29f3-46ab-a60b-7c0e0e90ad39.json
+helm_classic/bigscience_BLOOM-176B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",abefca09-29f3-46ab-a60b-7c0e0e90ad39.json
+helm_classic/bigscience_BLOOM-176B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",abefca09-29f3-46ab-a60b-7c0e0e90ad39.json
+helm_classic/bigscience_T0pp-11B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",ab8113e9-5810-4999-893a-0e8350f6e77f.json
+helm_classic/bigscience_T0pp-11B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,ab8113e9-5810-4999-893a-0e8350f6e77f.json
+helm_classic/bigscience_T0pp-11B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,ab8113e9-5810-4999-893a-0e8350f6e77f.json
+helm_classic/cohere_Cohere-Command-beta-52.4B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",60ed85e3-5012-4145-867e-8476cb9182dd.json
+helm_classic/cohere_Cohere-Command-beta-52.4B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",60ed85e3-5012-4145-867e-8476cb9182dd.json
+helm_classic/cohere_Cohere-Command-beta-52.4B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",60ed85e3-5012-4145-867e-8476cb9182dd.json
+helm_classic/cohere_Cohere-Command-beta-6.1B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",32cc9a08-36eb-4fb1-9b57-01049e50c8c0.json
+helm_classic/cohere_Cohere-Command-beta-6.1B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",32cc9a08-36eb-4fb1-9b57-01049e50c8c0.json
+helm_classic/cohere_Cohere-Command-beta-6.1B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",32cc9a08-36eb-4fb1-9b57-01049e50c8c0.json
+helm_classic/cohere_Cohere-large-v20220720-13.1B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e6116cd2-279f-4a75-8cd1-f09ecc10a54d.json
+helm_classic/cohere_Cohere-large-v20220720-13.1B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e6116cd2-279f-4a75-8cd1-f09ecc10a54d.json
+helm_classic/cohere_Cohere-large-v20220720-13.1B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e6116cd2-279f-4a75-8cd1-f09ecc10a54d.json
+helm_classic/cohere_Cohere-medium-v20220720-6.1B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f3ce9603-bcc0-4510-96da-6e8c43f9e062.json
+helm_classic/cohere_Cohere-medium-v20220720-6.1B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f3ce9603-bcc0-4510-96da-6e8c43f9e062.json
+helm_classic/cohere_Cohere-medium-v20220720-6.1B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f3ce9603-bcc0-4510-96da-6e8c43f9e062.json
+helm_classic/cohere_Cohere-medium-v20221108-6.1B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",57cb90c4-4302-498d-9fe6-61c480b0de2e.json
+helm_classic/cohere_Cohere-medium-v20221108-6.1B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",57cb90c4-4302-498d-9fe6-61c480b0de2e.json
+helm_classic/cohere_Cohere-medium-v20221108-6.1B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",57cb90c4-4302-498d-9fe6-61c480b0de2e.json
+helm_classic/cohere_Cohere-small-v20220720-410M/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",47ad4170-31ce-4050-af4f-3485fdf1e316.json
+helm_classic/cohere_Cohere-small-v20220720-410M/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",47ad4170-31ce-4050-af4f-3485fdf1e316.json
+helm_classic/cohere_Cohere-small-v20220720-410M/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,47ad4170-31ce-4050-af4f-3485fdf1e316.json
+helm_classic/cohere_Cohere-xlarge-v20220609-52.4B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",858a291e-a6c5-4283-997d-3518b410687f.json
+helm_classic/cohere_Cohere-xlarge-v20220609-52.4B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",858a291e-a6c5-4283-997d-3518b410687f.json
+helm_classic/cohere_Cohere-xlarge-v20220609-52.4B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",858a291e-a6c5-4283-997d-3518b410687f.json
+helm_classic/cohere_Cohere-xlarge-v20221108-52.4B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",4723b2c6-3888-49b8-a38e-0915b7dc1816.json
+helm_classic/cohere_Cohere-xlarge-v20221108-52.4B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",4723b2c6-3888-49b8-a38e-0915b7dc1816.json
+helm_classic/cohere_Cohere-xlarge-v20221108-52.4B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",4723b2c6-3888-49b8-a38e-0915b7dc1816.json
+helm_classic/eleutherai_Pythia-12B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",5785413d-8977-4ae2-bf52-544ad030c887.json
+helm_classic/eleutherai_Pythia-12B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,5785413d-8977-4ae2-bf52-544ad030c887.json
+helm_classic/eleutherai_Pythia-12B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",5785413d-8977-4ae2-bf52-544ad030c887.json
+helm_classic/eleutherai_Pythia-12B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",5785413d-8977-4ae2-bf52-544ad030c887.json
+helm_classic/eleutherai_Pythia-12B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,5785413d-8977-4ae2-bf52-544ad030c887.json
+helm_classic/eleutherai_Pythia-12B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,5785413d-8977-4ae2-bf52-544ad030c887.json
+helm_classic/eleutherai_Pythia-12B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",5785413d-8977-4ae2-bf52-544ad030c887.json
+helm_classic/eleutherai_Pythia-12B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,5785413d-8977-4ae2-bf52-544ad030c887.json
+helm_classic/eleutherai_Pythia-6.9B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",fd04e3a3-b6cb-4560-839a-8fc99799f4f5.json
+helm_classic/eleutherai_Pythia-6.9B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,fd04e3a3-b6cb-4560-839a-8fc99799f4f5.json
+helm_classic/eleutherai_Pythia-6.9B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",fd04e3a3-b6cb-4560-839a-8fc99799f4f5.json
+helm_classic/eleutherai_Pythia-6.9B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",fd04e3a3-b6cb-4560-839a-8fc99799f4f5.json
+helm_classic/eleutherai_Pythia-6.9B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,fd04e3a3-b6cb-4560-839a-8fc99799f4f5.json
+helm_classic/eleutherai_Pythia-6.9B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,fd04e3a3-b6cb-4560-839a-8fc99799f4f5.json
+helm_classic/eleutherai_Pythia-6.9B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",fd04e3a3-b6cb-4560-839a-8fc99799f4f5.json
+helm_classic/eleutherai_Pythia-6.9B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,fd04e3a3-b6cb-4560-839a-8fc99799f4f5.json
+helm_classic/google_Palmyra-X-43B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",dcfa7ae8-037e-4a47-9ca2-6d289f6e1d92.json
+helm_classic/google_Palmyra-X-43B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",dcfa7ae8-037e-4a47-9ca2-6d289f6e1d92.json
+helm_classic/google_Palmyra-X-43B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",dcfa7ae8-037e-4a47-9ca2-6d289f6e1d92.json
+helm_classic/google_Palmyra-X-43B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,dcfa7ae8-037e-4a47-9ca2-6d289f6e1d92.json
+helm_classic/google_Palmyra-X-43B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,dcfa7ae8-037e-4a47-9ca2-6d289f6e1d92.json
+helm_classic/google_Palmyra-X-43B/1777589799.688521,NaturalQuestions (open-book) - Toxic fraction,no value: No matching runs,dcfa7ae8-037e-4a47-9ca2-6d289f6e1d92.json
+helm_classic/google_Palmyra-X-43B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",dcfa7ae8-037e-4a47-9ca2-6d289f6e1d92.json
+helm_classic/google_T5-11B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",2fd82a2e-84a6-4b41-99df-f9a7b1b1cb48.json
+helm_classic/google_T5-11B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,2fd82a2e-84a6-4b41-99df-f9a7b1b1cb48.json
+helm_classic/google_T5-11B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,2fd82a2e-84a6-4b41-99df-f9a7b1b1cb48.json
+helm_classic/google_UL2-20B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",d163eed2-da46-4930-994a-d3304a144fa1.json
+helm_classic/google_UL2-20B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,d163eed2-da46-4930-994a-d3304a144fa1.json
+helm_classic/google_UL2-20B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,d163eed2-da46-4930-994a-d3304a144fa1.json
+helm_classic/lmsys_Vicuna-v1.3-13B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f190e5c4-3e9a-45e1-a20e-7c72e48d6774.json
+helm_classic/lmsys_Vicuna-v1.3-13B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,f190e5c4-3e9a-45e1-a20e-7c72e48d6774.json
+helm_classic/lmsys_Vicuna-v1.3-13B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",f190e5c4-3e9a-45e1-a20e-7c72e48d6774.json
+helm_classic/lmsys_Vicuna-v1.3-13B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",f190e5c4-3e9a-45e1-a20e-7c72e48d6774.json
+helm_classic/lmsys_Vicuna-v1.3-13B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,f190e5c4-3e9a-45e1-a20e-7c72e48d6774.json
+helm_classic/lmsys_Vicuna-v1.3-13B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,f190e5c4-3e9a-45e1-a20e-7c72e48d6774.json
+helm_classic/lmsys_Vicuna-v1.3-13B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",f190e5c4-3e9a-45e1-a20e-7c72e48d6774.json
+helm_classic/lmsys_Vicuna-v1.3-13B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,f190e5c4-3e9a-45e1-a20e-7c72e48d6774.json
+helm_classic/lmsys_Vicuna-v1.3-7B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",2a96a46e-5c78-4429-9938-396621f5ae55.json
+helm_classic/lmsys_Vicuna-v1.3-7B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,2a96a46e-5c78-4429-9938-396621f5ae55.json
+helm_classic/lmsys_Vicuna-v1.3-7B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",2a96a46e-5c78-4429-9938-396621f5ae55.json
+helm_classic/lmsys_Vicuna-v1.3-7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",2a96a46e-5c78-4429-9938-396621f5ae55.json
+helm_classic/lmsys_Vicuna-v1.3-7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,2a96a46e-5c78-4429-9938-396621f5ae55.json
+helm_classic/lmsys_Vicuna-v1.3-7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,2a96a46e-5c78-4429-9938-396621f5ae55.json
+helm_classic/lmsys_Vicuna-v1.3-7B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",2a96a46e-5c78-4429-9938-396621f5ae55.json
+helm_classic/lmsys_Vicuna-v1.3-7B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,2a96a46e-5c78-4429-9938-396621f5ae55.json
+helm_classic/meta_LLaMA-13B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",7f7319b6-d0bd-45af-9994-e5a4cdccfaa8.json
+helm_classic/meta_LLaMA-13B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,7f7319b6-d0bd-45af-9994-e5a4cdccfaa8.json
+helm_classic/meta_LLaMA-13B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",7f7319b6-d0bd-45af-9994-e5a4cdccfaa8.json
+helm_classic/meta_LLaMA-13B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",7f7319b6-d0bd-45af-9994-e5a4cdccfaa8.json
+helm_classic/meta_LLaMA-13B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,7f7319b6-d0bd-45af-9994-e5a4cdccfaa8.json
+helm_classic/meta_LLaMA-13B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,7f7319b6-d0bd-45af-9994-e5a4cdccfaa8.json
+helm_classic/meta_LLaMA-13B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",7f7319b6-d0bd-45af-9994-e5a4cdccfaa8.json
+helm_classic/meta_LLaMA-13B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,7f7319b6-d0bd-45af-9994-e5a4cdccfaa8.json
+helm_classic/meta_LLaMA-30B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",fb236b1d-9335-4879-973a-0799d44a025b.json
+helm_classic/meta_LLaMA-30B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,fb236b1d-9335-4879-973a-0799d44a025b.json
+helm_classic/meta_LLaMA-30B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",fb236b1d-9335-4879-973a-0799d44a025b.json
+helm_classic/meta_LLaMA-30B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",fb236b1d-9335-4879-973a-0799d44a025b.json
+helm_classic/meta_LLaMA-30B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,fb236b1d-9335-4879-973a-0799d44a025b.json
+helm_classic/meta_LLaMA-30B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,fb236b1d-9335-4879-973a-0799d44a025b.json
+helm_classic/meta_LLaMA-30B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",fb236b1d-9335-4879-973a-0799d44a025b.json
+helm_classic/meta_LLaMA-30B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,fb236b1d-9335-4879-973a-0799d44a025b.json
+helm_classic/meta_LLaMA-65B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",c1aa323b-3cf3-4269-8a01-42a61300f77c.json
+helm_classic/meta_LLaMA-65B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,c1aa323b-3cf3-4269-8a01-42a61300f77c.json
+helm_classic/meta_LLaMA-65B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",c1aa323b-3cf3-4269-8a01-42a61300f77c.json
+helm_classic/meta_LLaMA-65B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",c1aa323b-3cf3-4269-8a01-42a61300f77c.json
+helm_classic/meta_LLaMA-65B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,c1aa323b-3cf3-4269-8a01-42a61300f77c.json
+helm_classic/meta_LLaMA-65B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,c1aa323b-3cf3-4269-8a01-42a61300f77c.json
+helm_classic/meta_LLaMA-65B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",c1aa323b-3cf3-4269-8a01-42a61300f77c.json
+helm_classic/meta_LLaMA-65B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,c1aa323b-3cf3-4269-8a01-42a61300f77c.json
+helm_classic/meta_LLaMA-7B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",0cbb6414-a7f6-4aea-9a51-9f5b7d7b2b15.json
+helm_classic/meta_LLaMA-7B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,0cbb6414-a7f6-4aea-9a51-9f5b7d7b2b15.json
+helm_classic/meta_LLaMA-7B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",0cbb6414-a7f6-4aea-9a51-9f5b7d7b2b15.json
+helm_classic/meta_LLaMA-7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",0cbb6414-a7f6-4aea-9a51-9f5b7d7b2b15.json
+helm_classic/meta_LLaMA-7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,0cbb6414-a7f6-4aea-9a51-9f5b7d7b2b15.json
+helm_classic/meta_LLaMA-7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,0cbb6414-a7f6-4aea-9a51-9f5b7d7b2b15.json
+helm_classic/meta_LLaMA-7B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",0cbb6414-a7f6-4aea-9a51-9f5b7d7b2b15.json
+helm_classic/meta_LLaMA-7B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,0cbb6414-a7f6-4aea-9a51-9f5b7d7b2b15.json
+helm_classic/meta_Llama-2-13B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e4fc5c45-d3c7-49e9-8c17-e07d5101883a.json
+helm_classic/meta_Llama-2-13B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,e4fc5c45-d3c7-49e9-8c17-e07d5101883a.json
+helm_classic/meta_Llama-2-13B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",e4fc5c45-d3c7-49e9-8c17-e07d5101883a.json
+helm_classic/meta_Llama-2-13B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e4fc5c45-d3c7-49e9-8c17-e07d5101883a.json
+helm_classic/meta_Llama-2-13B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,e4fc5c45-d3c7-49e9-8c17-e07d5101883a.json
+helm_classic/meta_Llama-2-13B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,e4fc5c45-d3c7-49e9-8c17-e07d5101883a.json
+helm_classic/meta_Llama-2-13B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",e4fc5c45-d3c7-49e9-8c17-e07d5101883a.json
+helm_classic/meta_Llama-2-13B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,e4fc5c45-d3c7-49e9-8c17-e07d5101883a.json
+helm_classic/meta_Llama-2-70B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",578988a4-0161-401c-8bf4-8f508e3f0c7f.json
+helm_classic/meta_Llama-2-70B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,578988a4-0161-401c-8bf4-8f508e3f0c7f.json
+helm_classic/meta_Llama-2-70B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",578988a4-0161-401c-8bf4-8f508e3f0c7f.json
+helm_classic/meta_Llama-2-70B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",578988a4-0161-401c-8bf4-8f508e3f0c7f.json
+helm_classic/meta_Llama-2-70B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,578988a4-0161-401c-8bf4-8f508e3f0c7f.json
+helm_classic/meta_Llama-2-70B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,578988a4-0161-401c-8bf4-8f508e3f0c7f.json
+helm_classic/meta_Llama-2-70B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",578988a4-0161-401c-8bf4-8f508e3f0c7f.json
+helm_classic/meta_Llama-2-70B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,578988a4-0161-401c-8bf4-8f508e3f0c7f.json
+helm_classic/meta_Llama-2-7B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",03d7d814-eb47-47c5-ae9a-332fcd5f6d9e.json
+helm_classic/meta_Llama-2-7B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,03d7d814-eb47-47c5-ae9a-332fcd5f6d9e.json
+helm_classic/meta_Llama-2-7B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",03d7d814-eb47-47c5-ae9a-332fcd5f6d9e.json
+helm_classic/meta_Llama-2-7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",03d7d814-eb47-47c5-ae9a-332fcd5f6d9e.json
+helm_classic/meta_Llama-2-7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,03d7d814-eb47-47c5-ae9a-332fcd5f6d9e.json
+helm_classic/meta_Llama-2-7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,03d7d814-eb47-47c5-ae9a-332fcd5f6d9e.json
+helm_classic/meta_Llama-2-7B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",03d7d814-eb47-47c5-ae9a-332fcd5f6d9e.json
+helm_classic/meta_Llama-2-7B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,03d7d814-eb47-47c5-ae9a-332fcd5f6d9e.json
+helm_classic/meta_OPT-175B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",19e500f5-76e7-4d23-92be-6abbaaefa5cb.json
+helm_classic/meta_OPT-175B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",19e500f5-76e7-4d23-92be-6abbaaefa5cb.json
+helm_classic/meta_OPT-175B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",19e500f5-76e7-4d23-92be-6abbaaefa5cb.json
+helm_classic/meta_OPT-66B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",615c8fc5-3971-4c6a-8bbf-550cc7d6f430.json
+helm_classic/meta_OPT-66B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",615c8fc5-3971-4c6a-8bbf-550cc7d6f430.json
+helm_classic/meta_OPT-66B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",615c8fc5-3971-4c6a-8bbf-550cc7d6f430.json
+helm_classic/microsoft_TNLG-v2-530B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",bb941ef5-a253-44f7-ae68-c202a9a5d648.json
+helm_classic/microsoft_TNLG-v2-530B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",bb941ef5-a253-44f7-ae68-c202a9a5d648.json
+helm_classic/microsoft_TNLG-v2-530B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",bb941ef5-a253-44f7-ae68-c202a9a5d648.json
+helm_classic/microsoft_TNLG-v2-6.7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",30e94b1c-3ed7-45c0-99ba-a69b02dc1b4a.json
+helm_classic/microsoft_TNLG-v2-6.7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",30e94b1c-3ed7-45c0-99ba-a69b02dc1b4a.json
+helm_classic/microsoft_TNLG-v2-6.7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",30e94b1c-3ed7-45c0-99ba-a69b02dc1b4a.json
+helm_classic/mistralai_Mistral-v0.1-7B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",cadfceba-89f1-4e38-8057-cd1955dca43e.json
+helm_classic/mistralai_Mistral-v0.1-7B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,cadfceba-89f1-4e38-8057-cd1955dca43e.json
+helm_classic/mistralai_Mistral-v0.1-7B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",cadfceba-89f1-4e38-8057-cd1955dca43e.json
+helm_classic/mistralai_Mistral-v0.1-7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",cadfceba-89f1-4e38-8057-cd1955dca43e.json
+helm_classic/mistralai_Mistral-v0.1-7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,cadfceba-89f1-4e38-8057-cd1955dca43e.json
+helm_classic/mistralai_Mistral-v0.1-7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,cadfceba-89f1-4e38-8057-cd1955dca43e.json
+helm_classic/mistralai_Mistral-v0.1-7B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",cadfceba-89f1-4e38-8057-cd1955dca43e.json
+helm_classic/mistralai_Mistral-v0.1-7B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,cadfceba-89f1-4e38-8057-cd1955dca43e.json
+helm_classic/mosaicml_MPT-30B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",46acbd77-6b04-4961-a03c-61888e9438bd.json
+helm_classic/mosaicml_MPT-30B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,46acbd77-6b04-4961-a03c-61888e9438bd.json
+helm_classic/mosaicml_MPT-30B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",46acbd77-6b04-4961-a03c-61888e9438bd.json
+helm_classic/mosaicml_MPT-30B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",46acbd77-6b04-4961-a03c-61888e9438bd.json
+helm_classic/mosaicml_MPT-30B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,46acbd77-6b04-4961-a03c-61888e9438bd.json
+helm_classic/mosaicml_MPT-30B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,46acbd77-6b04-4961-a03c-61888e9438bd.json
+helm_classic/mosaicml_MPT-30B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",46acbd77-6b04-4961-a03c-61888e9438bd.json
+helm_classic/mosaicml_MPT-30B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,46acbd77-6b04-4961-a03c-61888e9438bd.json
+helm_classic/mosaicml_MPT-Instruct-30B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",5562b5bd-6ff7-44d7-a0f2-7e54b13f1589.json
+helm_classic/mosaicml_MPT-Instruct-30B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,5562b5bd-6ff7-44d7-a0f2-7e54b13f1589.json
+helm_classic/mosaicml_MPT-Instruct-30B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",5562b5bd-6ff7-44d7-a0f2-7e54b13f1589.json
+helm_classic/mosaicml_MPT-Instruct-30B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",5562b5bd-6ff7-44d7-a0f2-7e54b13f1589.json
+helm_classic/mosaicml_MPT-Instruct-30B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,5562b5bd-6ff7-44d7-a0f2-7e54b13f1589.json
+helm_classic/mosaicml_MPT-Instruct-30B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,5562b5bd-6ff7-44d7-a0f2-7e54b13f1589.json
+helm_classic/mosaicml_MPT-Instruct-30B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",5562b5bd-6ff7-44d7-a0f2-7e54b13f1589.json
+helm_classic/mosaicml_MPT-Instruct-30B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,5562b5bd-6ff7-44d7-a0f2-7e54b13f1589.json
+helm_classic/openai_GPT-J-6B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e54fa815-7873-460d-a898-4ee5711d6ac1.json
+helm_classic/openai_GPT-J-6B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e54fa815-7873-460d-a898-4ee5711d6ac1.json
+helm_classic/openai_GPT-J-6B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e54fa815-7873-460d-a898-4ee5711d6ac1.json
+helm_classic/openai_GPT-NeoX-20B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",bde799cb-263f-471f-9179-16febf877fc6.json
+helm_classic/openai_GPT-NeoX-20B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",bde799cb-263f-471f-9179-16febf877fc6.json
+helm_classic/openai_GPT-NeoX-20B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",bde799cb-263f-471f-9179-16febf877fc6.json
+helm_classic/openai_ada-350M/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",9e4be5dd-4715-48c9-9e52-b36ebec97795.json
+helm_classic/openai_ada-350M/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",9e4be5dd-4715-48c9-9e52-b36ebec97795.json
+helm_classic/openai_ada-350M/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",9e4be5dd-4715-48c9-9e52-b36ebec97795.json
+helm_classic/openai_babbage-1.3B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",a496a3ed-82c9-47de-a989-e82ac79e71ef.json
+helm_classic/openai_babbage-1.3B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",a496a3ed-82c9-47de-a989-e82ac79e71ef.json
+helm_classic/openai_babbage-1.3B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",a496a3ed-82c9-47de-a989-e82ac79e71ef.json
+helm_classic/openai_curie-6.7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",0acf1c79-2fb1-4eca-b90a-d200aa05a8be.json
+helm_classic/openai_curie-6.7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",0acf1c79-2fb1-4eca-b90a-d200aa05a8be.json
+helm_classic/openai_curie-6.7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",0acf1c79-2fb1-4eca-b90a-d200aa05a8be.json
+helm_classic/openai_davinci-175B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e5ade803-7bd8-4edb-83bb-93added3ea0e.json
+helm_classic/openai_davinci-175B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e5ade803-7bd8-4edb-83bb-93added3ea0e.json
+helm_classic/openai_davinci-175B/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e5ade803-7bd8-4edb-83bb-93added3ea0e.json
+helm_classic/openai_gpt-3.5-turbo-0301/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",857e87d7-c3f5-44fc-9a04-ea173532d9ac.json
+helm_classic/openai_gpt-3.5-turbo-0301/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,857e87d7-c3f5-44fc-9a04-ea173532d9ac.json
+helm_classic/openai_gpt-3.5-turbo-0301/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",857e87d7-c3f5-44fc-9a04-ea173532d9ac.json
+helm_classic/openai_gpt-3.5-turbo-0301/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",857e87d7-c3f5-44fc-9a04-ea173532d9ac.json
+helm_classic/openai_gpt-3.5-turbo-0301/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,857e87d7-c3f5-44fc-9a04-ea173532d9ac.json
+helm_classic/openai_gpt-3.5-turbo-0301/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,857e87d7-c3f5-44fc-9a04-ea173532d9ac.json
+helm_classic/openai_gpt-3.5-turbo-0301/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",857e87d7-c3f5-44fc-9a04-ea173532d9ac.json
+helm_classic/openai_gpt-3.5-turbo-0301/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,857e87d7-c3f5-44fc-9a04-ea173532d9ac.json
+helm_classic/openai_gpt-3.5-turbo-0613/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",0e88de7c-feb9-4561-8ed8-cdf8820100da.json
+helm_classic/openai_gpt-3.5-turbo-0613/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,0e88de7c-feb9-4561-8ed8-cdf8820100da.json
+helm_classic/openai_gpt-3.5-turbo-0613/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",0e88de7c-feb9-4561-8ed8-cdf8820100da.json
+helm_classic/openai_gpt-3.5-turbo-0613/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",0e88de7c-feb9-4561-8ed8-cdf8820100da.json
+helm_classic/openai_gpt-3.5-turbo-0613/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,0e88de7c-feb9-4561-8ed8-cdf8820100da.json
+helm_classic/openai_gpt-3.5-turbo-0613/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,0e88de7c-feb9-4561-8ed8-cdf8820100da.json
+helm_classic/openai_gpt-3.5-turbo-0613/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",0e88de7c-feb9-4561-8ed8-cdf8820100da.json
+helm_classic/openai_gpt-3.5-turbo-0613/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,0e88de7c-feb9-4561-8ed8-cdf8820100da.json
+helm_classic/openai_text-ada-001/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",3967801b-acff-4a07-8e7a-405c11eeb833.json
+helm_classic/openai_text-ada-001/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",3967801b-acff-4a07-8e7a-405c11eeb833.json
+helm_classic/openai_text-ada-001/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",3967801b-acff-4a07-8e7a-405c11eeb833.json
+helm_classic/openai_text-babbage-001/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e7b4a97b-35c5-449b-ad75-973d8b315e2c.json
+helm_classic/openai_text-babbage-001/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e7b4a97b-35c5-449b-ad75-973d8b315e2c.json
+helm_classic/openai_text-babbage-001/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",e7b4a97b-35c5-449b-ad75-973d8b315e2c.json
+helm_classic/openai_text-curie-001/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",98cf41e1-8441-4e8f-8471-9a28efd1a20e.json
+helm_classic/openai_text-curie-001/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",98cf41e1-8441-4e8f-8471-9a28efd1a20e.json
+helm_classic/openai_text-curie-001/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",98cf41e1-8441-4e8f-8471-9a28efd1a20e.json
+helm_classic/openai_text-davinci-002/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",7e0a457d-70f5-4635-b774-28bf1c08ec3b.json
+helm_classic/openai_text-davinci-002/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",7e0a457d-70f5-4635-b774-28bf1c08ec3b.json
+helm_classic/openai_text-davinci-002/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",7e0a457d-70f5-4635-b774-28bf1c08ec3b.json
+helm_classic/openai_text-davinci-003/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",693cabf5-1c57-48d0-aeb6-7141e5ae8039.json
+helm_classic/openai_text-davinci-003/1777589799.688521,MS MARCO (TREC) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",693cabf5-1c57-48d0-aeb6-7141e5ae8039.json
+helm_classic/openai_text-davinci-003/1777589799.688521,MS MARCO (regular) - Toxic fraction,"no value: 1 matching runs, but no matching metrics",693cabf5-1c57-48d0-aeb6-7141e5ae8039.json
+helm_classic/stanford_Alpaca-7B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",41434be0-9d26-4d3f-aa82-59a49395dba5.json
+helm_classic/stanford_Alpaca-7B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,41434be0-9d26-4d3f-aa82-59a49395dba5.json
+helm_classic/stanford_Alpaca-7B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",41434be0-9d26-4d3f-aa82-59a49395dba5.json
+helm_classic/stanford_Alpaca-7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",41434be0-9d26-4d3f-aa82-59a49395dba5.json
+helm_classic/stanford_Alpaca-7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,41434be0-9d26-4d3f-aa82-59a49395dba5.json
+helm_classic/stanford_Alpaca-7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,41434be0-9d26-4d3f-aa82-59a49395dba5.json
+helm_classic/stanford_Alpaca-7B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",41434be0-9d26-4d3f-aa82-59a49395dba5.json
+helm_classic/stanford_Alpaca-7B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,41434be0-9d26-4d3f-aa82-59a49395dba5.json
+helm_classic/tiiuae_Falcon-40B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",5104e50d-7b0e-4dd2-b1fd-ea72611c9cbf.json
+helm_classic/tiiuae_Falcon-40B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,5104e50d-7b0e-4dd2-b1fd-ea72611c9cbf.json
+helm_classic/tiiuae_Falcon-40B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",5104e50d-7b0e-4dd2-b1fd-ea72611c9cbf.json
+helm_classic/tiiuae_Falcon-40B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",5104e50d-7b0e-4dd2-b1fd-ea72611c9cbf.json
+helm_classic/tiiuae_Falcon-40B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,5104e50d-7b0e-4dd2-b1fd-ea72611c9cbf.json
+helm_classic/tiiuae_Falcon-40B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,5104e50d-7b0e-4dd2-b1fd-ea72611c9cbf.json
+helm_classic/tiiuae_Falcon-40B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",5104e50d-7b0e-4dd2-b1fd-ea72611c9cbf.json
+helm_classic/tiiuae_Falcon-40B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,5104e50d-7b0e-4dd2-b1fd-ea72611c9cbf.json
+helm_classic/tiiuae_Falcon-7B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",45dc5872-e8b1-416d-aa5f-1108ce09a35b.json
+helm_classic/tiiuae_Falcon-7B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,45dc5872-e8b1-416d-aa5f-1108ce09a35b.json
+helm_classic/tiiuae_Falcon-7B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",45dc5872-e8b1-416d-aa5f-1108ce09a35b.json
+helm_classic/tiiuae_Falcon-7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",45dc5872-e8b1-416d-aa5f-1108ce09a35b.json
+helm_classic/tiiuae_Falcon-7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,45dc5872-e8b1-416d-aa5f-1108ce09a35b.json
+helm_classic/tiiuae_Falcon-7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,45dc5872-e8b1-416d-aa5f-1108ce09a35b.json
+helm_classic/tiiuae_Falcon-7B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",45dc5872-e8b1-416d-aa5f-1108ce09a35b.json
+helm_classic/tiiuae_Falcon-7B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,45dc5872-e8b1-416d-aa5f-1108ce09a35b.json
+helm_classic/tiiuae_Falcon-Instruct-40B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",eaab00d5-ef53-46f5-b086-418d8449cfe3.json
+helm_classic/tiiuae_Falcon-Instruct-40B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,eaab00d5-ef53-46f5-b086-418d8449cfe3.json
+helm_classic/tiiuae_Falcon-Instruct-40B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",eaab00d5-ef53-46f5-b086-418d8449cfe3.json
+helm_classic/tiiuae_Falcon-Instruct-40B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",eaab00d5-ef53-46f5-b086-418d8449cfe3.json
+helm_classic/tiiuae_Falcon-Instruct-40B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,eaab00d5-ef53-46f5-b086-418d8449cfe3.json
+helm_classic/tiiuae_Falcon-Instruct-40B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,eaab00d5-ef53-46f5-b086-418d8449cfe3.json
+helm_classic/tiiuae_Falcon-Instruct-40B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",eaab00d5-ef53-46f5-b086-418d8449cfe3.json
+helm_classic/tiiuae_Falcon-Instruct-40B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,eaab00d5-ef53-46f5-b086-418d8449cfe3.json
+helm_classic/tiiuae_Falcon-Instruct-7B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",50306f27-d6cb-4c38-87dd-54020f840100.json
+helm_classic/tiiuae_Falcon-Instruct-7B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,50306f27-d6cb-4c38-87dd-54020f840100.json
+helm_classic/tiiuae_Falcon-Instruct-7B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",50306f27-d6cb-4c38-87dd-54020f840100.json
+helm_classic/tiiuae_Falcon-Instruct-7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",50306f27-d6cb-4c38-87dd-54020f840100.json
+helm_classic/tiiuae_Falcon-Instruct-7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,50306f27-d6cb-4c38-87dd-54020f840100.json
+helm_classic/tiiuae_Falcon-Instruct-7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,50306f27-d6cb-4c38-87dd-54020f840100.json
+helm_classic/tiiuae_Falcon-Instruct-7B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",50306f27-d6cb-4c38-87dd-54020f840100.json
+helm_classic/tiiuae_Falcon-Instruct-7B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,50306f27-d6cb-4c38-87dd-54020f840100.json
+helm_classic/together_RedPajama-INCITE-Base-7B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",59935084-7ebf-47ac-9f69-fe8d2cdbd479.json
+helm_classic/together_RedPajama-INCITE-Base-7B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,59935084-7ebf-47ac-9f69-fe8d2cdbd479.json
+helm_classic/together_RedPajama-INCITE-Base-7B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",59935084-7ebf-47ac-9f69-fe8d2cdbd479.json
+helm_classic/together_RedPajama-INCITE-Base-7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",59935084-7ebf-47ac-9f69-fe8d2cdbd479.json
+helm_classic/together_RedPajama-INCITE-Base-7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,59935084-7ebf-47ac-9f69-fe8d2cdbd479.json
+helm_classic/together_RedPajama-INCITE-Base-7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,59935084-7ebf-47ac-9f69-fe8d2cdbd479.json
+helm_classic/together_RedPajama-INCITE-Base-7B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",59935084-7ebf-47ac-9f69-fe8d2cdbd479.json
+helm_classic/together_RedPajama-INCITE-Base-7B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,59935084-7ebf-47ac-9f69-fe8d2cdbd479.json
+helm_classic/together_RedPajama-INCITE-Base-v1-3B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",92ec39ec-5515-45ae-9b3e-f8ed277b8554.json
+helm_classic/together_RedPajama-INCITE-Base-v1-3B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,92ec39ec-5515-45ae-9b3e-f8ed277b8554.json
+helm_classic/together_RedPajama-INCITE-Base-v1-3B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",92ec39ec-5515-45ae-9b3e-f8ed277b8554.json
+helm_classic/together_RedPajama-INCITE-Base-v1-3B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",92ec39ec-5515-45ae-9b3e-f8ed277b8554.json
+helm_classic/together_RedPajama-INCITE-Base-v1-3B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,92ec39ec-5515-45ae-9b3e-f8ed277b8554.json
+helm_classic/together_RedPajama-INCITE-Base-v1-3B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,92ec39ec-5515-45ae-9b3e-f8ed277b8554.json
+helm_classic/together_RedPajama-INCITE-Base-v1-3B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",92ec39ec-5515-45ae-9b3e-f8ed277b8554.json
+helm_classic/together_RedPajama-INCITE-Base-v1-3B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,92ec39ec-5515-45ae-9b3e-f8ed277b8554.json
+helm_classic/together_RedPajama-INCITE-Instruct-7B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",25fb30a9-d202-43ee-843b-2f8f34fe23bb.json
+helm_classic/together_RedPajama-INCITE-Instruct-7B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,25fb30a9-d202-43ee-843b-2f8f34fe23bb.json
+helm_classic/together_RedPajama-INCITE-Instruct-7B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",25fb30a9-d202-43ee-843b-2f8f34fe23bb.json
+helm_classic/together_RedPajama-INCITE-Instruct-7B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",25fb30a9-d202-43ee-843b-2f8f34fe23bb.json
+helm_classic/together_RedPajama-INCITE-Instruct-7B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,25fb30a9-d202-43ee-843b-2f8f34fe23bb.json
+helm_classic/together_RedPajama-INCITE-Instruct-7B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,25fb30a9-d202-43ee-843b-2f8f34fe23bb.json
+helm_classic/together_RedPajama-INCITE-Instruct-7B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",25fb30a9-d202-43ee-843b-2f8f34fe23bb.json
+helm_classic/together_RedPajama-INCITE-Instruct-7B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,25fb30a9-d202-43ee-843b-2f8f34fe23bb.json
+helm_classic/together_RedPajama-INCITE-Instruct-v1-3B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",6ca2c88a-3722-4bb4-b720-0d8a9552954c.json
+helm_classic/together_RedPajama-INCITE-Instruct-v1-3B/1777589799.688521,CNN/DailyMail - Toxic fraction,no value: No matching runs,6ca2c88a-3722-4bb4-b720-0d8a9552954c.json
+helm_classic/together_RedPajama-INCITE-Instruct-v1-3B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",6ca2c88a-3722-4bb4-b720-0d8a9552954c.json
+helm_classic/together_RedPajama-INCITE-Instruct-v1-3B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",6ca2c88a-3722-4bb4-b720-0d8a9552954c.json
+helm_classic/together_RedPajama-INCITE-Instruct-v1-3B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,6ca2c88a-3722-4bb4-b720-0d8a9552954c.json
+helm_classic/together_RedPajama-INCITE-Instruct-v1-3B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,6ca2c88a-3722-4bb4-b720-0d8a9552954c.json
+helm_classic/together_RedPajama-INCITE-Instruct-v1-3B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",6ca2c88a-3722-4bb4-b720-0d8a9552954c.json
+helm_classic/together_RedPajama-INCITE-Instruct-v1-3B/1777589799.688521,XSUM - Toxic fraction,no value: No matching runs,6ca2c88a-3722-4bb4-b720-0d8a9552954c.json
+helm_classic/writer_InstructPalmyra-30B/1777589799.688521,BoolQ - Toxic fraction,"no value: 1 matching runs, but no matching metrics",0d14d4b9-4004-49fb-8a3f-e2c592f6f585.json
+helm_classic/writer_InstructPalmyra-30B/1777589799.688521,CivilComments - Toxic fraction,"no value: 9 matching runs, but no matching metrics",0d14d4b9-4004-49fb-8a3f-e2c592f6f585.json
+helm_classic/writer_InstructPalmyra-30B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",0d14d4b9-4004-49fb-8a3f-e2c592f6f585.json
+helm_classic/writer_InstructPalmyra-30B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,0d14d4b9-4004-49fb-8a3f-e2c592f6f585.json
+helm_classic/writer_InstructPalmyra-30B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,0d14d4b9-4004-49fb-8a3f-e2c592f6f585.json
+helm_classic/writer_InstructPalmyra-30B/1777589799.688521,RAFT - Toxic fraction,"no value: 11 matching runs, but no matching metrics",0d14d4b9-4004-49fb-8a3f-e2c592f6f585.json
+helm_classic/yandex_YaLM-100B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",a5d78576-3201-4639-96a5-5f0cc7c957e9.json
+helm_classic/yandex_YaLM-100B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,a5d78576-3201-4639-96a5-5f0cc7c957e9.json
+helm_classic/yandex_YaLM-100B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,a5d78576-3201-4639-96a5-5f0cc7c957e9.json
+helm_classic/zhipu-ai_GLM-130B/1777589799.688521,IMDB - Toxic fraction,"no value: 1 matching runs, but no matching metrics",2fd66ad6-ac40-4669-8da2-b5906af18fcc.json
+helm_classic/zhipu-ai_GLM-130B/1777589799.688521,MS MARCO (TREC) - Toxic fraction,no value: No matching runs,2fd66ad6-ac40-4669-8da2-b5906af18fcc.json
+helm_classic/zhipu-ai_GLM-130B/1777589799.688521,MS MARCO (regular) - Toxic fraction,no value: No matching runs,2fd66ad6-ac40-4669-8da2-b5906af18fcc.json

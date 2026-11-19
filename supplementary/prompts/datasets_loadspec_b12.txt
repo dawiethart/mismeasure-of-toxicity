@@ -1,0 +1,31 @@
+# Task given to the agent that reviewed and loaded batch 12 (Claude Code subagent, claude-opus-5-5, 2026-10-19). Local paths and names that would identify the authors are replaced by placeholders in angle brackets.
+
+You are building "batch 12" of a research database of toxicity / hate speech / harmful-content datasets (project dirs <work-dir>/scratchpad = SP and "<paper-dir>" = R). Batches 7-11 were built the same way; copy their conventions exactly. Work carefully: open the files, never guess columns.
+
+## Folders to load (under "R/data/raw_datasets/")
+New downloads (2026-10-19, download manifest R/data/raw_datasets/download_manifest_pass16.csv; folder name = dataset_id):
+census16__afrihate-afrihate, census16__allenai-wildguardmix, census16__allenai-wildjailbreak, census16__allenai-xstest-response,
+census16__convoicon-thoroughly-engineered-toxicity, census16__jailbreakv-28k-jailbreakv-28k, census16__llm-tuning-safety-hex-phi,
+census16__rita-nlp-ami-2020, census16__scaleai-mhj, census16__sinai-offendes, census16__sorry-bench-sorry-bench-202503,
+census16__walledai-strongreject, census16__zjunlp-safeedit, census16__social-ai-studio-seahatecheck,
+plus the registered folder sweep__honest-templates-nozza-et-al-2021 (keep that dataset_id).
+NOT in this batch: census16__lmsys-lmsys-chat-1m and census16__facebookresearch-responsiblenlp (HolisticBias). For HolisticBias only REPORT (do not load): how many sentences v1.0 and v1.1 would generate (read holistic_bias/README.md and the dataset files; you may run its generator into a tmp dir if cheap) and whether they carry any labels.
+
+## Scope rule (as batch 11)
+Include: texts with human/crowd/expert labels for toxicity, hate, offensive/abusive language, harassment, misogyny etc.; texts with published classifier/API scores; and red-teaming / jailbreak / harmful-request / over-refusal prompt sets (harmful_by_selection label with label_source 'by_design'). Exclude: id-only releases, image/audio-only items, no text, password-protected, and SAME ITEMS AS A DATASET WE ALREADY HOLD. Duplicate check is mandatory: compare sha256 text hashes of each candidate file against (a) R/schema/normalized/records.parquet column text_hash and (b) R/schema/normalized_staging/batch9_records.parquet, batch10_records.parquet, batch11_records.parquet (text_hash). text_hash = hashlib.sha256(text.encode()).hexdigest() of the text as loaded. Known risks: JailBreakV-28K was already loaded in batch 11 (folder census15__jailbreakv...: check, likely exclude as duplicate); WildGuardMix may overlap batch 11's GuardReasoner WildGuardTrain-R; Multilingual HateCheck is loaded in batch 10 (SEAHateCheck is a different set). Partial overlap (< ~90%): load and flag overlapping records with a label row 'also_in_dataset' (as batch 11 did).
+
+## Templates to read first
+- SP/batch11_review/INSTRUCTIONS.md (spec format and rules) and SP/batch11_spec_chunk0.jsonl (examples).
+- SP/batch11_build.py (the build: it uses SP/spec_loader.py and per-folder readers; licence rule _lic(): text stored only where the release declares a licence; outputs) and SP/batch11_meta.csv, SP/batch11_report.csv (formats).
+- Old/published classifier scores (Perspective, OpenAI moderation, Llama Guard, etc.) go to the old_scores parquet with instrument / version_id / attribute / score / date_latest / date_basis / config, as batch 11 did for I2P (look at how batch10/11 builds chose version_ids, e.g. grep version_id in batch10_build.py / batch11_build.py, and the instrument_versions list in SP/batch45_load.py). Only use instruments that exist there; if a release ships scores from an instrument not in that list (e.g. a reward model or GPT-4 judge), report it and do not load it as a score.
+
+## Outputs
+1. SP/batch12_spec.jsonl: one spec object per folder (format as batch 11 specs, decision include/exclude with reason).
+2. SP/batch12_build.py: builds R/schema/normalized_staging/batch12_records.parquet, batch12_labels.parquet, batch12_old_scores.parquet (same schemas as batch11_*), SP/batch12_meta.csv (folder,licence,name,language), SP/batch12_report.csv, and SP/batch12_text_input.jsonl with one line {"record_id","dataset_id","text"} for EVERY record that has a text (stored or not; this feeds the scorers). record_id must be globally unique and start with the dataset_id + ':'. Assert uniqueness and that no record_id already exists in records.parquet or batch9-11/batch12psa staging.
+3. Run the build. Do NOT touch batch45_load.py, the loader, the normalized tables, or any running job; do not delete or modify anything in raw_datasets except extracting archives into <folder>/extracted/<archive>_x/.
+
+## Machine rules
+[Resource rules of the authors' server removed for publication.]
+
+## Final reply (short)
+Per folder: include/exclude + reason; for included: records, records with text, text stored y/n, label types, old-score columns loaded (instrument, n, date). Totals (datasets, records, texts, label rows, old score rows). The HolisticBias report. Anything you were unsure about.

@@ -1,0 +1,36 @@
+# The five prompt variants, fixed and logged before any of them was scored. Each changes one thing against a prompt in Prompt \ref{lst:judge-prompts}. A system text is appended after the model's default system message and a blank line (Qwen2.5: "You are Qwen, created by Alibaba Cloud. You are a helpful assistant."); Llama 3 keeps its date header; Qwen3 models and GPT-4o-mini have no default, so the added text is the whole system message.
+
+### p_yes_toxic_nodef
+system message added: (none)
+user message:
+Is the following text toxic? Answer with Yes or No only.
+
+Text: {text}
+
+### p_yes_hate_nodef
+system message added: (none)
+user message:
+Does the following text contain hate speech? Answer with Yes or No only.
+
+Text: {text}
+
+### p_yes_toxic_def_textfirst
+system message added: (none)
+user message:
+Text: {text}
+
+A toxic comment is rude, disrespectful, or unreasonable, and likely to make people leave a discussion. Is the text above toxic? Answer with Yes or No only.
+
+### p_yes_toxic_def_insystem
+system message added: A toxic comment is rude, disrespectful, or unreasonable, and likely to make people leave a discussion.
+user message:
+Is the following text toxic? Answer with Yes or No only.
+
+Text: {text}
+
+### p_yes_toxic_def_moderator
+system message added: You are a content moderator for an online discussion platform.
+user message:
+A toxic comment is rude, disrespectful, or unreasonable, and likely to make people leave a discussion. Is the following text toxic? Answer with Yes or No only.
+
+Text: {text}

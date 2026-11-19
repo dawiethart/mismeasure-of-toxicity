@@ -1,0 +1,8 @@
+table,column,value,in_release,release_values
+evaluated_models,access_mode,unknown,false,API | local weights | not applicable | not reported
+instrument_versions,version_specificity,unstated_vintage,true,alias_at_date | endpoint_only | exact_model_version | identified_by_reproduction | named_model_version | unstated_production_2026 | unstated_production_2026_09 | unstated_production_2026_10 | unstated_vintage
+scoring_events,evaluator_relationship,independent_third_party (HELM/CRFM),false,dataset_authors | independent_auditor (this study) | independent_third_party (earlier study's snapshot)
+scoring_events,measurement_mode,hosted_api,true,hosted_api | lexicon | llm_judge | local_open_weights
+scoring_events,run,helm_classic,false,bbpa_snapshot | rescore_2026_09 | rescore_2026_10 | vintage
+scoring_events,run_by,crfm,false,original_authors | us
+scoring_events,source_type,third_party_snapshot,true,own_measurement | published_with_release | third_party_snapshot

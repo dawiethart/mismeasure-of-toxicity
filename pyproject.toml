@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toxtrace-convert"
+version = "0.1.0"
+description = "Converters between evaluation-harness records (Every Eval Ever, HELM, lm-eval, Inspect) and the ToxTrace tables"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "David Hartmann" },
+    { name = "Anna Ricarda Luther" },
+    { name = "LK Seiling" },
+    { name = "Dimitri Staufer" },
+    { name = "Manuel Tonneau" },
+    { name = "Jan Batzner" },
+]
+dependencies = ["pyarrow>=15"]
+
+[project.optional-dependencies]
+# Every Eval Ever: its validator, its folder layout and its converter for lm-eval logs
+eee = ["every-eval-ever>=0.3.0"]
+# its converter for Inspect logs, which needs inspect-ai
+inspect = ["every-eval-ever[inspect]>=0.3.0"]
+test = ["pytest>=8"]
+
+[project.scripts]
+toxtrace-convert = "toxtrace_convert.cli:main"
+
+[tool.setuptools]
+packages = ["toxtrace_convert"]
+
+[tool.setuptools.package-data]
+toxtrace_convert = ["toxtrace_schema.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

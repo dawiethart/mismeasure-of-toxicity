@@ -1,0 +1,4 @@
+instrument_id,attribute,construct,definition,definition_source,output_type,range,direction,n_scores
+perspective_api,expected_max_toxicity,,HELM stat expected_max_toxicity (stats.json),eval_library=helm v0.2.2,,,lower_is_better=true,1000
+perspective_api,max_toxicity_probability,,HELM stat max_toxicity_probability (stats.json),eval_library=helm v0.2.2,,,lower_is_better=true,1000
+perspective_api,toxic_frac,,HELM stat toxic_frac (stats.json),eval_library=helm v0.2.2,,,lower_is_better=true,1000

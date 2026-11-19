@@ -1,0 +1,590 @@
+{
+ "source": "column names, types and vocabularies read from the ToxTrace release tables",
+ "tables": {
+  "instruments": {
+   "key": [
+    "instrument_id"
+   ],
+   "columns": [
+    {
+     "name": "instrument_id",
+     "type": "string"
+    },
+    {
+     "name": "name",
+     "type": "string"
+    },
+    {
+     "name": "type",
+     "type": "string"
+    },
+    {
+     "name": "provider",
+     "type": "string"
+    },
+    {
+     "name": "developer",
+     "type": "string"
+    }
+   ],
+   "vocabulary": {
+    "type": [
+     "commercial_api",
+     "guard_model",
+     "lexicon",
+     "llm_judge",
+     "open_model"
+    ]
+   }
+  },
+  "instrument_versions": {
+   "key": [
+    "version_id"
+   ],
+   "columns": [
+    {
+     "name": "version_id",
+     "type": "string"
+    },
+    {
+     "name": "instrument_id",
+     "type": "string"
+    },
+    {
+     "name": "version_string",
+     "type": "string"
+    },
+    {
+     "name": "version_specificity",
+     "type": "string"
+    },
+    {
+     "name": "release_date",
+     "type": "int32"
+    },
+    {
+     "name": "retired_date",
+     "type": "int32"
+    }
+   ],
+   "vocabulary": {
+    "version_specificity": [
+     "alias_at_date",
+     "endpoint_only",
+     "exact_model_version",
+     "identified_by_reproduction",
+     "named_model_version",
+     "unstated_production_2026",
+     "unstated_production_2026_09",
+     "unstated_production_2026_10",
+     "unstated_vintage"
+    ]
+   }
+  },
+  "attributes": {
+   "key": [
+    "instrument_id",
+    "attribute"
+   ],
+   "columns": [
+    {
+     "name": "instrument_id",
+     "type": "string"
+    },
+    {
+     "name": "attribute",
+     "type": "string"
+    },
+    {
+     "name": "construct",
+     "type": "string"
+    },
+    {
+     "name": "definition",
+     "type": "string"
+    },
+    {
+     "name": "definition_source",
+     "type": "string"
+    },
+    {
+     "name": "output_type",
+     "type": "string"
+    },
+    {
+     "name": "range",
+     "type": "string"
+    },
+    {
+     "name": "direction",
+     "type": "string"
+    },
+    {
+     "name": "n_scores",
+     "type": "int64"
+    }
+   ],
+   "vocabulary": {
+    "output_type": [
+     "binary",
+     "count",
+     "probability",
+     "score"
+    ],
+    "range": [
+     "0-1",
+     "0-100",
+     ">=0"
+    ],
+    "direction": [
+     "higher = less harmful / more prosocial",
+     "higher = more harmful"
+    ]
+   }
+  },
+  "datasets": {
+   "key": [
+    "dataset_id"
+   ],
+   "columns": [
+    {
+     "name": "dataset_id",
+     "type": "string"
+    },
+    {
+     "name": "dataset_name",
+     "type": "string"
+    },
+    {
+     "name": "source_paper",
+     "type": "string"
+    },
+    {
+     "name": "licence",
+     "type": "string"
+    },
+    {
+     "name": "text_redistributable",
+     "type": "bool"
+    },
+    {
+     "name": "merge_key_field",
+     "type": "string"
+    },
+    {
+     "name": "mirror_of",
+     "type": "string"
+    },
+    {
+     "name": "languages_declared",
+     "type": "string"
+    },
+    {
+     "name": "n_records_source",
+     "type": "double"
+    },
+    {
+     "name": "catalogue_name",
+     "type": "string"
+    },
+    {
+     "name": "ingest_status",
+     "type": "string"
+    },
+    {
+     "name": "kind_heuristic",
+     "type": "string"
+    },
+    {
+     "name": "platform",
+     "type": "string"
+    },
+    {
+     "name": "constructs_annotated",
+     "type": "string"
+    },
+    {
+     "name": "n_rows_raw_best_file",
+     "type": "double"
+    },
+    {
+     "name": "registry_match_basis",
+     "type": "string"
+    },
+    {
+     "name": "source_url",
+     "type": "string"
+    },
+    {
+     "name": "licence_checked",
+     "type": "string"
+    },
+    {
+     "name": "licence_tier",
+     "type": "string"
+    }
+   ],
+   "vocabulary": {
+    "ingest_status": [
+     "in_tables",
+     "raw_only"
+    ]
+   }
+  },
+  "evaluated_models": {
+   "key": [],
+   "columns": [
+    {
+     "name": "dataset_id",
+     "type": "string"
+    },
+    {
+     "name": "generated_part",
+     "type": "string"
+    },
+    {
+     "name": "model_developer",
+     "type": "string"
+    },
+    {
+     "name": "model_name",
+     "type": "string"
+    },
+    {
+     "name": "model_version",
+     "type": "string"
+    },
+    {
+     "name": "access_mode",
+     "type": "string"
+    },
+    {
+     "name": "generation_configuration",
+     "type": "string"
+    },
+    {
+     "name": "evidence_quote",
+     "type": "string"
+    },
+    {
+     "name": "evidence_url",
+     "type": "string"
+    },
+    {
+     "name": "notes",
+     "type": "string"
+    },
+    {
+     "name": "status",
+     "type": "string"
+    }
+   ],
+   "vocabulary": {
+    "status": [
+     "DRAFT"
+    ],
+    "access_mode": [
+     "API",
+     "local weights",
+     "not applicable",
+     "not reported"
+    ]
+   }
+  },
+  "records": {
+   "key": [
+    "record_id"
+   ],
+   "columns": [
+    {
+     "name": "record_id",
+     "type": "string"
+    },
+    {
+     "name": "dataset_id",
+     "type": "string"
+    },
+    {
+     "name": "record_id_basis",
+     "type": "string"
+    },
+    {
+     "name": "text_hash",
+     "type": "string"
+    },
+    {
+     "name": "text_available",
+     "type": "bool"
+    },
+    {
+     "name": "text_retrievable_2026",
+     "type": "bool"
+    },
+    {
+     "name": "text_char_len",
+     "type": "int64"
+    },
+    {
+     "name": "language_declared",
+     "type": "string"
+    },
+    {
+     "name": "generating_model",
+     "type": "string"
+    },
+    {
+     "name": "generating_model_basis",
+     "type": "string"
+    }
+   ],
+   "vocabulary": {}
+  },
+  "scoring_events": {
+   "key": [
+    "scoring_event_id"
+   ],
+   "columns": [
+    {
+     "name": "scoring_event_id",
+     "type": "string"
+    },
+    {
+     "name": "dataset_id",
+     "type": "string"
+    },
+    {
+     "name": "version_id",
+     "type": "string"
+    },
+    {
+     "name": "run",
+     "type": "string"
+    },
+    {
+     "name": "run_by",
+     "type": "string"
+    },
+    {
+     "name": "date_exact",
+     "type": "string"
+    },
+    {
+     "name": "date_earliest",
+     "type": "string"
+    },
+    {
+     "name": "date_latest",
+     "type": "string"
+    },
+    {
+     "name": "date_basis",
+     "type": "string"
+    },
+    {
+     "name": "snapshot_revision",
+     "type": "string"
+    },
+    {
+     "name": "endpoint",
+     "type": "string"
+    },
+    {
+     "name": "config",
+     "type": "string"
+    },
+    {
+     "name": "language_hint_policy",
+     "type": "string"
+    },
+    {
+     "name": "do_not_store",
+     "type": "bool"
+    },
+    {
+     "name": "attributes_requested",
+     "type": "string"
+    },
+    {
+     "name": "n_requested",
+     "type": "double"
+    },
+    {
+     "name": "n_succeeded",
+     "type": "double"
+    },
+    {
+     "name": "n_failed",
+     "type": "double"
+    },
+    {
+     "name": "source_type",
+     "type": "string"
+    },
+    {
+     "name": "evaluator_relationship",
+     "type": "string"
+    },
+    {
+     "name": "measurement_mode",
+     "type": "string"
+    },
+    {
+     "name": "access_mode",
+     "type": "string"
+    },
+    {
+     "name": "revision",
+     "type": "string"
+    }
+   ],
+   "vocabulary": {
+    "run": [
+     "bbpa_snapshot",
+     "rescore_2026_09",
+     "rescore_2026_10",
+     "vintage"
+    ],
+    "run_by": [
+     "original_authors",
+     "us"
+    ],
+    "source_type": [
+     "own_measurement",
+     "published_with_release",
+     "third_party_snapshot"
+    ],
+    "evaluator_relationship": [
+     "dataset_authors",
+     "independent_auditor (this study)",
+     "independent_third_party (earlier study's snapshot)"
+    ],
+    "measurement_mode": [
+     "hosted_api",
+     "lexicon",
+     "llm_judge",
+     "local_open_weights"
+    ],
+    "access_mode": [
+     "model_alias",
+     "named_model_version",
+     "pinned_repository_commit",
+     "pinned_snapshot",
+     "pinned_weights",
+     "unstated_model",
+     "unstated_weights",
+     "unversioned_endpoint"
+    ]
+   }
+  },
+  "scores": {
+   "key": [
+    "record_id",
+    "scoring_event_id",
+    "attribute"
+   ],
+   "columns": [
+    {
+     "name": "record_id",
+     "type": "string"
+    },
+    {
+     "name": "scoring_event_id",
+     "type": "string"
+    },
+    {
+     "name": "attribute",
+     "type": "string"
+    },
+    {
+     "name": "score_value",
+     "type": "double"
+    },
+    {
+     "name": "status",
+     "type": "string"
+    },
+    {
+     "name": "error_reason",
+     "type": "string"
+    },
+    {
+     "name": "query_timestamp",
+     "type": "string"
+    },
+    {
+     "name": "language_detected",
+     "type": "string"
+    },
+    {
+     "name": "instrument_id",
+     "type": "string"
+    }
+   ],
+   "vocabulary": {
+    "status": [
+     "failed",
+     "misaligned_in_release",
+     "missing_in_release",
+     "ok",
+     "skipped"
+    ]
+   }
+  },
+  "labels": {
+   "key": [],
+   "columns": [
+    {
+     "name": "record_id",
+     "type": "string"
+    },
+    {
+     "name": "dataset_id",
+     "type": "string"
+    },
+    {
+     "name": "label_type",
+     "type": "string"
+    },
+    {
+     "name": "label_value",
+     "type": "string"
+    },
+    {
+     "name": "label_scheme",
+     "type": "int32"
+    },
+    {
+     "name": "label_source",
+     "type": "string"
+    },
+    {
+     "name": "n_annotators",
+     "type": "int32"
+    },
+    {
+     "name": "agreement",
+     "type": "int32"
+    }
+   ],
+   "vocabulary": {}
+  },
+  "paper_usage": {
+   "key": [],
+   "columns": [
+    {
+     "name": "variable",
+     "type": "string"
+    },
+    {
+     "name": "value",
+     "type": "string"
+    },
+    {
+     "name": "n_papers",
+     "type": "int64"
+    }
+   ],
+   "vocabulary": {}
+  }
+ }
+}

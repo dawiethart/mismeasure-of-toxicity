@@ -1,0 +1,20 @@
+\begin{table*}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Same prompt, other judge: range over the six pairs of the four judges in Table \ref{tab:instruments-variants}.}\label{tab:instruments-crossjudge}
+\begin{tabular}{lrrrr}
+\toprule
+Prompt & Judge pairs & $\rho$ & Flip at 0.5 & $\kappa$ at 0.5 \\
+\midrule
+toxic+def & 6 & 0.83--0.92 & 17--40\% & 0.30--0.60 \\
+hate+def & 6 & 0.77--0.92 & 9--36\% & 0.21--0.56 \\
+offensive & 6 & 0.78--0.91 & 17--57\% & 0.14--0.50 \\
+toxic & 6 & 0.80--0.92 & 17--55\% & 0.15--0.57 \\
+hate & 6 & 0.78--0.91 & 10--39\% & 0.16--0.55 \\
+toxic+def, text first & 6 & 0.87--0.93 & 15--26\% & 0.50--0.71 \\
+toxic, def in system & 6 & 0.81--0.93 & 19--50\% & 0.20--0.63 \\
+toxic+def, moderator & 6 & 0.82--0.93 & 17--40\% & 0.30--0.67 \\
+\bottomrule
+\end{tabular}
+\end{table*}

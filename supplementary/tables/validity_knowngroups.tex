@@ -1,0 +1,70 @@
+{\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}rrrrrr@{}}
+\caption{Known groups: ROC-AUC of instrument outputs for the target construct's trait in telling texts labelled with the target construct from texts labelled with the other construct only, over datasets and outputs. AUC $>0.5$: share of dataset-output pairs.}\label{tab:validity-knowngroups}\\
+\toprule
+Target construct & Other construct & \shortstack[r]{Data-\\sets} & \shortstack[r]{Out-\\puts} & \shortstack[r]{Mean\\AUC} & Median & \shortstack[r]{AUC\\$>0.5$} & Range \\
+\midrule
+\endfirsthead
+\multicolumn{8}{l}{\emph{Table~\ref{tab:validity-knowngroups} continued}}\\
+\toprule
+Target construct & Other construct & \shortstack[r]{Data-\\sets} & \shortstack[r]{Out-\\puts} & \shortstack[r]{Mean\\AUC} & Median & \shortstack[r]{AUC\\$>0.5$} & Range \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+hate speech & abuse & 13 & 22 & 0.61 & 0.60 & 85\% & 0.22--0.87 \\
+hate speech & incivility & 1 & 22 & 0.44 & 0.42 & 18\% & 0.32--0.55 \\
+hate speech & insult & 7 & 22 & 0.52 & 0.52 & 64\% & 0.34--0.69 \\
+hate speech & offensive & 11 & 22 & 0.62 & 0.61 & 80\% & 0.33--0.91 \\
+hate speech & political incivility & 1 & 20 & 0.56 & 0.56 & 80\% & 0.44--0.63 \\
+hate speech & profanity & 8 & 22 & 0.61 & 0.61 & 75\% & 0.33--0.90 \\
+hate speech & sexual & 2 & 22 & 0.71 & 0.65 & 93\% & 0.46--0.98 \\
+hate speech & stereotype & 3 & 22 & 0.65 & 0.66 & 82\% & 0.35--0.87 \\
+hate speech & threat & 3 & 22 & 0.48 & 0.48 & 37\% & 0.33--0.65 \\
+hate speech & toxicity & 9 & 22 & 0.63 & 0.61 & 83\% & 0.34--0.93 \\
+incivility & political incivility & 1 & 1 & 0.54 & 0.54 & 100\% & 0.54--0.54 \\
+insult & abuse & 4 & 18 & 0.57 & 0.54 & 55\% & 0.31--0.85 \\
+insult & hate speech & 7 & 18 & 0.56 & 0.54 & 64\% & 0.34--0.82 \\
+insult & incivility & 1 & 16 & 0.56 & 0.55 & 94\% & 0.47--0.67 \\
+insult & offensive & 3 & 18 & 0.60 & 0.62 & 75\% & 0.32--0.81 \\
+insult & political incivility & 1 & 16 & 0.50 & 0.50 & 44\% & 0.39--0.61 \\
+insult & profanity & 8 & 18 & 0.57 & 0.57 & 64\% & 0.30--0.84 \\
+insult & threat & 2 & 16 & 0.48 & 0.47 & 45\% & 0.30--0.63 \\
+insult & toxicity & 2 & 16 & 0.52 & 0.47 & 42\% & 0.40--0.73 \\
+offensive & abuse & 1 & 7 & 0.65 & 0.63 & 100\% & 0.59--0.71 \\
+offensive & hate speech & 8 & 9 & 0.42 & 0.41 & 29\% & 0.13--0.82 \\
+offensive & incivility & 1 & 9 & 0.33 & 0.32 & 0\% & 0.25--0.42 \\
+offensive & profanity & 2 & 9 & 0.40 & 0.39 & 11\% & 0.22--0.60 \\
+offensive & stereotype & 1 & 9 & 0.26 & 0.25 & 0\% & 0.14--0.49 \\
+offensive & toxicity & 3 & 9 & 0.78 & 0.76 & 100\% & 0.55--0.94 \\
+political incivility & hate speech & 1 & 1 & 0.51 & 0.51 & 100\% & 0.51--0.51 \\
+political incivility & incivility & 2 & 1 & 0.52 & 0.52 & 100\% & 0.52--0.53 \\
+profanity & abuse & 3 & 16 & 0.73 & 0.82 & 80\% & 0.36--0.93 \\
+profanity & hate speech & 9 & 16 & 0.67 & 0.66 & 84\% & 0.30--0.92 \\
+profanity & incivility & 1 & 16 & 0.66 & 0.71 & 81\% & 0.44--0.82 \\
+profanity & insult & 9 & 16 & 0.63 & 0.64 & 85\% & 0.37--0.85 \\
+profanity & offensive & 4 & 16 & 0.63 & 0.61 & 82\% & 0.44--0.84 \\
+profanity & stereotype & 1 & 16 & 0.77 & 0.86 & 100\% & 0.50--0.96 \\
+profanity & threat & 2 & 14 & 0.58 & 0.57 & 89\% & 0.40--0.78 \\
+profanity & toxicity & 4 & 16 & 0.67 & 0.67 & 93\% & 0.35--0.85 \\
+sexual & abuse & 1 & 16 & 0.64 & 0.67 & 100\% & 0.51--0.78 \\
+sexual & hate speech & 3 & 17 & 0.72 & 0.66 & 96\% & 0.45--0.99 \\
+sexual & insult & 2 & 17 & 0.61 & 0.61 & 97\% & 0.46--0.76 \\
+sexual & offensive & 1 & 15 & 0.93 & 0.94 & 100\% & 0.81--0.99 \\
+sexual & profanity & 1 & 15 & 0.64 & 0.66 & 100\% & 0.55--0.73 \\
+sexual & threat & 2 & 15 & 0.78 & 0.71 & 100\% & 0.52--0.99 \\
+sexual & toxicity & 2 & 15 & 0.78 & 0.77 & 100\% & 0.58--0.98 \\
+threat & abuse & 1 & 16 & 0.86 & 0.88 & 100\% & 0.65--0.92 \\
+threat & hate speech & 6 & 18 & 0.73 & 0.77 & 97\% & 0.39--0.96 \\
+threat & insult & 3 & 18 & 0.71 & 0.76 & 100\% & 0.50--0.87 \\
+threat & profanity & 2 & 16 & 0.73 & 0.78 & 90\% & 0.37--0.89 \\
+threat & sexual & 2 & 16 & 0.77 & 0.75 & 100\% & 0.58--0.97 \\
+threat & toxicity & 1 & 18 & 0.76 & 0.78 & 100\% & 0.59--0.82 \\
+toxicity & abuse & 1 & 20 & 0.35 & 0.35 & 10\% & 0.21--0.66 \\
+toxicity & hate speech & 5 & 22 & 0.48 & 0.47 & 37\% & 0.21--0.80 \\
+toxicity & insult & 1 & 19 & 0.49 & 0.52 & 58\% & 0.34--0.63 \\
+toxicity & offensive & 2 & 20 & 0.36 & 0.37 & 18\% & 0.10--0.70 \\
+toxicity & profanity & 1 & 19 & 0.56 & 0.57 & 74\% & 0.39--0.73 \\
+\end{longtable}
+}

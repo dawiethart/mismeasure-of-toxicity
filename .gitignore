@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+_venv/
+.venv/
+build/
+dist/
+# conversion outputs and downloads never belong in the repository
+/work/

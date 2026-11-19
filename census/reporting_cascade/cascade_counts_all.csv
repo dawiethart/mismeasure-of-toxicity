@@ -1,0 +1,8 @@
+group,uses,named,identifiable,configured,dated,release,date_only,configured_dated,configured_release,configured_date_only
+In-house fine-tuned,10496,4964,0,0,0,0,0,0,0,0
+LLM-as-judge,2790,2754,1143,945,1089,0,54,895,0,50
+Open-weight release,3424,3337,1013,376,0,1013,0,0,376,0
+Hosted API,1646,1638,180,104,95,0,85,32,0,72
+Lexicons and other,2280,1160,112,52,83,0,29,50,0,2
+Human or crowd annotation,1093,43,0,0,0,0,0,0,0,0
+TOTAL,21729,13896,2448,1477,1267,1013,168,977,376,124

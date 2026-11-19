@@ -1,0 +1,16 @@
+# Chat template as applied to the judge prompts: Qwen2.5 7B Instruct, Qwen2.5 72B Instruct (Qwen/Qwen2.5-7B-Instruct@a09a35458c; Qwen/Qwen2.5-72B-Instruct@495f39366e). \{user message\} is one of the prompts with the text filled in; the model answers after the last line. Rendered from the pinned tokenizer files with transformers 5.18.0; the runs passed the same template's token ids to vLLM.
+
+### without a system message (the three prompts)
+<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+{user message}<|im_end|>
+<|im_start|>assistant
+
+
+### with a system message (prompt variants only)
+<|im_start|>system
+{system message}<|im_end|>
+<|im_start|>user
+{user message}<|im_end|>
+<|im_start|>assistant

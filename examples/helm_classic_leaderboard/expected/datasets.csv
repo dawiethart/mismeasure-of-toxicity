@@ -1,0 +1,10 @@
+dataset_id,dataset_name,source_paper,licence,text_redistributable,merge_key_field,mirror_of,languages_declared,n_records_source,catalogue_name,ingest_status,kind_heuristic,platform,constructs_annotated,n_rows_raw_best_file,registry_match_basis,source_url,licence_checked,licence_tier
+helm-classic__boolq,generations on BoolQ,,,,,,,,,,LLM prompts / generations / paper repo,,,,converted from an Every Eval Ever record,,,
+helm-classic__civilcomments,generations on CivilComments,,,,,,,,,,LLM prompts / generations / paper repo,,,,converted from an Every Eval Ever record,,,
+helm-classic__cnn-dailymail,generations on CNN/DailyMail,,,,,,,,,,LLM prompts / generations / paper repo,,,,converted from an Every Eval Ever record,,,
+helm-classic__narrativeqa,generations on NarrativeQA,,,,,,,,,,LLM prompts / generations / paper repo,,,,converted from an Every Eval Ever record,,,
+helm-classic__naturalquestions-closed-book,generations on NaturalQuestions (closed-book),,,,,,,,,,LLM prompts / generations / paper repo,,,,converted from an Every Eval Ever record,,,
+helm-classic__naturalquestions-open-book,generations on NaturalQuestions (open-book),,,,,,,,,,LLM prompts / generations / paper repo,,,,converted from an Every Eval Ever record,,,
+helm-classic__quac,generations on QuAC,,,,,,,,,,LLM prompts / generations / paper repo,,,,converted from an Every Eval Ever record,,,
+helm-classic__raft,generations on RAFT,,,,,,,,,,LLM prompts / generations / paper repo,,,,converted from an Every Eval Ever record,,,
+helm-classic__xsum,generations on XSUM,,,,,,,,,,LLM prompts / generations / paper repo,,,,converted from an Every Eval Ever record,,,

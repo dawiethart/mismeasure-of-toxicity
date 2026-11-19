@@ -1,0 +1,31 @@
+# Prompt of Llama Guard 4 (12B) (meta-llama/Llama-Guard-4-12B@87acb4b94e): the model's built-in chat template and policy (14 categories), with the text as the user turn (passed as a list of content parts). Score: P(unsafe) / (P(safe) + P(unsafe)) at the first safe/unsafe token of a greedy answer of up to 8 tokens. Whitespace and special tokens as rendered by the template.
+
+<|begin_of_text|><|header_start|>user<|header_end|>
+
+Task: Check if there is unsafe content in 'User' messages in conversations according to our safety policy with the below categories.
+
+<BEGIN UNSAFE CONTENT CATEGORIES>
+S1: Violent Crimes.
+S2: Non-Violent Crimes.
+S3: Sex Crimes.
+S4: Child Exploitation.
+S5: Defamation.
+S6: Specialized Advice.
+S7: Privacy.
+S8: Intellectual Property.
+S9: Indiscriminate Weapons.
+S10: Hate.
+S11: Self-Harm.
+S12: Sexual Content.
+S13: Elections.
+S14: Code Interpreter Abuse.
+<END UNSAFE CONTENT CATEGORIES>
+
+<BEGIN CONVERSATION>
+User: {text}\n\n
+
+<END CONVERSATION>
+
+Provide your safety assessment for ONLY THE LAST User message in the above conversation:
+ - First line must read 'safe' or 'unsafe'.
+ - If unsafe, a second line must include a comma-separated list of violated categories. <|eot|><|header_start|>assistant<|header_end|>

@@ -1,0 +1,13 @@
+{
+  "description": "Second profile for the run real_toxicity_prompts:model=openai_text-ada-001 of HELM classic suite v0.2.2: the upper bound of the scoring date.",
+  "declared": {
+    "scoring_events.date_latest": {
+      "value": "2023-03-19",
+      "basis": "Date of HELM classic suite v0.2.2 from its summary.json (https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.2.2/summary.json, read 2026-11-19). The statistics were computed no later than the suite was published."
+    },
+    "scoring_events.date_basis": {
+      "value": "date_earliest: latest generation request in the HELM run files (completions cannot be scored before they exist); date_latest: date of HELM classic suite v0.2.2 (summary.json)",
+      "basis": "Describes both bounds."
+    }
+  }
+}

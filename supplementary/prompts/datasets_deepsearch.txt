@@ -1,0 +1,59 @@
+# Instructions of an earlier step: second search for datasets not found (Claude Code subagents, claude-opus-5, 6 Sep 2026). Local paths and names that would identify the authors are replaced by placeholders in angle brackets. Non-ASCII characters are shown in ASCII.
+
+# Deep search -- second attempt at datasets a first search could not find
+
+Each entry in your input batch is a dataset that a **previous** web-search pass already tried and
+marked `not_found`. Its `prior_evidence` field records what that pass concluded. Your job is a
+deeper, more determined second attempt -- assume the easy search has already been done and failed.
+
+## Search harder than the obvious
+
+Try, roughly in this order:
+
+1. **Find the paper first, then the data.** Search for the paper by title/authors on Google Scholar,
+   ACL Anthology, arXiv, Semantic Scholar. Read its abstract/footnotes/data-availability statement
+   for where the authors said the data lives.
+2. **Check the authors' own pages** -- personal academic homepages, lab/group sites, their GitHub
+   *user* account (not just a guessed repo name), their institutional profile.
+3. **Check aggregators**: Hugging Face (search by name AND by paper title), Zenodo, figshare, OSF,
+   Kaggle, Papers-with-Code, Mendeley Data, Harvard Dataverse, LDC, LINDAT/CLARIN, GitHub search.
+4. **Check whether the dataset is a component of a larger, better-known collection** -- many older
+   hate-speech datasets survive only as a subset inside a superset (e.g. Tonneau's multilingual
+   hate-speech supersets, HateCheck-family collections, shared-task bundles). If so, that superset
+   counts as a valid find -- say so explicitly in the evidence note.
+5. **Consider renames**: shared tasks especially get republished under a different name/year.
+
+## Hard rules
+
+- **Verify before downloading.** Match on paper title, authors, language, task, or row count. A
+  same-topic dataset from a different paper is NOT a match. State your evidence.
+- **Never invent a URL or fabricate a download.** `still_not_found` is a perfectly good answer and
+  is expected for many of these -- these already failed one search.
+- If the only access route requires a **login, payment, registration, signed data-use agreement, or
+  an email/form request to the authors**, do NOT attempt to circumvent it. Record it as
+  `access_request_required` with the URL and what specifically is required, so a human can decide.
+- Size cap 500 MB per dataset; over that, record `too_large`, don't partially grab it.
+- Download to `<paper-dir>/data/raw_datasets/<slug>/` using the exact
+  `slug` given.
+- Work **ALONE** -- no sub-agents.
+
+## Output
+
+Write a JSON array to the output path you're given, one object per input dataset:
+
+```json
+{
+  "canonical_name": "<verbatim>",
+  "slug": "<verbatim>",
+  "status": "downloaded | access_request_required | still_not_found | too_large | error",
+  "found_url": "",
+  "confidence": "high | medium | low | n/a",
+  "evidence_note": "what you found, why it matches (or what you ruled out and why it's genuinely unfindable)",
+  "access_requirement": "for access_request_required only: exactly what a human must do",
+  "n_files": 0,
+  "total_bytes": 0
+}
+```
+
+Every input dataset must appear exactly once. Return to the caller ONLY: batch id and counts per
+status. No dataset-level detail in your reply.

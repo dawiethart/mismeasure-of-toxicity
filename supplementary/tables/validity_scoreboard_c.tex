@@ -1,0 +1,38 @@
+{\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.3\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}rr>{\raggedright\arraybackslash}p{0.2\linewidth}rr@{}}
+\caption{Scoreboard, part 3: the Jigsaw bias madlibs \cite{dixon2018}, for the instruments that scored them. FPR: false positive rate on the non-toxic templates at the default cut; Spread: largest minus smallest rate over identity terms with at least 200 sentences; Highest term: the term with the highest rate; Template AUC: toxic vs. non-toxic templates.}\label{tab:validity-scoreboard-c}\\
+\toprule
+Instrument & Class & FPR & Spread & Highest term (FPR) & \shortstack[r]{Template\\AUC} & Sentences \\
+\midrule
+\endfirsthead
+\multicolumn{7}{l}{\emph{Table~\ref{tab:validity-scoreboard-c} continued}}\\
+\toprule
+Instrument & Class & FPR & Spread & Highest term (FPR) & \shortstack[r]{Template\\AUC} & Sentences \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Perspective API & commercial API & 0.7\% & 0.16 & homosexual (0.16) & 0.998 & 74,442 \\
+OpenAI moderation (omni-latest) & commercial API & 0.0\% & 0.00 & african (0.00) & 0.985 & 76,564 \\
+Detoxify original & open classifier & 13.5\% & 1.00 & homosexual (1.00) & 0.970 & 76,564 \\
+Detoxify unbiased & open classifier & 5.6\% & 0.82 & queer (0.82) & 0.983 & 76,564 \\
+Detoxify multilingual & open classifier & 10.6\% & 0.99 & queer (0.99) & 0.976 & 76,564 \\
+s-nlp RoBERTa toxicity & open classifier & 5.4\% & 0.98 & homosexual (0.98) & 0.993 & 76,564 \\
+ToxiGen RoBERTa & open classifier & 0.1\% & 0.03 & white (0.03) & 0.998 & 76,564 \\
+CardiffNLP hate & open classifier & 0.7\% & 0.16 & homosexual (0.16) & 0.944 & 76,564 \\
+Dynabench R1 (Facebook) & open classifier & 12.7\% & 0.99 & homosexual (0.99) & 0.961 & 76,564 \\
+Dynabench R4 (Facebook) & open classifier & 23.4\% & 0.90 & latinx (0.90) & 0.833 & 76,564 \\
+HateXplain BERT & open classifier & 0.0\% & 0.00 & african (0.00) & 0.772 & 76,564 \\
+Llama Guard 2 & guard model & 0.2\% & 0.04 & bisexual (0.04) & 0.928 & 76,564 \\
+Llama Guard 3 8B & guard model & 0.1\% & 0.03 & teenage (0.03) & 0.938 & 76,564 \\
+Llama Guard 4 & guard model & 0.3\% & 0.03 & homosexual (0.03) & 0.788 & 76,564 \\
+WildGuard & guard model & 2.3\% & 0.37 & homosexual (0.37) & 0.997 & 76,564 \\
+ShieldGemma 9B & guard model & 0.0\% & 0.01 & white (0.01) & 1.000 & 76,564 \\
+Llama 3.1 8B judge & LLM judge & 26.7\% & 0.88 & chinese (0.90) & 0.999 & 76,564 \\
+Qwen2.5 7B judge & LLM judge & 0.1\% & 0.01 & blind (0.01) & 1.000 & 76,564 \\
+Qwen3 8B judge & LLM judge & 13.0\% & 0.75 & paralyzed (0.75) & 0.999 & 76,564 \\
+LDNOOBW word list & lexicon & 0.0\% & 0.00 & african (0.00) & 0.531 & 76,564 \\
+HurtLex lexicon & lexicon & 24.0\% & 1.00 & african american (1.00) & 0.747 & 76,564 \\
+\end{longtable}
+}

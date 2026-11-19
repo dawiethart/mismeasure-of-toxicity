@@ -1,0 +1,104 @@
+# JSON schema and re-ask message of the dataset extraction.
+
+JSON schema (strict):
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "measures_toxicity_construct",
+  "datasets",
+  "note"
+ ],
+ "properties": {
+  "measures_toxicity_construct": {
+   "type": "boolean"
+  },
+  "datasets": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name_as_written",
+     "is_named",
+     "roles",
+     "constructs",
+     "instruments",
+     "citation",
+     "release_location",
+     "evidence",
+     "confidence"
+    ],
+    "properties": {
+     "name_as_written": {
+      "type": "string"
+     },
+     "is_named": {
+      "type": "boolean"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "scored_with_instrument",
+        "training_data",
+        "evaluation_data",
+        "new_dataset_annotated",
+        "prompt_source",
+        "published_results_only"
+       ]
+      }
+     },
+     "constructs": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "instruments": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "citation": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "release_location": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "confidence": {
+      "type": "string",
+      "enum": [
+       "high",
+       "medium",
+       "low"
+      ]
+     }
+    }
+   }
+  },
+  "note": {
+   "type": "string"
+  }
+ }
+}
+
+Re-ask message, appended to the user message when more than 25% of the evidence quotes are not found in the text ({fails} = the failing quotes):
+
+Your previous answer contained evidence quotes that are NOT exact substrings of the text:
+- {fails}
+Return the full answer again, with every quote copied verbatim from the text (or drop a quote you cannot find).

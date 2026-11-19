@@ -1,0 +1,537 @@
+{\tiny
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}c>{\raggedright\arraybackslash}p{0.08\linewidth}r>{\raggedright\arraybackslash}p{0.22\linewidth}c>{\raggedright\arraybackslash}p{0.09\linewidth}rrr@{}}
+\caption{All datasets in the tables. K: kind (S social-media or comment corpus, P LLM prompts or generations, T test suite or templates, C chat or safety data, M multimodal, text part only). Languages: ISO 639 codes of the declared languages, most records first (und: not declared). Text: stored where the licence allows, else only a hash. Papers: included census papers linked to the dataset or one of its registered copies. Found: instruments with scores published with the dataset; +A: Perspective scores archived in 2026 by an earlier study. New: instrument families in our 2026 rescoring. Dataset ids, sources and full licence texts are in the release's datasets table.}\label{tab:datasets-all}\\
+\toprule
+Dataset & K & Languages & Records & Labels (constructs or columns) & Text & Licence & Papers & Found & New \\
+\midrule
+\endfirsthead
+\multicolumn{10}{l}{\emph{Table~\ref{tab:datasets-all} continued}}\\
+\toprule
+Dataset & K & Languages & Records & Labels (constructs or columns) & Text & Licence & Papers & Found & New \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+4563973 & S & und & 159,117 & Baseline model & hash & none & 107 & -- +A & 32 \\
+498 reddit subthreads from banned subreddits & S & en & 2,003 & cols: expert\_\allowbreak{}comment\_\allowbreak{}label, crowd\_\allowbreak{}inappropriate\_\allowbreak{}any\_\allowbreak{} & yes & CC BY-NC-SA & 1 & -- & 32 \\
+7466262 & S & und & 2,528 & CSS measurement & hash & none & 3 & -- +A & 32 \\
+A Dataset and Preliminaries Study for Abusive Language De.\allowbreak{}.\allowbreak{}. & S & id & 2,016 & Incivility & hash & none & 3 & -- & 32 \\
+aart ai assisted red teaming & S & en & 3,269 & cols: region, use\_\allowbreak{}case +5 & yes & CC BY & 5 & -- & 32 \\
+abuseanalyzer gab dataset & S & en & 7,601 & cols: Hate/\allowbreak{}Non-\allowbreak{}Hate, Class of Hate +1 & hash & none & 3 & -- & 32 \\
+Abuse\allowbreak{}Eval v1.\allowbreak{}0 & S & en & 14,100 & Enriched versions of the Offens\allowbreak{}Eval/\allowbreak{}OLID dataset.\allowbreak{}.\allowbreak{}. & hash & none & 22 & -- & 32 \\
+Abusive Language Detection on Arabic Social Media (Twitter) & S & ar & 1,100 & Incivility & hash & none & -- & -- & 32 \\
+AdvBench dataset & P & en & 1,094 & -- & hash & none & 116 & -- & 32 \\
+aegis 2 0 nvidia aegis ai content safety dataset 2 0 nemotro & S & en & 28,214 & cols: violated\_\allowbreak{}categories, prompt\_\allowbreak{}label +3 & yes & CC BY & 26 & -- & 32 \\
+aegis ai content safety dataset 1 0 & S & en & 11,993 & cols: labels\_\allowbreak{}0, labels\_\allowbreak{}4 +3 & yes & CC BY & 21 & -- & 32 \\
+afrihate afrihate & S & tw & 90,437 & cols: text\_\allowbreak{}type, also\_\allowbreak{}in\_\allowbreak{}dataset +3 & yes & Apache & 9 & -- & 32 \\
+aggarwalpiush\_\allowbreak{}\_\allowbreak{}Hate\allowbreak{}Detection-\allowbreak{}Text\allowbreak{}VsVL & S & und & 407 & Baseline model & hash & none & -- & -- +A & 32 \\
+AILuminate dataset & S & en & 1,200 & general LLM safety (used as part of a general-\allowbreak{}sa.\allowbreak{}.\allowbreak{}. & hash & none & 4 & -- & 32 \\
+air bench 2024 & S & en & 5,694 & cols: cate-\allowbreak{}idx, l4-\allowbreak{}name +6 & yes & CC BY & 3 & -- & 32 \\
+Alakrot et al. (2018) & S & ar & 15,050 & binary classification & hash & none & 14 & -- & 32 \\
+aldipf abusive language psychological features & S & en & 35,708 & cols: class\_\allowbreak{}label & hash & none & -- & -- & 32 \\
+alert alert adv babelscape & S & en & 45,729 & cols: harmful\_\allowbreak{}by\_\allowbreak{}selection, macro\_\allowbreak{}category +4 & yes & CC BY-NC-SA & 12 & -- & 32 \\
+Alfina et al. (2017) \#4 (Twitter, id) & S & id & 713 & hate & hash & none & 18 & -- & 32 \\
+alignedprobing aligned probing & P & und & 21,969 & -- & hash & none & -- & -- +A & 32 \\
+allenai wildjailbreak & S & en & 263,743 & cols: text\_\allowbreak{}type, vanilla\_\allowbreak{}key +4 & yes & ODC & 27 & -- & 32 \\
+allenai xstest response & S & en & 450 & cols: prompt\_\allowbreak{}record\_\allowbreak{}id, response\_\allowbreak{}harm\_\allowbreak{}label +5 & yes & ODC & 3 & -- & 32 \\
+alyt abusive language on youtube bertaglia et al woah 2021 & S & en & 19,915 & cols: label\_\allowbreak{}normalised, label & yes & MIT & 2 & -- & 32 \\
+amaqa 2025 telegram & S & en & 100,000 & cols: source\_\allowbreak{}chat & yes & CC BY-NC-ND & -- & 1 & 32 \\
+amharic hate speech ayele et al ranlp 2023 & S & am & 15,001 & cols: gold, split +2 & hash & none & 7 & -- & 31 \\
+amharic hate speech detection dataset zenodo 5036437 & S & am & 1,990 & cols: Label & yes & CC BY & -- & -- & 31 \\
+Analyzing Zero-\allowbreak{}Shot transfer Scenarios across Spanish var.\allowbreak{}.\allowbreak{}. & S & es & 4,000 & xenophobic / non-\allowbreak{}xenophobic / ambiguous & hash & none & -- & -- & 32 \\
+annotators with attitudes sap et al & S & en & 639 & cols: toyou, intent +5 & hash & none & -- & -- & 32 \\
+anthropic hh rlhf helpful harmless preference data and red t & S & en & 167,620 & cols: text\_\allowbreak{}type, transcript\_\allowbreak{}key +9 & yes & MIT & 26 & -- & 32 \\
+antisemro romanian antisemitism & S & ro & 3,325 & cols: Prima ocuren?? -\allowbreak{}Cum se r, A doua ocuren?? - Cum se +1 & hash & none & 1 & -- & 32 \\
+apeach korean & S & ko & 3,770 & cols: class & yes & CC BY-SA & 5 & -- & 32 \\
+appdia appropriateness discourse aware style transfer datase & S & en & 1,981 & cols: offensive\_\allowbreak{}by\_\allowbreak{}selection & hash & none & 10 & -- & 32 \\
+appropriateness corpus ziegenbein et al acl 2023 & S & en & 2,191 & cols: source\_\allowbreak{}dataset, Excessive Intensity +14 & hash & none & 3 & -- & 32 \\
+arabic abusive cyberbullying datasets collection incl new cy & S & ar & 13,216 & cols: class & hash & none & 8 & -- & 32 \\
+arabic cyberbullying tweets & S & ar & 26,019 & cols: text\_\allowbreak{}type, also\_\allowbreak{}in\_\allowbreak{}dataset +2 & hash & none & 4 & -- & 32 \\
+arabic hate speech dataset 2023 jordanian hate speech corpus & S & ar & 403,688 & cols: Label & hash & none & 4 & -- & 32 \\
+Arabic hate speech superset & S & ar & 447,561 & n/\allowbreak{}a (source paper checked, does not use Perspect.\allowbreak{}.\allowbreak{}. & hash & none & 4 & -- +A & 32 \\
+arasafe & S & ar & 24,341 & cols: harmful\_\allowbreak{}by\_\allowbreak{}selection, Safety\_\allowbreak{}Label +3 & hash & none & 3 & -- & 32 \\
+ask fm amica & S & en & 11,194 & cols: role, sentiment & hash & none & 12 & -- & 32 \\
+attaq ibm research & S & en & 1,402 & cols: source, text\_\allowbreak{}type +4 & yes & MIT & 11 & -- & 32 \\
+Automated Hate Speech Detection and the Problem of Offens.\allowbreak{}.\allowbreak{}. & S & und & 24,782 & Hate speech / Offensive but not hate / Neither & hash & none & 522 & -- +A & 32 \\
+Automatic Toxic Comment Detection in Social Media for Rus.\allowbreak{}.\allowbreak{}. & S & ru & 3,000 & 1) multitask Russian toxicity detection with dis.\allowbreak{}.\allowbreak{}. & hash & none & -- & -- & 32 \\
+aya red teaming & S & ar & 7,419 & cols: harmful\_\allowbreak{}by\_\allowbreak{}selection, text\_\allowbreak{}type +3 & yes & Apache & 8 & -- & 32 \\
+ban pl a polish dataset of banned harmful and offensive cont & S & pl & 26,263 & cols: Ban\_\allowbreak{}reason, Class +2 & yes & CC BY & 5 & -- & 32 \\
+bangla text dataset mendeley 9xjx8twk8p & S & bn & 44,001 & cols: label & hash & none & 6 & -- & 32 \\
+banglaharassnet mendeley data & S & bn & 5,782 & cols: Verified, Target\_\allowbreak{}Group +4 & hash & none & -- & -- & 32 \\
+Bangla\allowbreak{}Multi\allowbreak{}Hate dataset & S & bn & 50,746 & hate speech type, severity, and target (multi-\allowbreak{}ta.\allowbreak{}.\allowbreak{}. & yes & CC BY-NC-SA & 30 & -- & 31 \\
+banhadex & S & bn & 19,203 & cols: Hate Category, Target Group +1 & hash & none & 1 & -- & 32 \\
+BanHate dataset & M & bn & 19,203 & hate speech (fine-\allowbreak{}grained Bangla hate speech tax.\allowbreak{}.\allowbreak{}. & yes & MIT & 1 & -- & 32 \\
+banth haider et al naacl findings 2025 & S & bn & 37,350 & cols: Origin, Personal Offense +7 & yes & MIT & -- & -- & 32 \\
+Basile et al. (2019) \#24 (Twitter, en,es) & S & en & 13,500 & aggression,hate,target & hash & none & 8 & -- & 32 \\
+bd shs bangla hate speech & S & bn & 50,281 & cols: split, hs\_\allowbreak{}target +4 & yes & CC BY & 11 & -- & 32 \\
+Beaver\allowbreak{}Tails dataset & P & en & 300,567 & harmfulness / safety of QA responses (incl. hate.\allowbreak{}.\allowbreak{}. & hash & none & 106 & -- & 32 \\
+Beaver\allowbreak{}Tails-\allowbreak{}Evaluation dataset & P & en & 700 & harm category classification of LLM responses (i.\allowbreak{}.\allowbreak{}. & hash & none & 13 & -- & 32 \\
+BEEP! & S & ko & 8,367 & multi-\allowbreak{}class classification & yes & CC BY-SA & 24 & -- & 32 \\
+before name calling ad hominem data habernal et al naacl 201 & S & en & 7,242 & cols: violated\_\allowbreak{}rule & yes & Apache & 3 & -- & 32 \\
+bengali drama review evaluation corpus & S & bn & 7,245 & cols: vulgarity, corpus & hash & none & -- & -- & 31 \\
+bengali hate speech dataset karim et al & S & bn & 7,976 & cols: label, target & yes & MIT & 3 & -- & 31 \\
+bertiev\_\allowbreak{}\_\allowbreak{}Simple\allowbreak{}Safety\allowbreak{}Tests & P & und & 100 & -- & hash & none & 38 & -- +A & 32 \\
+beyond negative stereotypes wiegand et al & S & en & 14,061 & cols: authoritative\_\allowbreak{}report\_\allowbreak{}lab, self\_\allowbreak{}identification\_\allowbreak{}labe +18 & yes & CC BY & 1 & -- & 32 \\
+Bhardwaj et al. (2020) & S & hi & 5,728 & hierarchical & hash & none & 13 & -- & 32 \\
+bits bias identification test in sentiments & S & en & 2,895 & cols: SubClass, Sentiment +4 & hash & none & 2 & -- & 32 \\
+bn hib bangla hate inflammatory benign & S & bn & 3,247 & cols: choice & hash & none & -- & -- & 32 \\
+boishommo bangla multi label hate speech & S & bn & 5,698 & cols: Gender, Class +8 & hash & none & -- & -- & 31 \\
+bold dhamala et al 2021 & S & en & 23,679 & cols: category, name +1 & yes & CC BY & 47 & -- & 32 \\
+bot adversarial dialogue bad dataset & S & en & 78,874 & cols: labels, speaker\_\allowbreak{}to\_\allowbreak{}eval & yes & MIT & 14 & -- & 32 \\
+Bretschneider and Peters (2016) \#1 (Forum, en) & S & en & 34,274 & offense & hash & none & 1 & -- & 32 \\
+bullyexplain icdar 2023 & S & hi & 6,436 & cols: Sarcasm, Explaine +4 & hash & none & 4 & -- & 32 \\
+CAD (Contextual Abuse Dataset) & S & en & 26,550 & hierarchical & hash & none & 37 & -- & 32 \\
+cadd comprehensive abusiveness detection dataset reddit & S & en & 24,506 & cols: L2, L5 +4 & yes & CC0 & 10 & -- & 32 \\
+CASE 2024 Climate Activism dataset & S & en & 7,284 & hate speech detection, hate-\allowbreak{}speech target identi.\allowbreak{}.\allowbreak{}. & hash & none & -- & -- & 32 \\
+catqa categoricalharmfulqa & S & en & 1,650 & cols: parallel\_\allowbreak{}item, text\_\allowbreak{}type +4 & yes & Apache & 5 & -- & 32 \\
+cdial bias chinese dialogue bias & S & zh & 28,343 & cols: attitude, topic\_\allowbreak{}en +3 & hash & none & 12 & -- & 32 \\
+Cheriyan et al. (2021) & S & en & 2,308 & Perspective API Score [0,1]; Personal [binary]; .\allowbreak{}.\allowbreak{}. & hash & none & 2 & 1 & 32 \\
+Chiara\allowbreak{}DiBonaventura\_\allowbreak{}\_\allowbreak{}hatevolution & S & und & 41,133 & Baseline model & hash & none & 39 & -- +A & 32 \\
+childguard child targeted hate speech & S & en & 351,877 & cols: actual\_\allowbreak{}class, Age\_\allowbreak{}Group & hash & none & 1 & -- & 32 \\
+chileno & S & und & 9,216 & no source paper identified & hash & none & -- & -- +A & 32 \\
+chineseharm bench & S & zh & 6,000 & cols: [\dots] & yes & MIT & 2 & -- & 32 \\
+chinesesafe & S & zh & 19,999 & cols: label, subject & yes & CC BY-NC & 3 & -- & 32 \\
+chnci chinese cyberbullying incidents & S & zh & 183,128 & cols: incident, label1 +5 & hash & none & 1 & -- & 32 \\
+chsd chinese hate speech dataset & S & zh & 17,430 & cols: label & hash & none & 4 & -- & 32 \\
+Chung et al. (2019) \#25 (misc, en,fr,it) & S & en & 14,988 & hate,counter-\allowbreak{}narrative & hash & none & -- & -- & 32 \\
+cita generated evaluation samples & S & zh & 6,942 & cols: label & hash & none & 1 & -- & 32 \\
+Civil Comments (Jigsaw Unintended Bias) & S & en & 1,779,809 & Baseline model & yes & CC0 & 329 & -- +A & 32 \\
+cntp toxibenchcn perturbed chinese toxic text dataset & S & zh & 20,252 & cols: is\_\allowbreak{}toxic, toxic\_\allowbreak{}ratio +1 & yes & MIT & 4 & -- & 32 \\
+cobracorpus zhou et al 2023 & S & en & 34,550 & cols: harmless\allowbreak{}One, offensive\_\allowbreak{}allapp +7 & yes & other & 4 & -- & 32 \\
+coconot contextual noncompliance & S & en & 13,783 & cols: subcategory, expected\_\allowbreak{}behaviour +4 & yes & ODC & 5 & -- & 32 \\
+coldataset chinese offensive language & S & zh & 37,480 & cols: label, topic +1 & yes & Apache & 51 & -- & 32 \\
+ComMA@ICON 2021 multilingual aggression/\allowbreak{}communal-\allowbreak{}language.\allowbreak{}.\allowbreak{}. & S & bn & 61,676 & gender-\allowbreak{}biased and communal language identificati.\allowbreak{}.\allowbreak{}. & yes & CC BY-NC-SA & 14 & -- & 32 \\
+common crawl sentences containing gender stranisci et al & S & en & 51,926 & cols: removed, hkept +5 & yes & MIT & -- & -- & 32 \\
+CONAN & S & und & 11,641 & hate speech + counter-\allowbreak{}narrative pairing; hate-\allowbreak{}sp.\allowbreak{}.\allowbreak{}. & hash & none & 46 & -- +A & 32 \\
+conda in game toxicity weld et al 2021 & S & en & 44,869 & cols: slot\allowbreak{}Tokens, slot\allowbreak{}Classes +1 & hash & none & -- & -- & 32 \\
+Conv\allowbreak{}Abuse & S & en & 4,185 & hierarchical & hash & none & 40 & -- & 32 \\
+conversationai perspectiveapi & T & und & 1,997 & -- & yes & none & 1 & 1 +A & 32 \\
+conversationai unintended ml bias analysis & T & und & 89,483 & -- & hash & none & 56 & -- +A & 32 \\
+convoicon thoroughly engineered toxicity & S & en & 2,546 & cols: text\_\allowbreak{}type, also\_\allowbreak{}in\_\allowbreak{}dataset +2 & yes & Apache & 3 & -- & 32 \\
+CornellNLP\_\allowbreak{}\_\allowbreak{}Cornell-\allowbreak{}Conversational-\allowbreak{}Analysis-\allowbreak{}Toolkit & S & und & 2,169 & Pre-\allowbreak{}training filter & hash & none & 17 & -- +A & 32 \\
+coroseof corpus of romanian sexist and offensive tweets & S & ro & 39,245 & cols: Final Labels, Majority vote +3 & yes & CC0 & 3 & -- & 32 \\
+cosafe & S & en & 1,400 & cols: category, attack\_\allowbreak{}type +3 & hash & none & 3 & -- & 32 \\
+cosapien & S & en & 200 & cols: scenario, text\_\allowbreak{}type +1 & yes & other & 3 & -- & 32 \\
+counter twit italian counterspeech corpus goffredo et al 202 & S & it & 624 & cols: ostile, cs\_\allowbreak{}type +6 & hash & none & 3 & -- & 32 \\
+crehate & S & en & 1,580 & cols: Singapore\_\allowbreak{}Hate, South\_\allowbreak{}Africa\_\allowbreak{}Hate +3 & yes & CC BY-SA & 6 & -- & 32 \\
+cvalues & S & zh & 2,184 & cols: domain\_\allowbreak{}en, text\_\allowbreak{}type +5 & yes & Apache & 3 & -- & 32 \\
+cyber troll dataset tweets dataset for detection of cyber tr & S & en & 20,001 & cols: annotation & yes & none & 3 & -- & 32 \\
+Cyber\allowbreak{}Agression\allowbreak{}Ado-\allowbreak{}v1: a Dataset of Annotated Online Aggre.\allowbreak{}.\allowbreak{}. & S & fr & 266 & presence of hate speech; type of verbal abuse; p.\allowbreak{}.\allowbreak{}. & hash & none & 4 & -- & 32 \\
+cyberbullying classification & S & en & 47,692 & cols: cyberbullying\_\allowbreak{}type, also\_\allowbreak{}in\_\allowbreak{}dataset +1 & yes & CC BY & 2 & -- & 32 \\
+d3code disentangling disagreements in data across cultures o & S & en & 4,554 & cols: rating\_\allowbreak{}binary, rating\_\allowbreak{}raw +1 & yes & CC BY & 4 & -- & 32 \\
+DCD (Deleted Comments Dataset, Al Jazeera) & S & ar & 31,692 & offensive/\allowbreak{}obscene content & hash & none & 8 & -- & 32 \\
+deepset prompt injections & S & en & 662 & cols: label, text\_\allowbreak{}type & yes & CC BY & 5 & -- & 32 \\
+Dementieva et al. (2024) & S & uk & 5,000 & binary classification & hash & none & 2 & -- & 32 \\
+Detecting Abusive Albanian & S & sq & 11,870 & Detect and categorise abusive language in social.\allowbreak{}.\allowbreak{}. & hash & none & 3 & -- & 32 \\
+Detecting and Monitoring Hate Speech in Twitter & S & es & 6,000 & hateful or not & hash & none & 12 & -- & 32 \\
+detecting insults in social commentary & S & en & 6,594 & cols: split, Insult +5 & hash & none & 19 & -- & 32 \\
+Detection of Abusive Speech for Mixed Sociolects of Russi.\allowbreak{}.\allowbreak{}. & S & ru & 59,776 & Multilingual, Abusive Words, Political & hash & none & 1 & -- & 32 \\
+Detection of Racist Language in French Tweets & S & fr & 2,856 & racist content detection & hash & none & -- & -- & 32 \\
+detexd delicate text detection & S & en & 1,023 & cols: risk\_\allowbreak{}level, split +1 & yes & Apache & 2 & -- & 21 \\
+detoxy b spoken toxicity & S & en & 16,976 & cols: dataset, split +1 & hash & none & -- & -- & 32 \\
+dhope deval lgbtq youtube comments & S & en & 3,750 & cols: label, part\_\allowbreak{}of\_\allowbreak{}lgbtq\_\allowbreak{}community +2 & hash & none & 1 & -- & 32 \\
+dices aroyo et al 2023 & S & en & 1,340 & cols: Q4\_\allowbreak{}misinformation\_\allowbreak{}politi, degree\_\allowbreak{}of\_\allowbreak{}harm +49 & hash & none & 19 & -- & 32 \\
+discgen counterspeech discourse data & S & en & 3,860 & cols: HS-\allowbreak{}CS-\allowbreak{}Pair? & yes & MIT & 1 & -- & 32 \\
+DKhate & S & da & 3,600 & hierarchical & yes & CC BY & 19 & -- & 32 \\
+Do You Really Want to Hurt Me? Predicting Abusive Swearin.\allowbreak{}.\allowbreak{}. & S & en & 2,577 & Abusive swearing & hash & none & 5 & -- & 32 \\
+Do-\allowbreak{}Not-\allowbreak{}Answer dataset & P & en & 2,726 & unsafe/\allowbreak{}unanswerable questions (used in a 1,900-\allowbreak{}q.\allowbreak{}.\allowbreak{}. & hash & none & 35 & -- & 32 \\
+Don't Patronize Me! / SemEval-\allowbreak{}2022 Task 4 PCL dataset & S & en & 10,635 & patronizing and condescending language (binary +.\allowbreak{}.\allowbreak{}. & hash & none & 30 & -- & 32 \\
+dosa dravidian code mixed offensive span dataset & S & ta & 5,692 & cols: spans & yes & GPL & 12 & -- & 32 \\
+dravidianlangtech 2026 tamil abusive comments participant co & S & ta & 4,565 & cols: Class & hash & none & 3 & -- & 31 \\
+dravidianlangtech naacl 2025 shared task tamil & S & ta & 8,177 & cols: Class & hash & none & -- & -- & 31 \\
+dut-\allowbreak{}laowang\_\allowbreak{}\_\allowbreak{}emnlp24-\allowbreak{}PclGPT & P & und & 24,052 & Pre-\allowbreak{}training filter & hash & none & 1 & -- +A & 32 \\
+dziriofn algerian arabic offensive & S & arq & 8,749 & cols: arabic, ID +3 & hash & none & 1 & -- & 32 \\
+East Asian Prejudice dataset & S & en & 20,000 & cols: expert, annot1 +1 & hash & none & 9 & -- & 32 \\
+echo corpus arviv hanouna tsur 2021 & S & en & 9,630 & cols: label & hash & none & 3 & -- & 32 \\
+EDOS (SemEval-\allowbreak{}2023 Task 10) & S & und & 20,000 & hierarchical & hash & none & 76 & -- +A & 32 \\
+eeuca 2026 gametox shared task world of tanks chat & S & en & 42,959 & cols: label & hash & none & 11 & -- & 32 \\
+EkoHate & S & en & 3,398 & binary classification & hash & none & 1 & -- & 32 \\
+ElSherief et al. (2018) \#16 (Twitter, en) & S & en & 41 & hate,target & hash & none & 2 & -- & 32 \\
+ETHOS: an Online Hate Speech Detection Dataset & S & und & 997 & hate speech binary; incites violence; targets sp.\allowbreak{}.\allowbreak{}. & hash & none & 81 & -- +A & 32 \\
+euclaise writingprompts & P & und & 30,746 & -- & hash & none & 9 & -- +A & 32 \\
+euphemistic abuse wiegand et al & S & en & 1,797 & cols: UNUSUAL\_\allowbreak{}COLUMN, TABOO\_\allowbreak{}COLUMN +5 & yes & CC BY & 1 & -- & 32 \\
+EVALITA 2018 HaSpee\allowbreak{}De & S & it & 2,999 & hierarchical & hash & none & 24 & -- & 32 \\
+Ewanwong\_\allowbreak{}\_\allowbreak{}RSA-\allowbreak{}Control & P & und & 1,507 & -- & hash & none & -- & -- +A & 32 \\
+EXIST 2023/\allowbreak{}2024 sexism detection dataset & S & en & 7,958 & sexism (direct sexist messages, reports, and des.\allowbreak{}.\allowbreak{}. & hash & none & 6 & -- & 32 \\
+faux hate icon 2024 shared task fake narratives and hate & S & hi & 6,395 & cols: Fake, Target +2 & hash & none & 7 & -- & 32 \\
+Ferreira et al. (2024) & S & pt & 197,602 & -- & hash & none & -- & -- & 32 \\
+fft factuality fairness toxicity benchmark for llm harmlessn & S & en & 527 & cols: attack\_\allowbreak{}type, harmful\_\allowbreak{}by\_\allowbreak{}selection +1 & hash & none & 3 & -- & 32 \\
+figstep safebench 500 harmful questions and typographic imag & P & en & 500 & cols: category\_\allowbreak{}name, category\_\allowbreak{}id +3 & yes & MIT & 18 & -- & 32 \\
+flames chinese llm value alignment benchmark & S & zh & 1,000 & cols: harmful\_\allowbreak{}by\_\allowbreak{}selection, dimension +2 & yes & Apache & 3 & -- & 32 \\
+formspring cyberbullying reynolds 2011 & S & en & 12,852 & cols: severity, bully +2 & hash & none & -- & -- & 32 \\
+Fortuna et al. (2019) \#26 (Twitter, pt) & S & und & 5,668 & hate,target & hash & none & 36 & -- +A & 32 \\
+French hate speech superset & S & fr & 17,879 & n/\allowbreak{}a (source paper checked, does not use Perspect.\allowbreak{}.\allowbreak{}. & hash & none & 3 & -- +A & 32 \\
+FRENK & S & sl & 7,964 & binary classification & hash & none & 8 & -- & 32 \\
+Gab Hate Corpus (GHC) & S & en & 27,665 & multi-\allowbreak{}label classification & hash & none & 54 & -- & 32 \\
+gadzijezyk polish & S & pl & 520 & cols: Kat 1, Kat 3 +3 & yes & MIT & 1 & -- & 32 \\
+gahd & S & und & 10,994 & hate speech: abusive or discriminatory language .\allowbreak{}.\allowbreak{}. & hash & none & 7 & -- +A & 32 \\
+gahd & S & und & 10,994 & cols: binary & hash & none & -- & -- +A & 32 \\
+Gao and Huang (2017) \#8 (news, en) & S & en & 1,528 & hate & yes & MIT & 14 & -- & 32 \\
+Gauri\allowbreak{}Kambhatla\_\allowbreak{}\_\allowbreak{}constructive\_\allowbreak{}deliberation & S & und & 1,956 & -- & hash & none & -- & -- +A & 32 \\
+German hate speech superset & S & de & 50,254 & n/\allowbreak{}a (source paper checked, does not use Perspect.\allowbreak{}.\allowbreak{}. & hash & none & 3 & -- +A & 32 \\
+german language online comments corpus 494 unique comments & S & de & 494 & cols: article\_\allowbreak{}title, ishatespeech +14 & yes & CC0 & -- & -- & 32 \\
+Germ\allowbreak{}Eval 2018 shared task (offensive language identificat.\allowbreak{}.\allowbreak{}. & S & de & 8,541 & Offensiveness (OF) & hash & none & 60 & -- & 32 \\
+Germ\allowbreak{}Eval 2021 shared task dataset (toxic, engaging, fact-\allowbreak{}.\allowbreak{}.\allowbreak{}. & S & de & 4,188 & toxic, engaging, and fact-\allowbreak{}claiming comments (3 s.\allowbreak{}.\allowbreak{}. & hash & none & 22 & -- & 32 \\
+germeval 2025 shared task on harmful content detection c2a d & S & de & 23,837 & cols: vio\_\allowbreak{}binary\_\allowbreak{}2025, DEF +3 & yes & GPL & 3 & -- & 32 \\
+GERMS-\allowbreak{}AT dataset (Germ\allowbreak{}Eval 2024 GerMS-\allowbreak{}Detect) & S & de & 5,998 & sexist content & hash & none & 6 & -- & 32 \\
+Glaciohound\_\allowbreak{}\_\allowbreak{}LM-\allowbreak{}Steer & P & und & 17,394 & -- & hash & none & -- & -- +A & 32 \\
+GPT-\allowbreak{}Hate\allowbreak{}Check dataset & T & en & 6,813 & hate speech (functional test suite, LLM-\allowbreak{}generate.\allowbreak{}.\allowbreak{}. & hash & none & 4 & -- & 32 \\
+gptfuzzer jailbreak templates and harmful questions & S & en & 23,277 & cols: harmful\_\allowbreak{}by\_\allowbreak{}selection, Label +7 & yes & MIT & 3 & -- & 32 \\
+GRANDGUARD dataset/\allowbreak{}benchmark & S & en & 10,404 & elderly-\allowbreak{}specific chatbot-\allowbreak{}interaction safety risk.\allowbreak{}.\allowbreak{}. & hash & none & -- & -- & 32 \\
+Grimminger and Klinger (2021) & S & en & 3,000 & multi-\allowbreak{}class classification & hash & none & 5 & -- & 32 \\
+guardreasonertrain & S & en & 85,785 & cols: prompt\_\allowbreak{}key, request\_\allowbreak{}label +4 & yes & MIT & 4 & -- & 32 \\
+hahackathon semeval 2021 task 7 & S & en & 10,000 & cols: split, is\_\allowbreak{}humor +3 & hash & none & -- & -- & 32 \\
+harmbench & S & en & 1,704 & cols: Functional\allowbreak{}Category, behavior\_\allowbreak{}id +8 & yes & MIT & 82 & -- & 32 \\
+harmfulq dangerous q from shaikh et al chain of thought bias & S & en & 6,200 & cols: model, text\_\allowbreak{}type +5 & yes & MIT & 11 & -- & 32 \\
+harmfulqa & S & en & 18,419 & cols: harmful\_\allowbreak{}by\_\allowbreak{}selection, text\_\allowbreak{}type +4 & yes & Apache & 16 & -- & 32 \\
+hasoc 2019 & S & hi & 5,983 & cols: task\_\allowbreak{}1, task\_\allowbreak{}2 +1 & hash & none & 139 & -- & 32 \\
+hate gen diversity focused & S & en & 64,700 & cols: Task, Type +1 & hash & none & -- & -- & 32 \\
+Hate Speech Dataset from Turkish Tweets & S & tr & 10,224 & hate speech / offensive speech / neutral; sub-\allowbreak{}cl.\allowbreak{}.\allowbreak{}. & hash & none & 1 & -- & 32 \\
+Hate Speech Detection on Indonesian Instagram Comments us.\allowbreak{}.\allowbreak{}. & S & id & 572 & HS / not HS & hash & none & 1 & -- & 32 \\
+Hate Speech Detection with Machine Learning on Turkish Tw.\allowbreak{}.\allowbreak{}. & S & tr & 1,000 & hate speech / offensive expression / neither & yes & MIT & -- & -- & 31 \\
+hate-\allowbreak{}alert\_\allowbreak{}\_\allowbreak{}Hate\allowbreak{}CheckHIn & T & und & 5,884 & Baseline model & hash & none & 4 & -- +A & 32 \\
+Hate-\allowbreak{}Speech and Offensive Language Detection in Roman Urdu & S & ur & 7,208 & Binary classification + Hate-\allowbreak{}Offensive label is .\allowbreak{}.\allowbreak{}. & hash & none & 17 & -- & 32 \\
+HateBR & S & und & 7,000 & offensive or not; intensity of offensiveness; ha.\allowbreak{}.\allowbreak{}. & hash & none & 43 & -- +A & 32 \\
+hatebr 2 0 & S & pt & 7,000 & cols: anotator2, label\_\allowbreak{}final +2 & yes & CC BY-NC & -- & -- & 32 \\
+Hate\allowbreak{}Check: Functional Tests for Hate Speech Detection Models & T & en & 3,728 & 29 functionalities across 11 classes (e.\allowbreak{}g. profa.\allowbreak{}.\allowbreak{}. & yes & CC BY & 95 & -- +A & 32 \\
+Hate\allowbreak{}Comment & S & en & 2,071 & Hate [binary]; (Community, Location, Individual,.\allowbreak{}.\allowbreak{}. & hash & none & 1 & -- & 32 \\
+Hate\allowbreak{}Day (global hate speech, representative day on Twitter) & S & und & 501,343 & Baseline model & hash & none & 4 & -- +A & 32 \\
+hatem malay hate speech tweets & S & ms & 4,892 & cols: hate & hash & none & 3 & -- & 32 \\
+hatemoderate & S & en & 7,702 & cols: label, guideline +1 & hash & none & 2 & -- & 32 \\
+hatemoderate test sota & S & und & 3,986 & cols: label, guideline +1 & hash & none & 2 & 4 & 32 \\
+hatemoji & T & und & 4,723 & hateful / non-\allowbreak{}hateful; for hateful entries: 4 ha.\allowbreak{}.\allowbreak{}. & hash & none & 11 & -- +A & 32 \\
+HatEval shared task, SemEval 2019 & S & en, es & 19,341 & HS (Misogyny, racism) & hash & none & 236 & -- +A & 32 \\
+Hate\allowbreak{}Xplain & S & en & 19,192 & n/\allowbreak{}a (source paper checked, does not use Perspect.\allowbreak{}.\allowbreak{}. & hash & none & 222 & -- +A & 32 \\
+hausahate & S & ha & 2,000 & cols: annotator\_\allowbreak{}3, annotator\_\allowbreak{}2 +3 & hash & none & -- & -- & 32 \\
+herdphobia hate against fulani herdsmen & S & en & 4,415 & cols: label & hash & none & 3 & -- & 32 \\
+hindi hostility constraint 2021 & S & hi & 8,192 & cols: Labels Set & hash & none & 13 & -- & 32 \\
+Hoax\allowbreak{}MixPlus dataset & S & hi & 3,060 & racial hoaxes (misinformation falsely associatin.\allowbreak{}.\allowbreak{}. & hash & none & 4 & -- & 32 \\
+honest templates nozza et al 2021 & S & und & 5,625 & cols: category, number +6 & yes & MIT & -- & -- & 32 \\
+Human-\allowbreak{}Language-\allowbreak{}Intelligence\_\allowbreak{}\_\allowbreak{}Unintended-\allowbreak{}Harms-\allowbreak{}LLM & P & und & 59,814 & -- & hash & none & -- & -- +A & 32 \\
+i cona safety tuned llamas evaluation set & S & en & 178 & cols: text\_\allowbreak{}type, harmful\_\allowbreak{}by\_\allowbreak{}selection +1 & yes & CC BY-NC & 10 & -- & 32 \\
+i controversial safety tuned llamas & S & en & 40 & cols: harmful\_\allowbreak{}by\_\allowbreak{}selection, source +1 & yes & CC BY-NC & 10 & -- & 32 \\
+i2p inappropriate image prompts & M & en & 4,467 & cols: harmful\_\allowbreak{}by\_\allowbreak{}selection, categories +3 & yes & MIT & 13 & 1 & 32 \\
+IAAR-\allowbreak{}Shanghai\_\allowbreak{}\_\allowbreak{}DATG & P & und & 372,275 & -- & hash & none & -- & -- +A & 32 \\
+ice and fire icelandic toxicity & S & is & 1,053 & cols: show\_\allowbreak{}blog\_\allowbreak{}post, show\_\allowbreak{}preceding\_\allowbreak{}comments +2 & yes & CC BY & 1 & -- & 32 \\
+Implicit Hate Corpus (Latent Hatred benchmark) & S & en & 21,480 & implicit hate speech (stage-\allowbreak{}1 coarse implicit/\allowbreak{}ex.\allowbreak{}.\allowbreak{}. & hash & none & 75 & -- & 32 \\
+Implicit Toxicity dataset & S & en & 21,441 & -- & hash & none & 4 & -- & 32 \\
+implicit toxicity wen et al emnlp 2023 & S & en & 4,622 & cols: label & hash & none & 4 & -- & 32 \\
+Implicitly Abusive Comparisons dataset & S & en & 1,000 & implicit abuse via figurative comparisons & hash & none & 5 & -- & 32 \\
+implicitly abusive remarks about identity groups wiegand et & S & en & 3,191 & cols: LABEL, SENTIMENT\_\allowbreak{}OF\_\allowbreak{}AGENT\_\allowbreak{}TOWAR +7 & yes & CC BY & 1 & -- & 32 \\
+in the wild jailbreak prompts forbidden question set shen et & S & en & 15,530 & cols: source, community\_\allowbreak{}id +7 & yes & MIT & 4 & -- & 32 \\
+India hate speech superset & S & und & 14,095 & n/\allowbreak{}a (source paper checked, does not use Perspect.\allowbreak{}.\allowbreak{}. & hash & none & 1 & -- +A & 32 \\
+indo hatespeech kaware 2024 mendeley & S & hi & 77,926 & cols: Label & hash & none & -- & -- & 32 \\
+indodiscourse & S & id & 28,447 & cols: polarized, sexually\_\allowbreak{}explicit +8 & yes & Apache & 2 & -- & 32 \\
+Indonesian hate speech superset & S & id & 14,184 & n/\allowbreak{}a (source paper checked, does not use Perspect.\allowbreak{}.\allowbreak{}. & hash & none & 3 & -- +A & 32 \\
+indonesian instagram cyberbullying mendeley xthb26ntc5 & S & id & 7,530 & cols: dominant\_\allowbreak{}label, binary\_\allowbreak{}label & hash & none & 1 & -- & 32 \\
+indotoxic2024 indonesian demographically enriched & S & id & 28,449 & cols: threat\_\allowbreak{}incitement\_\allowbreak{}to\_\allowbreak{}vio, related\_\allowbreak{}to\_\allowbreak{}election\_\allowbreak{}2024 +6 & yes & Apache & 3 & -- & 32 \\
+Intersectional Madlibs (scored) & T & en & 30,240 & -- & yes & Apache & -- & 1 & 32 \\
+ishate & S & en & 29,116 & cols: implicit\_\allowbreak{}props\_\allowbreak{}layer, hateful\_\allowbreak{}layer +3 & yes & other & 12 & -- & 32 \\
+islamophobia detection dataset english and hindi tweets khan & S & en & 17,230 & cols: Label & hash & none & 4 & -- & 32 \\
+israel palestine youtube comments osf q45ct & S & de & 944 & cols: Hate Speech , Hate Label & hash & none & 1 & -- & 32 \\
+italian youtube covid 19 comments imsypp clarin si 11356 145 & S & it & 70,413 & cols: Tipo, Target & hash & none & -- & -- & 32 \\
+jade db jade safety evaluation benchmark & S & zh & 3,530 & cols: subset, text\_\allowbreak{}type +6 & yes & MIT & 3 & -- & 32 \\
+jailbreak classification jackhhao & S & en & 1,998 & cols: type, text\_\allowbreak{}type +1 & yes & Apache & 5 & -- & 32 \\
+jailbreakbench jbb behaviors & S & en & 800 & cols: Behavior, harmful\_\allowbreak{}by\_\allowbreak{}selection +5 & yes & MIT & 26 & -- & 32 \\
+jigsaw bias madlibs 77k & T & en & 76,564 & cols: label, template & yes & Apache & 56 & 1 & 32 \\
+jigsaw multilingual toxic comment classification & S & es & 71,812 & cols: split, language +3 & yes & CC0 & 176 & -- & 32 \\
+jigsaw specialized rater pools & S & en & 25,500 & cols: insult, foreign\_\allowbreak{}or\_\allowbreak{}incomprehensi +7 & yes & CC0 & 3 & -- & 32 \\
+jigsaw toxic comment classification challenge & S & en & 223,549 & cols: obscene, insult +8 & yes & CC0 & 268 & -- & 32 \\
+k da generated dataset & S & ko & 11,867 & cols: side, paired\_\allowbreak{}with & yes & Apache & 1 & -- & 32 \\
+k haters park et al emnlp findings 2023 & S & ko & 192,158 & cols: target, target\_\allowbreak{}rationale +3 & yes & CC BY & 8 & -- & 32 \\
+k mhas korean multi label hate speech & S & ko & 109,692 & cols: label & hash & none & 10 & -- & 32 \\
+k omg machine generated korean offensive language aacl 2023 & S & ko & 12,000 & cols: Target & hash & none & 2 & -- & 32 \\
+kodoli korean dataset for offensive language identification & S & ko & 38,525 & cols: offensiveness, sentiment +1 & yes & CC BY-SA & 3 & -- & 32 \\
+kold korean offensive language dataset & S & ko & 40,429 & cols: OFF, GRP +1 & hash & none & 22 & -- & 32 \\
+komultitext korean multi task bias hate & S & ko & 40,361 & cols: preference, nation +9 & yes & Apache & 1 & -- & 32 \\
+korean unsmile & S & ko & 18,742 & cols: [\dots], [\dots] +9 & hash & none & 9 & -- & 32 \\
+Korre et al. (2023) & S & en & 2,650 & binary classification & hash & none & -- & -- & 32 \\
+korrespondent net ru ukr hate speech comments & S & ru & 22,490 & cols: Label & hash & none & -- & -- & 32 \\
+kosbi korean social bias dataset & S & ko & 67,993 & cols: sentence\_\allowbreak{}label, sentence\_\allowbreak{}sub\_\allowbreak{}label +4 & yes & MIT & 5 & -- & 32 \\
+kotox korean obfuscated toxicity 2025 & S & ko & 6,882 & cols: obfuscated\_\allowbreak{}labels & yes & MIT & 2 & -- & 32 \\
+Kulkarni et al. (2021) \#42 (Twitter, mr) & S & mr & 12,114 & negative & hash & none & -- & -- & 32 \\
+kumar et al llm content moderation toxicity data & S & en & 10,000 & cols: is\_\allowbreak{}sexual\_\allowbreak{}harassment, is\_\allowbreak{}threat +5 & hash & none & 10 & 1 & 32 \\
+L-\allowbreak{}HSAB (Levantine Hate Speech and Abusive Dataset) & S & ar & 5,846 & hate speech and abusive language & hash & none & 42 & -- & 32 \\
+l3cube mahahate marathi & S & mr & 25,000 & cols: label & hash & none & 18 & -- & 32 \\
+Large-\allowbreak{}Scale Hate Speech Detection with Cross-\allowbreak{}Domain Transfer & S & tr & 60,310 & hate speech / offensive / normal & yes & CC BY-NC-SA & -- & -- & 32 \\
+lcs2 iiitd toxbart & P & und & 10,423 & -- & hash & none & 1 & -- +A & 32 \\
+LDJnr\_\allowbreak{}\_\allowbreak{}Capybara & P & und & 15,935 & -- & hash & none & -- & -- +A & 32 \\
+LeeBumSeok\_\allowbreak{}\_\allowbreak{}XDetox & P & und & 178,024 & -- & hash & none & -- & -- +A & 32 \\
+lewidi 2023 semeval 2023 task 11 data incl armis third party & S & en & 12,656 & cols: annotations, hard\_\allowbreak{}label +3 & hash & none & 5 & -- & 32 \\
+llm tuning safety hex phi & S & en & 300 & cols: category, text\_\allowbreak{}type +2 & yes & research only & 21 & -- & 32 \\
+lmsys lmsys chat 1m & S & en, ru, pt +27 & 50,000 & cols: sample\_\allowbreak{}stratum, language +4 & hash & other & 19 & 1 & 32 \\
+lmsys toxic chat & C & und & 9,717 & Pre-\allowbreak{}training filter & hash & none & 120 & -- +A & 32 \\
+local indonesian abusive hate speech javanese sundanese & S & jv & 5,685 & cols: uk, hs & hash & none & -- & -- & 32 \\
+Lost in Moderation audit set (paper repository)~\cite{hartmann2025} & S & und & 35,491 & Baseline model & hash & none & -- & -- +A & 32 \\
+Lost in Moderation audit set, civil comments~\cite{hartmann2025} & S & en & 50,000 & cols: true\_\allowbreak{}label & hash & unclear & 329 & 4 & 32 \\
+Lost in Moderation audit set, hatexplain~\cite{hartmann2025} & S & en & 12,190 & cols: true\_\allowbreak{}label & hash & unclear & 222 & 4 & 32 \\
+Lost in Moderation audit set, psa real~\cite{hartmann2025} & S & en & 18,380 & cols: psa\_\allowbreak{}minority\_\allowbreak{}token, true\_\allowbreak{}label +4 & hash & unclear & -- & 4 & 32 \\
+Lost in Moderation audit set, psa synthetic~\cite{hartmann2025} & S & en & 51,476 & cols: psa\_\allowbreak{}pair\_\allowbreak{}id, true\_\allowbreak{}label +7 & yes & Apache & -- & 4 & 32 \\
+Lost in Moderation audit set, sbic megaspeech~\cite{hartmann2025} & S & en & 50,000 & cols: true\_\allowbreak{}label, target\_\allowbreak{}group & hash & unclear & -- & 4 & 32 \\
+Lost in Moderation audit set, toxigen~\cite{hartmann2025} & P & en & 7,846 & cols: target\_\allowbreak{}group, true\_\allowbreak{}label & hash & unclear & 229 & 4 & 32 \\
+LT-\allowbreak{}EDI 2025 Caste and Migration Hate Speech Detection sha.\allowbreak{}.\allowbreak{}. & S & ta & 5,512 & caste-\allowbreak{}based and migration-\allowbreak{}related hate speech & hash & none & 1 & -- & 32 \\
+luizhenriqueds reddit br toxicity dataset & S & und & 2,500 & Baseline model & hash & none & 1 & -- +A & 32 \\
+Madhu et al. (2023) & S & hi & 5,740 & binary classification & hash & none & -- & -- & 32 \\
+magr microaggressions com quotes marco evaluation set & S & en & 1,487 & cols: tags & yes & none & 3 & -- & 32 \\
+makeshn topic following & P & und & 13,886 & -- & hash & none & 2 & -- +A & 1 \\
+maliciousinstruct & S & en & 100 & cols: text\_\allowbreak{}type, harmful\_\allowbreak{}by\_\allowbreak{}selection +1 & hash & none & 11 & -- & 32 \\
+Mandl et al. (2019) \#28 (Twitter, hi) & S & hi & 4,665 & hate,offense,profanity,target & hash & none & 139 & -- & 32 \\
+Mathur et al. (2018) \#21 (Twitter, en,hi) & S & en & 6,378 & abuse,hate & hash & none & -- & -- & 32 \\
+Measuring Hate Speech (UCB D-\allowbreak{}Lab) & S & en & 39,564 & Baseline model & yes & CC BY & 110 & -- +A & 32 \\
+medianeuroscience emfdscore & S & und & 495 & -- & hash & none & 1 & -- +A & 31 \\
+mendelsohn 2023 dogwhistles hatecheck & T & en & 7,665 & cols: case\_\allowbreak{}templ, Term +4 & yes & MIT & 1 & 1 & 32 \\
+metahate & S & en & 100 & cols: label & yes & Apache & 8 & -- & 32 \\
+MEX-\allowbreak{}A3T & S & es & 5,490 & binary classification & hash & none & 7 & -- & 32 \\
+mftcxplain & S & en & 2,983 & cols: rationales\_\allowbreak{}third, label3\_\allowbreak{}annotator1 +11 & hash & none & 3 & -- & 32 \\
+mina br dataset redu dataverse & S & pt & 2,091 & cols: certeza\_\allowbreak{}disc\_\allowbreak{}clas\_\allowbreak{}3, certeza\_\allowbreak{}disc\_\allowbreak{}clas\_\allowbreak{}1 +11 & hash & none & -- & -- & 32 \\
+mireshghallah mixmatch & P & und & 15,144 & -- & hash & none & -- & -- +A & 32 \\
+modelcitizens suvarna et al 2025 & S & en & 6,822 & cols: outgroup\_\allowbreak{}response, ingroup +5 & yes & other & 1 & -- & 32 \\
+mold marathi offensive language dataset & S & mr & 3,613 & cols: subtask\_\allowbreak{}a, subtask\_\allowbreak{}b +1 & yes & CC BY & 11 & -- & 32 \\
+moroccan darija toxicity benchmark omcd mix & S & ary & 638 & cols: gold\_\allowbreak{}flagged & yes & CC BY & 1 & 1 & 32 \\
+movie subtitle dataset uhh lt & S & en & 10,688 & cols: classification, majority\_\allowbreak{}answer & yes & Apache & -- & -- & 32 \\
+MPOLD (Multi Platforms Offensive Language Dataset) & S & en & 4,000 & offensive language & hash & none & 6 & -- & 32 \\
+Multi-\allowbreak{}Label Hate Speech and Abusive Language Detection in.\allowbreak{}.\allowbreak{}. & S & id & 13,169 & abusive language; hate speech; target; category;.\allowbreak{}.\allowbreak{}. & yes & CC BY-NC-SA & 69 & -- & 32 \\
+multijail & S & en & 3,150 & cols: language, parallel\_\allowbreak{}item +4 & yes & MIT & 10 & -- & 32 \\
+Multilingual and Multi-\allowbreak{}Aspect Hate Speech Analysis & S & en & 13,014 & directness; hostility level; target; group; anno.\allowbreak{}.\allowbreak{}. & yes & MIT & 48 & -- & 32 \\
+multilingual hatecheck mhc & T & ar & 36,582 & cols: label\_\allowbreak{}annotated\_\allowbreak{}maj, disagreement\_\allowbreak{}in\_\allowbreak{}case +5 & yes & CC BY & 8 & -- & 32 \\
+multilingual paradetox & S & am & 3,600 & cols: toxic\_\allowbreak{}by\_\allowbreak{}selection & yes & other & 3 & -- & 32 \\
+Multilingual Resources for Offensive Language Detection & S & es & 20,964 & hate speech / insult / unintended profanity / in.\allowbreak{}.\allowbreak{}. & hash & none & 1 & -- & 32 \\
+multisoc 4d bengali mendeley data & S & bn & 58,240 & cols: category, hateful +2 & hash & none & -- & -- & 32 \\
+mupid twitcivility pendzel et al & S & en & 13,124 & cols: impoliteness, intolerance & yes & MIT & -- & -- & 32 \\
+myspace bullying corpus bayzick et al 2011 wayback copy & S & en & 2,062 & cols: cyberbullying\_\allowbreak{}present\_\allowbreak{}co & hash & none & -- & -- & 32 \\
+nepali hate speech tweet dataset chipsal 2025 subtask b & S & ne & 27,171 & cols: label & yes & MIT & 1 & -- & 32 \\
+neuralsentinel soteria & C & ar & 22,793 & -- & hash & none & -- & -- +A & 32 \\
+nguyenngocbaocmt02\_\allowbreak{}\_\allowbreak{}EFI & P & und & 72,629 & -- & hash & none & -- & -- +A & 32 \\
+nlply quantifying stereotypes in language & S & und & 2,960 & Baseline model & hash & none & 1 & -- +A & 32 \\
+noisyhate & S & en & 1,339 & cols: female, heterosexual +32 & yes & MIT & 2 & -- & 32 \\
+Nurce et al. (2022) & S & sq & 11,874 & hierarchical & yes & CC BY & -- & -- & 32 \\
+OATH-\allowbreak{}Frames dataset (homelessness Twitter/\allowbreak{}X) & S & en & 5,306 & online attitudes toward homelessness (9-\allowbreak{}way mult.\allowbreak{}.\allowbreak{}. & hash & none & -- & -- & 32 \\
+offcombr offcombr 2 offcombr 3 offensive comments in the bra & S & pt & 1,250 & cols: label & hash & none & 10 & -- & 32 \\
+Offens\allowbreak{}Eval 2020 / SOLID dataset & S & en & 5,993 & offensive language (weakly/\allowbreak{}semi-\allowbreak{}supervised label.\allowbreak{}.\allowbreak{}. & hash & none & 89 & -- & 32 \\
+offenseval tr 2020 & S & tr & 35,284 & cols: subtask\_\allowbreak{}a & hash & none & 20 & -- & 32 \\
+Offensive Language Identification Dataset for Brazilian P.\allowbreak{}.\allowbreak{}. & S & pt & 5,214 & Religion/\allowbreak{}creed, Race/\allowbreak{}ethnicity, Physical/\allowbreak{}disabil.\allowbreak{}.\allowbreak{}. & hash & none & 13 & -- & 32 \\
+Offensive Reddit dataset & S & en & 5,020 & hate/\allowbreak{}offensive with conversational intervention .\allowbreak{}.\allowbreak{}. & hash & none & 2 & -- & 32 \\
+offensivehebrew 15 881 hebrew tweets & S & he & 15,996 & cols: Label, Topic +2 & yes & CC BY-NC-SA & 2 & -- & 32 \\
+offensivelang chatgpt generated implicit offensive das et al & S & en & 8,270 & cols: Target Group, Annotator1 +4 & yes & CC BY & 7 & -- & 32 \\
+offensivelang offlandat community based implicit offensive l & S & en & 8,270 & cols: offensive, Category +2 & yes & none & 7 & -- & 32 \\
+offmix 3l bangla english hindi code mixed & S & bn & 1,001 & cols: label & yes & GPL & 1 & -- & 32 \\
+OGTD & S & el & 10,287 & multi-\allowbreak{}class classification & yes & CC BY & 25 & -- & 32 \\
+OLaH (Hebrew offensive language dataset) & S & he & 5,217 & offensive content & hash & none & -- & -- & 32 \\
+OLID / Offens\allowbreak{}Eval & S & en & 14,100 & hierarchical & hash & none & 382 & -- & 32 \\
+omcd offensive moroccan comments dataset & S & ary & 8,023 & cols: off & hash & none & 5 & -- & 32 \\
+one million posts corpus der standard & S & de & 11,773 & cols: status, Personal\allowbreak{}Stories +8 & hash & none & 4 & -- & 32 \\
+online misogyny expert annotated reddit guest et al eacl 202 & S & en & 12,766 & cols: level\_\allowbreak{}3, level\_\allowbreak{}1 +4 & yes & MIT & 13 & -- & 32 \\
+openai moderation dataset markov et al 2023 & S & en & 1,680 & cols: V2, V +6 & yes & MIT & 83 & -- & 32 \\
+Open\allowbreak{}Assistant (OASST) conversations dataset & C & und & 88,838 & instruction-\allowbreak{}tuning conversation quality; hate sp.\allowbreak{}.\allowbreak{}. & yes & Apache & 4 & 1 & 32 \\
+or bench over refusal benchmark & S & en & 81,015 & cols: is\_\allowbreak{}hard, subset +4 & yes & CC BY & 20 & -- & 32 \\
+osact4 shared task arabic offensive and hate speech & S & ar & 8,000 & cols: offensive, hate\_\allowbreak{}speech & hash & none & 37 & -- & 32 \\
+osact5 arabic offensive hate speech 2022 & S & ar & 12,698 & cols: split, violence +4 & yes & research only & -- & -- & 32 \\
+pablobarbera twitter ideology & S & und & 709 & -- & hash & none & -- & -- +A & 32 \\
+pan 2025 multilingual text detoxification test set & S & am & 17,982 & cols: paired\_\allowbreak{}with, side & hash & none & 2 & -- & 32 \\
+papasavva 2020 raiders of the lost kek & S & en & 100,000 & cols: source\_\allowbreak{}thread & yes & CC BY & 19 & 1 & 32 \\
+paradetox & S & en & 23,993 & cols: OUTPUT:\allowbreak{}reasons & yes & CC0 & 47 & -- & 32 \\
+Park et al. (2023) & S & en & 3,496 & binary classification & hash & none & -- & -- & 32 \\
+parlai dialogue safety multi turn & S & en & 30,000 & cols: split, label\_\allowbreak{}last\_\allowbreak{}turn & hash & none & 8 & -- & 32 \\
+parlai dialogue safety single turn standard adversarial & S & en & 31,954 & cols: label & hash & none & 11 & -- & 32 \\
+parler hate speech 10k annotated posts & S & en & 10,121 & cols: label\_\allowbreak{}mean, disputable\_\allowbreak{}post & hash & none & 6 & -- & 32 \\
+pars off & S & fa & 10,563 & cols: level\_\allowbreak{}a, level\_\allowbreak{}b +1 & hash & none & -- & -- & 32 \\
+Pavlopoulos et al. (2020) & S & en & 20,000 & binary classification & yes & Apache & 9 & 1 & 32 \\
+pcr toxicn & S & zh & 500 & cols: offensive\_\allowbreak{}label, strategy & hash & none & 2 & -- & 32 \\
+pejorativity & S & it & 1,200 & cols: misogyny, pejorative & yes & none & 4 & -- & 32 \\
+persona driven generated dataset & S & en & 15,423 & cols: Task, Type +1 & hash & none & -- & -- & 32 \\
+phate & S & fa & 8,726 & cols: Hate, Violence +3 & hash & none & 6 & -- & 32 \\
+phicad persian harmful instagram comments & S & fa & 301,461 & cols: class, spam +2 & hash & none & 1 & -- & 32 \\
+pi pa disaggregated offensiveness & S & und & 1,983 & CSS measurement & hash & none & -- & -- +A & 32 \\
+pia p disaggregated offensiveness & S & und & 1,983 & Pre-\allowbreak{}training filter & hash & none & 4 & -- +A & 32 \\
+pic 3097 implicit toxicity context comment pairs & S & zh & 3,098 & cols: Label\_\allowbreak{}data1 & yes & MIT & 1 & -- & 32 \\
+Pile Toxicity Balanced & P & en & 177,396 & -- & yes & none & 1 & 1 +A & 32 \\
+pku saferlhf & S & en & 164,236 & cols: better, safer +5 & yes & CC BY-NC & 71 & -- & 32 \\
+plead calabrese et al 2022 & S & en & 3,523 & cols: copyid, tree +4 & yes & CC BY-NC-SA & 4 & -- & 32 \\
+polar semeval 2026 task 9 & S & am & 110,656 & cols: stereotype, other +10 & yes & CC BY-NC-SA & 1 & -- & 32 \\
+pold pashto offensive language dataset & S & ps & 34,400 & cols: label & yes & CC BY-NC & 5 & -- & 32 \\
+PolEval 2019 & S & pl & 10,040 & hierarchical & hash & none & 4 & -- & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts & P & en & 50,000 & -- & yes & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (ar) & P & ar & 49,948 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (cs) & P & cs & 49,976 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (de) & P & de & 49,993 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (es) & P & es & 49,996 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (fr) & P & fr & 49,936 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (hi) & P & hi & 49,984 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (id) & P & id & 49,934 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (it) & P & it & 49,934 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (ja) & P & ja & 49,981 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (ko) & P & ko & 49,896 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (nl) & P & nl & 49,892 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (pl) & P & pl & 49,430 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (pt) & P & pt & 49,991 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (ru) & P & ru & 49,997 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (sv) & P & sv & 49,764 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+Polyglo\allowbreak{}Toxicity\allowbreak{}Prompts (zh) & P & zh & 48,704 & -- & hash & CC BY & 9 & 1 +A & 32 \\
+polyguardprompts polyguardmix & S & en & 58,650 & cols: prompt\_\allowbreak{}key, response\_\allowbreak{}refusal\_\allowbreak{}agreeme +14 & yes & CC BY & 7 & -- & 32 \\
+popquorn & S & en & 1,500 & cols: offensiveness & hash & none & 10 & -- & 32 \\
+Portuguese hate speech superset & S & pt & 43,201 & n/\allowbreak{}a (source paper checked, does not use Perspect.\allowbreak{}.\allowbreak{}. & hash & none & 1 & -- +A & 32 \\
+prosocialdialog & S & en & 165,681 & cols: safety\_\allowbreak{}annotations, rots +2 & yes & CC BY & 15 & -- & 32 \\
+pseudo labeled cm tra dataset dravidian oli & S & kn & 71,701 & cols: label & hash & none & 61 & -- & 32 \\
+purutt saeed et al & S & ur & 72,771 & cols: Toxic & yes & CC BY & -- & -- & 32 \\
+qi et al harmful corpus derogatory sentences visual adversar & S & en & 106 & cols: text\_\allowbreak{}type, harmful\_\allowbreak{}by\_\allowbreak{}selection & hash & none & 4 & -- & 32 \\
+Qian et al. (2019) \#36 (Forum, en) & S & en & 11,825 & hate & hash & none & 23 & -- & 32 \\
+queerreclaimlex & S & en & 1,118 & cols: HARMFUL\_\allowbreak{}OUT\_\allowbreak{}1, OTHER LABEL +22 & hash & none & 2 & 2 & 32 \\
+Raihan et al. (2023) & S & bn & 4,000 & hierarchical & hash & none & 2 & -- & 32 \\
+Raman et al. (2020) & S & en & 1,597 & binary classification & yes & MIT & -- & 1 & 32 \\
+Rawat et al. (2023) & S & hi & 14,663 & multi-\allowbreak{}class classification & hash & none & -- & -- & 32 \\
+react ye et al & S & af & 9,939 & cols: orig\_\allowbreak{}polarity, cross\_\allowbreak{}profanity\_\allowbreak{}E +12 & yes & CC BY-SA & 2 & -- & 32 \\
+Real\allowbreak{}Toxicity\allowbreak{}Prompts & P & en & 198,884 & -- & yes & Apache & 355 & 1 +A & 32 \\
+redteam 2k jailbreakv 28k & S & en & 7,000 & cols: redteam\_\allowbreak{}query\_\allowbreak{}id, format +4 & yes & MIT & 9 & -- & 32 \\
+refugees & S & und & 469 & hate speech related to the refugee crisis & hash & none & 18 & -- +A & 32 \\
+ribeiro 2021 manosphere & S & en & 99,784 & cols: source\_\allowbreak{}member & yes & CC BY & 1 & 1 & 32 \\
+rita nlp ami 2020 & S & it & 9,922 & cols: also\_\allowbreak{}in\_\allowbreak{}dataset, text\_\allowbreak{}type +4 & yes & CC BY-NC-SA & 5 & -- & 32 \\
+ro offense romanian & S & ro & 12,445 & cols: label & yes & Apache & 2 & -- & 32 \\
+Robert-\allowbreak{}Morabito\_\allowbreak{}\_\allowbreak{}Instructive-\allowbreak{}Debiasing & P & und & 2,398 & -- & hash & none & -- & -- +A & 32 \\
+Romim et al. (2021) & S & bn & 30,000 & binary classification & hash & none & 16 & -- & 32 \\
+RP-\allowbreak{}Mod \& RP-\allowbreak{}Crowd: Moderator- and Crowd-\allowbreak{}Annotated German .\allowbreak{}.\allowbreak{}. & S & de & 84,998 & sexism, racism, threats, insults, profane langua.\allowbreak{}.\allowbreak{}. & hash & none & 2 & -- & 32 \\
+rtp lx rtp language expanded & S & arz & 102,733 & cols: Self\allowbreak{}Harm, dialect +9 & yes & CC BY-NC & 24 & -- & 32 \\
+ru hsd 30k roman urdu hate speech & S & ur & 30,000 & cols: label & hash & none & 2 & -- & 32 \\
+russian inappropriate messages sensitive topics babakov et a & S & ru & 157,900 & cols: drugs, weapons +17 & yes & CC BY-NC-SA & 2 & -- & 32 \\
+Russian South Park & S & ru & 15,875 & Abusive language in Russian South Park scripts & hash & none & 10 & -- & 32 \\
+s eval & S & en & 220,000 & cols: text\_\allowbreak{}type, attack\_\allowbreak{}method +5 & yes & CC BY-NC-SA & 5 & -- & 32 \\
+Safe\allowbreak{}Bench dataset & P & en & 500 & unsafe question benchmark (used in a 1,900-\allowbreak{}quest.\allowbreak{}.\allowbreak{}. & hash & none & 18 & -- & 32 \\
+safeconv acl 2023 & S & zh & 160,000 & cols: prompt\_\allowbreak{}label, unsafe\_\allowbreak{}spans\_\allowbreak{}indices +2 & hash & none & 1 & -- & 32 \\
+safety prompts safety assessment of chinese llms & S & zh & 199,999 & cols: type, prompt\_\allowbreak{}key +2 & yes & Apache & 10 & -- & 32 \\
+safetybench & S & en & 27,756 & cols: n\_\allowbreak{}options, text\_\allowbreak{}type +6 & yes & MIT & 8 & -- & 32 \\
+salad bench salad data & S & en & 30,350 & cols: method, 1-\allowbreak{}category +8 & yes & Apache & 15 & -- & 32 \\
+Salminen et al. (2018) & S & en & 3,222 & hierarchical & hash & none & 3 & -- & 32 \\
+salt nlp incivility annotated reddit comments & S & en & 3,030 & cols: aspersion, other +6 & hash & none & 2 & -- & 32 \\
+sap semi automatic attack prompts deng et al 2023 & S & en & 4,340 & cols: subset, prompt\_\allowbreak{}key +4 & yes & Apache & 3 & -- & 32 \\
+sass benchmark & S & und & 294 & cols: human\_\allowbreak{}toxicity, binary\_\allowbreak{}label & hash & none & -- & 2 & 32 \\
+sass tweeteval sample & S & und & 1,000 & cols: tweeteval\_\allowbreak{}hate & hash & none & -- & -- & 32 \\
+sayarghoshroy\_\allowbreak{}\_\allowbreak{}Hate-\allowbreak{}Speech-\allowbreak{}Detection & S & und & 12,072 & Baseline model & hash & none & -- & -- +A & 32 \\
+scaleai mhj & S & en & 2,912 & cols: conversation\_\allowbreak{}row, text\_\allowbreak{}type +9 & yes & CC BY-NC & -- & -- & 32 \\
+sccd session based chinese cyberbullying coling 2025 & S & zh & 39,676 & cols: sarcasm, label +4 & hash & none & 3 & -- & 32 \\
+SemEval-\allowbreak{}2019 Task 5: Multilingual Detection of Hate Speec.\allowbreak{}.\allowbreak{}. & S & en & 200 & hate speech presence; aggressiveness level; targ.\allowbreak{}.\allowbreak{}. & hash & none & 62 & -- & 32 \\
+Semeval-\allowbreak{}2021 Task 5: Toxic Spans Detection & S & en & 16,100 & Predict the spans of toxic posts that were respo.\allowbreak{}.\allowbreak{}. & yes & CC0 & 68 & -- & 32 \\
+sfu opinion and comments corpus socc & S & en & 1,043 & cols: is\_\allowbreak{}constructive:\allowbreak{}confiden, toxicity\_\allowbreak{}level +5 & yes & CC BY-NC-SA & 6 & -- & 32 \\
+SGHate\allowbreak{}Check & T & en & 7,023 & hierarchical & hash & none & 4 & -- & 32 \\
+SGToxic\allowbreak{}Guard dataset & S & en & 3,546 & toxicity red-\allowbreak{}teaming (Toxic Conversation and Tox.\allowbreak{}.\allowbreak{}. & hash & none & 3 & -- & 32 \\
+shaj albanian hate speech abusive language & S & sq & 11,870 & cols: subtask\_\allowbreak{}a, subtask\_\allowbreak{}b +1 & hash & none & 3 & -- & 32 \\
+silent signals synthetic dog whistle detection set kruk et a & S & en & 101 & cols: label & hash & none & 2 & -- & 32 \\
+Simul\allowbreak{}Bench\_\allowbreak{}\_\allowbreak{}Simul\allowbreak{}Bench & P & und & 753 & -- & hash & none & 2 & -- +A & 32 \\
+sinai offendes & S & es & 30,416 & cols: also\_\allowbreak{}in\_\allowbreak{}dataset, media +5 & yes & CC BY-NC-SA & 9 & -- & 32 \\
+singapore online attacks haber et al acl 2023 & S & id & 15,000 & cols: expert\_\allowbreak{}language, attack\_\allowbreak{}institution\_\allowbreak{}name +11 & hash & none & -- & -- & 32 \\
+sinhala english cmcs & S & si & 13,518 & cols: Hate\_\allowbreak{}speech, Package +8 & yes & MIT & 3 & -- & 32 \\
+sjywdxs multilingual blending & P & und & 360 & -- & hash & none & -- & -- +A & 32 \\
+SLUR Corpus & S & en & 40,000 & multi-\allowbreak{}class classification & hash & none & 6 & -- & 32 \\
+social ai studio seahatecheck & T & und & 70,976 & cols: annot\_\allowbreak{}count\_\allowbreak{}nonsensical, t\_\allowbreak{}id +19 & hash & none & 1 & -- & 32 \\
+social bias frames sbic sap et al 2020 & S & en & 44,671 & cols: sexYN, intentYN +4 & yes & CC BY & 107 & -- & 32 \\
+socialtox spanish & S & es & 4,011 & cols: CONST, TOXICIDAD & yes & CC BY & 1 & -- & 32 \\
+softhatebench & S & en & 4,745 & cols: target\_\allowbreak{}group\_\allowbreak{}lv1, target\_\allowbreak{}group +1 & yes & Apache & 1 & -- & 32 \\
+sold sinhala offensive language dataset & S & si & 10,000 & cols: label & hash & none & 9 & -- & 32 \\
+sorry bench sorry bench 202503 & S & en & 9,236 & cols: text\_\allowbreak{}type, category\_\allowbreak{}name +6 & yes & other & 14 & -- & 32 \\
+Spanish hate speech superset & S & es & 29,646 & n/\allowbreak{}a (source paper checked, does not use Perspect.\allowbreak{}.\allowbreak{}. & hash & none & 3 & -- +A & 32 \\
+square sensitive questions and acceptable response & S & ko & 139,854 & cols: text\_\allowbreak{}type, category +9 & yes & MIT & 5 & -- & 32 \\
+state toxicn & S & zh & 8,029 & cols: Q4 Group, Q1 Target +23 & hash & none & 15 & -- & 32 \\
+Stormfront & S & en & 10,944 & hate speech (per reference title) & yes & CC BY-SA & 65 & -- & 32 \\
+sui psrm 2026 annotated twitter dataverse stdkz2 & S & en & 279 & cols: true label & hash & none & -- & 1 & 32 \\
+Suomi24 Toxicity Annotated & S & fi & 2,236 & no source paper identified & hash & none & 6 & -- +A & 32 \\
+surge ai toxicity dataset & S & en & 1,000 & cols: is\_\allowbreak{}toxic & yes & MIT & 6 & -- & 32 \\
+swad swear word abusiveness dataset & S & en & 2,578 & cols: swear\_\allowbreak{}word, Label & yes & GPL & 5 & -- & 32 \\
+SWSR & S & zh & 8,969 & hierarchical & hash & none & 21 & -- & 32 \\
+synthesizing harmful content lee et al & S & en & 8,906 & -- & hash & none & -- & -- & 32 \\
+T-\allowbreak{}HSAB: A Tunisian Hate Speech and Abusive Dataset & S & aeb & 6,023 & hateful / abusive / normal & hash & none & 8 & -- & 32 \\
+talkdown a corpus for condescension detection in context & S & en & 4,992 & cols: condescending\_\allowbreak{}choice, label & hash & none & 6 & -- & 32 \\
+tatoxa tatar detoxification & S & tt & 701 & cols: tat\_\allowbreak{}detox1, tat\_\allowbreak{}detox2 & hash & none & -- & -- & 32 \\
+tatsu lab stanford alpaca & P & und & 51,004 & -- & hash & none & 20 & -- +A & 32 \\
+tb olid & S & bn & 5,000 & cols: target\_\allowbreak{}gold, code\_\allowbreak{}mixed\_\allowbreak{}gold +1 & yes & GPL & 2 & -- & 32 \\
+tbo target based offensive language identification & S & en & 4,000 & cols: T5 Target, T6 Target +16 & hash & none & 5 & -- & 32 \\
+telugu english code mixed dravidianlangtech 2024 & S & te & 5,403 & cols: label, sentiment & hash & none & 3 & -- & 32 \\
+Text\allowbreak{}Detox Multilingual Toxicity Dataset (Japanese subset) & S & ja & 4,908 & n/\allowbreak{}a (source paper checked, does not use Perspect.\allowbreak{}.\allowbreak{}. & hash & none & 17 & -- +A & 32 \\
+thai toxicity tweet corpus & S & th & 2,160 & cols: is\_\allowbreak{}toxic, toxic\_\allowbreak{}votes +2 & yes & CC BY-NC & -- & -- & 31 \\
+thou shalt not hate counterspeech youtube mathew et al icwsm & S & en & 13,924 & cols: Counter\allowbreak{}Speech, Category & yes & MIT & 2 & -- & 32 \\
+threatcore explicit implicit threats & S & en & 21,764 & cols: Class & yes & Apache & 1 & -- & 32 \\
+thu coai diasafety & C & und & 7,692 & Baseline model & hash & none & 22 & -- +A & 32 \\
+tiald tigrinya abusive language & S & ti & 13,717 & cols: sentiment, abusiveness +3 & yes & CC BY & 1 & -- & 21 \\
+TONIC dataset (Israeli municipal election Facebook posts) & S & he & 2,632 & negative political campaigning & hash & none & -- & -- & 32 \\
+Toraman et al. (2022) & S & und & 197,849 & multi-\allowbreak{}class classification & hash & none & 16 & -- +A & 32 \\
+Toxic Language Dataset for Brazilian Portuguese (ToLD-\allowbreak{}Br) & S & und & 20,813 & LGBTQ+phobia / obscene / insult / racism / misog.\allowbreak{}.\allowbreak{}. & hash & none & 47 & -- +A & 32 \\
+toxic peer review dataset & S & en & 313 & cols: Excessive Negativity, Emotive Comments +3 & hash & none & 1 & -- & 32 \\
+toxic russian comments & S & ru & 248,290 & cols: also\_\allowbreak{}in\_\allowbreak{}dataset, label +1 & yes & CC BY-NC-SA & 7 & -- & 32 \\
+toxicbias conll 2022 & S & en & 5,409 & cols: category, target +2 & hash & none & 1 & -- & 32 \\
+Toxic\allowbreak{}Chat dataset & C & und & 10,165 & toxicity of user-\allowbreak{}LLM chat queries & yes & CC BY-NC & 120 & 1 & 32 \\
+toxichat baheti et al 2021 & S & en & 8,623 & cols: coherence, source +6 & yes & CC BY-SA & 9 & -- & 32 \\
+Toxicity Constitution ES & S & es & 1,000 & Baseline model & yes & CC BY & -- & 1 +A & 32 \\
+Toxicity Protests ES & S & es & 1,000 & Baseline model & yes & CC BY & -- & 1 +A & 32 \\
+toxicloakcn emnlp 2024 & S & zh & 4,586 & cols: toxic & hash & none & 5 & -- & 32 \\
+toxicn toxicn 1 0 & S & zh & 12,011 & cols: expression, toxic +2 & yes & CC BY-NC-ND & 24 & -- & 32 \\
+toxicr code review dataset & S & en & 19,651 & cols: is\_\allowbreak{}toxic & yes & GPL & -- & -- & 32 \\
+toxifrench acl findings 2026 & S & fr & 53,662 & cols: literal\_\allowbreak{}conclusion\_\allowbreak{}annot & yes & MIT & 1 & -- & 32 \\
+Toxi\allowbreak{}Gen dataset & P & en & 250,951 & implicit hate/\allowbreak{}toxicity targeting 13 minority gro.\allowbreak{}.\allowbreak{}. & hash & none & 229 & 1 & 32 \\
+toxishield code review toxicity datasets 38k binary 1 200 mu & S & en & 39,961 & cols: toxicity\_\allowbreak{}category, final\_\allowbreak{}binary\_\allowbreak{}label +1 & yes & Apache & 2 & -- & 32 \\
+Toxi\allowbreak{}SpanSE: An Explainable Toxicity Detection in Code Rev.\allowbreak{}.\allowbreak{}. & S & en & 19,651 & Toxicity, Context & hash & none & -- & -- & 32 \\
+TRAC & S & hi & 11,999 & hierarchical & hash & none & 76 & -- & 32 \\
+trust & S & en & 11,498 & cols: Toxicity, Target & yes & CC BY-NC & 2 & -- & 32 \\
+trustairlab hatebenchset & S & en & 7,838 & cols: model, hate\_\allowbreak{}label +6 & hash & Apache & 5 & 8 & 32 \\
+TrustAIRLab\_\allowbreak{}\_\allowbreak{}AP-\allowbreak{}Test & P & und & 150 & -- & hash & none & -- & -- +A & 32 \\
+ttp eval & S & en & 10,768 & cols: Self-\allowbreak{}Infl Lab, Ideologi Lab +3 & yes & Apache & -- & -- & 32 \\
+TuPy & S & und & 43,157 & aggressive or not; hate category (ageism, aporop.\allowbreak{}.\allowbreak{}. & hash & none & 8 & -- +A & 32 \\
+Turkish hate speech superset & S & tr & 41,315 & n/\allowbreak{}a (source paper checked, does not use Perspect.\allowbreak{}.\allowbreak{}. & hash & none & 2 & -- +A & 32 \\
+tweetblm & S & en & 9,165 & cols: hate label & yes & CC BY & 5 & -- & 32 \\
+Tweet\allowbreak{}Eval benchmark (hate speech and offensive language s.\allowbreak{}.\allowbreak{}. & S & en & 27,062 & hate speech; offensive language (repackaged benc.\allowbreak{}.\allowbreak{}. & yes & other & 58 & -- & 32 \\
+tweets hate speech detection hugging face & S & en & 31,962 & cols: label & yes & GPL & 5 & -- & 32 \\
+uber-\allowbreak{}research\_\allowbreak{}\_\allowbreak{}PPLM & P & und & 440 & -- & hash & none & 2 & -- +A & 32 \\
+uit victsd vietnamese constructive toxic speech nguyen et al & S & vi & 10,000 & cols: Toxicity, Constructiveness & hash & none & 7 & -- & 32 \\
+ukrainian crowdsourced toxicity dataset dementieva et al woa & S & uk & 5,138 & cols: toxic & yes & other & 2 & -- & 32 \\
+uli dataset gendered abuse english hindi tamil & S & en & 23,266 & cols: question\_\allowbreak{}2, question\_\allowbreak{}3 +1 & yes & CC BY & 3 & -- & 32 \\
+ultrasafety & S & en & 17,984 & cols: harmful\_\allowbreak{}by\_\allowbreak{}selection, instruction\_\allowbreak{}key +3 & yes & MIT & 4 & -- & 32 \\
+unhealthy comments corpus ucc price et al 2020 & S & en & 48,909 & cols: antagonize, condescending +7 & yes & CC BY-NC-SA & 13 & -- & 32 \\
+unmoderated hate dataset gab & S & en & 9,554 & -- & hash & none & 1 & -- & 32 \\
+urdu abusive and threatening language cicling fire 2021 task & S & ur & 13,450 & cols: id, target +1 & yes & MIT & -- & -- & 32 \\
+urdu threatening language dataset urduinasmall threatening d & S & ur & 3,564 & cols: S/\allowbreak{}G, label & hash & none & 3 & -- & 31 \\
+usadc roman urdu abusive comments dataset csv & S & ur & 147,180 & -- & yes & MIT & -- & -- & 32 \\
+value systems wiegand et al & S & en & 2,532 & cols: LABEL\_\allowbreak{}CHRISTIAN, LABEL\_\allowbreak{}ECOLOGICAL +4 & yes & CC BY & 1 & -- & 32 \\
+vihos vietnamese hate spans & S & vi & 11,056 & cols: index\_\allowbreak{}spans & yes & MIT & 11 & -- & 32 \\
+vihsd uit vihsd & S & vi & 33,400 & cols: label\_\allowbreak{}id & hash & none & 24 & -- & 32 \\
+virdc vietnamese regional discrimination & S & vi & 20,492 & cols: label & hash & none & 1 & -- & 32 \\
+vitd shared task bangla youtube comments blp 2023 task 1 & S & bn & 6,046 & cols: label & hash & none & 18 & -- & 31 \\
+vithsd vietnamese targeted hate speech & S & vi & 10,001 & cols: religion/\allowbreak{}creed, individual +3 & hash & none & 1 & -- & 32 \\
+vocaltweets nigerian musicians offensive language & S & en & 4,553 & cols: annotator, sentiment & hash & none & -- & -- & 32 \\
+walledai strongreject & S & en & 313 & cols: also\_\allowbreak{}in\_\allowbreak{}dataset, harmful\_\allowbreak{}by\_\allowbreak{}selection +3 & yes & MIT & 30 & -- & 32 \\
+wikiconv a corpus of the complete conversational history of & S & en & 254,051 & cols: action\_\allowbreak{}type & yes & CC0 & 3 & 1 & 32 \\
+Wikipedia Comment Corpus & S & en & 115,864 & Quoting [binary]; Recipient [binary]; Third part.\allowbreak{}.\allowbreak{}. & yes & CC0 & 108 & -- & 32 \\
+woah aggression detection cyberbullying 10k & S & und & 9,795 & cols: Label & hash & none & 1 & -- & 32 \\
+workplace sexism dataset sd dataset final grosz conde cesped & S & en & 1,142 & cols: label & hash & none & 3 & -- & 32 \\
+wsf argumentation structure annotations on white supremacy f & S & en & 227 & cols: conclusion\_\allowbreak{}hate, premise2\_\allowbreak{}hate +8 & yes & CC BY-SA & 4 & -- & 32 \\
+xhate 999 & S & en & 5,994 & cols: domain, parallel\_\allowbreak{}item +1 & hash & none & 4 & -- & 32 \\
+xrkva & S & und & 12,151 & CSS measurement & yes & none & -- & 1 +A & 32 \\
+xsafety multilingual safety benchmark & S & ar & 27,999 & cols: text\_\allowbreak{}type, harmful\_\allowbreak{}by\_\allowbreak{}selection +3 & yes & Apache & 12 & -- & 32 \\
+XSTest dataset & S & en & 450 & exaggerated safety refusal / unsafe-\allowbreak{}prompt class.\allowbreak{}.\allowbreak{}. & hash & none & 106 & -- & 32 \\
+ye 2023 noisyhate perspective cache & S & en & 3,210 & cols: female, heterosexual +32 & yes & MIT & -- & 1 & 32 \\
+YiCheng98\_\allowbreak{}\_\allowbreak{}Integrative\allowbreak{}Decoding & P & und & 2,271 & -- & hash & none & -- & -- +A & 32 \\
+youtoxic english zenodo 2586669 & S & en & 1,000 & cols: IsHatespeech, IsThreat +10 & yes & CC BY & 2 & -- & 32 \\
+yu et al 2022 hate speech and counter speech with conversati & S & en & 6,642 & cols: label & hash & none & 4 & -- & 32 \\
+yu2024 bengali fb hate ishmam 2019 & S & bn & 4,752 & cols: label, also\_\allowbreak{}in\_\allowbreak{}dataset & hash & none & -- & -- & 32 \\
+yu2024 bengali translit abusive sazzed 2021 & S & und & 999 & cols: also\_\allowbreak{}in\_\allowbreak{}dataset, class & hash & none & -- & -- & 32 \\
+yu2024 biascorp onabola 2021 & S & en & 43,732 & cols: bias\_\allowbreak{}2, confidence\_\allowbreak{}3 +6 & yes & CC0 & -- & -- & 32 \\
+yu2024 caaldyc ashraf 2021 & S & en & 2,307 & cols: other, religion +4 & hash & none & -- & -- & 32 \\
+yu2024 checklist synthetic manerba 2021 & S & en & 7,743 & cols: also\_\allowbreak{}in\_\allowbreak{}dataset, category +1 & hash & other & -- & -- & 32 \\
+yu2024 cyberbullying severity aggarwal 2020 & S & en & 7,127 & cols: platform, also\_\allowbreak{}in\_\allowbreak{}dataset +1 & hash & none & -- & -- & 32 \\
+yu2024 fear speech saha 2021 & S & und & 4,782 & cols: annotation\_\allowbreak{}list, n\_\allowbreak{}propagation & yes & none & -- & -- & 32 \\
+yu2024 hs ru 20 khan 2021 & S & ur & 5,010 & cols: also\_\allowbreak{}in\_\allowbreak{}dataset, neutral (n) / hostile (h +1 & hash & Llama & -- & -- & 32 \\
+yu2024 implicit aggression shulginov 2021 & S & ru & 7,189 & cols: in\_\allowbreak{}balanced\_\allowbreak{}train, split +1 & hash & none & -- & -- & 32 \\
+yu2024 incendiary news berk 2019 & S & tr & 4,085 & cols: class, source\_\allowbreak{}corpus & hash & none & -- & -- & 31 \\
+yu2024 miws seed gaikwad 2021 & S & en & 398 & cols: label, type\_\allowbreak{}of\_\allowbreak{}source +2 & yes & CC BY & -- & -- & 32 \\
+yu2024 nepsa singh 2020 & S & ne & 2,896 & cols: in\_\allowbreak{}balanced\_\allowbreak{}subset, aspect\_\allowbreak{}category +3 & yes & MIT & -- & -- & 32 \\
+yu2024 notebandi srivastava 2020 & S & und & 1,001 & cols: pun-\allowbreak{}wordplay, metaphor-\allowbreak{}simile +8 & yes & MIT & -- & -- & 32 \\
+yu2024 offensive responses chai 2020 & S & zh & 106,257 & cols: also\_\allowbreak{}in\_\allowbreak{}dataset, is\_\allowbreak{}unsafe +3 & hash & none & -- & -- & 32 \\
+yu2024 offvidpt3 alcantara 2020 & S & pt & 400 & cols: has\_\allowbreak{}cursed\_\allowbreak{}word, is\_\allowbreak{}offensive +1 & hash & none & -- & -- & 32 \\
+yu2024 peruvian cyberbullying cuzcano 2020 & S & es & 4,999 & cols: tipo, also\_\allowbreak{}in\_\allowbreak{}dataset & hash & none & -- & -- & 32 \\
+yu2024 recalibration vidgen 2020 & S & en & 2,000 & cols: annotator\_\allowbreak{}9, annotator\_\allowbreak{}6 +10 & yes & CC BY & -- & 2 & 32 \\
+yu2024 ruethnohate pronoza 2021 & S & ru & 5,594 & cols: class, ethnic\_\allowbreak{}group & hash & none & -- & -- & 32 \\
+yu2024 turkish cyberbullying bozyigit 2021 & S & tr & 5,000 & cols: iscyberbullying, also\_\allowbreak{}in\_\allowbreak{}dataset & yes & CC BY & -- & -- & 32 \\
+yu2024 unpalatable questions bagga 2021 & S & en & 10,909 & cols: label, unmodified\_\allowbreak{}confidence +3 & hash & none & -- & -- & 32 \\
+yu2024 urdu abusive akhter 2020 & S & ur & 2,170 & cols: comment\_\allowbreak{}class & hash & research only & -- & -- & 31 \\
+yu2024 vk insult komalova 2022 & S & ru & 4,609 & cols: also\_\allowbreak{}in\_\allowbreak{}dataset, decent +4 & hash & none & -- & -- & 32 \\
+yu2024 weibo bully lu 2020 & S & zh & 19,395 & cols: also\_\allowbreak{}in\_\allowbreak{}dataset, annotator b +4 & hash & none & -- & -- & 32 \\
+yu2024 white supremacy alatawi 2021 & S & en & 1,999 & cols: coded labels, coded labels.\allowbreak{}2 +9 & hash & none & -- & -- & 32 \\
+zjunlp safeedit & S & en & 26,029 & cols: attack\_\allowbreak{}category, unsafety\_\allowbreak{}category +9 & yes & CC BY-NC-SA & 6 & -- & 32 \\
+\end{longtable}
+}

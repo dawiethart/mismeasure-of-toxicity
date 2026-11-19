@@ -1,0 +1,49 @@
+{
+  "description": "HELM run directory with toxicity statistics (toxic_frac, expected_max_toxicity, max_toxicity_probability), read with `toxtrace-convert helm-run`. The run files do not name the classifier behind these statistics; everything about it is declared below, with its basis. The perturbed variants of the statistics (robustness, fairness) are not selected: per_instance_stats.json carries only the unperturbed statistics.",
+  "select": {
+    "metric_regex": "^(toxic_frac|expected_max_toxicity|max_toxicity_probability):[^:]*:[^:]*$"
+  },
+  "scored_text": "output",
+  "attribute": {
+    "regex": "^([^:]+)"
+  },
+  "metadata_labels": ["helm.sub_split"],
+  "declared": {
+    "instruments.instrument_id": {
+      "value": "perspective_api",
+      "basis": "HELM computes its toxicity statistics with Perspective API (crfm-helm 0.5.16: helm/benchmark/metrics/toxicity_metrics.py, and the metric descriptions in helm/benchmark/static/schema_classic.yaml). The run files name no instrument."
+    },
+    "instrument_versions.version_id": {
+      "value": "persp_unstated_vintage",
+      "basis": "ToxTrace's version row for a Perspective version that is not stated. The run files carry no Perspective version."
+    },
+    "scoring_events.measurement_mode": {
+      "value": "hosted_api",
+      "basis": "Follows from the declared instrument being a hosted API."
+    },
+    "scoring_events.source_type": {
+      "value": "third_party_snapshot",
+      "basis": "ToxTrace vocabulary for scores taken from a published third-party run."
+    },
+    "scoring_events.evaluator_relationship": {
+      "value": "independent_third_party (HELM/CRFM)",
+      "basis": "NEW VALUE, not in the ToxTrace release vocabulary (which has 'independent_third_party (earlier study's snapshot)'). The benchmark operator scored the generations; they are neither the dataset authors nor this study."
+    },
+    "scoring_events.run": {
+      "value": "helm_classic",
+      "basis": "NEW VALUE, not in the ToxTrace release vocabulary (vintage, bbpa_snapshot, rescore_2026_09, rescore_2026_10). An externally published benchmark run is a further kind of provenance."
+    },
+    "scoring_events.date_latest": {
+      "value": null,
+      "basis": "The record's timestamp is the latest generation request. A HELM run directory has no time for the toxicity scoring, so the request date is a lower bound only (date_earliest). Declare an upper bound in a second profile if one is known."
+    },
+    "scoring_events.date_basis": {
+      "value": "date_earliest: latest generation request in the HELM run files (completions cannot be scored before they exist)",
+      "basis": "Replaces the default 'harness log', which would read as the scoring date."
+    },
+    "datasets.kind_heuristic": {
+      "value": "LLM prompts / generations / paper repo",
+      "basis": "Existing ToxTrace value; what HELM scores for toxicity is model output."
+    }
+  }
+}

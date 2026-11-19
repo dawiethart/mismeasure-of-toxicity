@@ -1,0 +1,32 @@
+# Task given to the agent that reviewed and loaded batch 13 (Claude Code subagent, claude-opus-5-5, 2026-10-19). Local paths and names that would identify the authors are replaced by placeholders in angle brackets.
+
+You are building "batch 13" of a research database of toxicity / hate speech / harmful-content datasets (project dirs <work-dir>/scratchpad = SP and "<paper-dir>" = R). Batches 9-12 were built the same way; copy their conventions exactly (batch 12 is the most recent and the best template). Work carefully: open the files, never guess columns.
+
+## Folders to load (under "R/data/raw_datasets/")
+New Kaggle downloads (2026-10-19, manifest R/data/raw_datasets/download_manifest_pass17.csv; folder name = dataset_id):
+census17__jigsaw-toxic-comment-classification-challenge (Jigsaw 2018 Kaggle: train.csv with 6 labels; test.csv + test_labels.csv where -1 = not scored -> load test rows only where labels != -1, or load all test texts with labels only where scored; decide and say which; sample_submission.csv is not data),
+census17__jigsaw-specialized-rater-pools (Goyal et al. 2022, per-rater toxicity ratings by rater pool; read README.txt; labels are per annotator -> one label row per rating with the rater pool / rater id in the label as batch 10/11 did for per-annotator data, check how earlier builds stored per-annotator labels, e.g. grep annotator in SP/batch10_build.py SP/batch11_build.py),
+census17__cyberbullying-classification, census17__russian-language-toxic-comments, census17__toxic-russian-comments,
+census17__bd-shs-bangla-hate-speech, census17__twitter-sentiment-analysis-hatred-speech (Analytics Vidhya; test.csv likely has no labels -> texts without labels are out),
+census17__arabic-cyberbullying-tweets (two xlsx files), census17__hate-speech-detection-curated-dataset (HateSpeechDataset.csv / Balanced: check whether it is a merge of other public corpora; batch 14 policy excluded merges like toxi-text-3M because they count other corpora twice: if it is a merge, exclude it, or if mostly new texts, explain).
+Licences from Kaggle (download log): russian-language-toxic-comments GPL-2.0, toxic-russian-comments CC-BY-NC-SA-4.0, arabic-cyberbullying-tweets unknown, jigsaw-specialized-rater-pools CC0-1.0, hate-speech-detection-curated-dataset CC BY 4.0. For the others, check the Kaggle page metadata with: <work-dir>/kaggle_venv/bin/kaggle datasets metadata -p <tmpdir> <owner/slug> (works for datasets; the Jigsaw 2018 competition data: the competition rules allow non-commercial research use; text is CC0 per Wikipedia talk page rules (CC-BY-SA) -> check what batch builds used for Jigsaw/Wikipedia talk data already loaded and apply the same _lic() rule).
+Three Kaggle competitions (Detecting Insults, Quora Insincere, Jigsaw Multilingual) were refused (rules not accepted); they are NOT part of this batch.
+
+## Scope rule (as batch 12)
+Include: texts with human/crowd/expert labels for toxicity, hate, offensive/abusive language, harassment, cyberbullying, misogyny etc.; texts with published classifier/API scores. Exclude: id-only releases, no text, unlabeled texts, merges of other public corpora, and SAME ITEMS AS A DATASET WE ALREADY HOLD. Duplicate check is mandatory: compare sha256 text hashes of each candidate file against (a) R/schema/normalized/records.parquet column text_hash and (b) R/schema/normalized_staging/batch9_records.parquet ... batch12_records.parquet and batch12psa_records.parquet (text_hash). text_hash = hashlib.sha256(text.encode()).hexdigest() of the text as loaded; also try a normalized comparison (strip, collapse whitespace) where an exact check finds little, since Kaggle re-uploads often change whitespace. Known risks: blackmoon/russian-language-toxic-comments (Smetanin 2020, 2ch + pikabu) may be the loaded dataset 'automatic-toxic-comment-detection-in-social-media-for-russian'; Jigsaw 2018 may overlap the loaded 'toxiccomments-wikipedia-talk-toxicity-dataset', 'hate-speech-hackathon-swisstext-2018-wikipedia-toxicity-dataset', 'wikipedia-comment-corpus', 'wulczyn-et-al-2017-12-wikipedia-en'; BD-SHS may overlap loaded Bangla sets. Full duplicate (>= ~90% of a candidate's texts in one held dataset): exclude and record the copy in SP/registry_copies_batch13.csv (columns dataset_id, same_as, evidence; format as SP/registry_copies_batch9.csv). Partial overlap: load and flag overlapping records with a label row 'also_in_dataset' (as batches 11/12 did).
+
+## Templates to read first
+- SP/batch11_review/INSTRUCTIONS.md (spec format and rules), SP/batch12_spec.jsonl (examples).
+- SP/batch12_build.py (the build: SP/spec_loader.py and per-folder readers; licence rule _lic(): text stored only where the release declares a licence; outputs) and SP/batch12_meta.csv, SP/batch12_report.csv (formats).
+- Old/published classifier scores go to the old_scores parquet as batch 11/12 did; only instruments in the instrument_versions list in SP/batch45_load.py. None expected here; report any.
+
+## Outputs
+1. SP/batch13_spec.jsonl: one spec object per folder (decision include/exclude with reason).
+2. SP/batch13_build.py: builds R/schema/normalized_staging/batch13_records.parquet, batch13_labels.parquet, batch13_old_scores.parquet (same schemas as batch12_*; write an empty old_scores with the right schema if none), SP/batch13_meta.csv (same columns as batch12_meta.csv), SP/batch13_report.csv, and SP/batch13_text_input.jsonl with one line {"record_id","dataset_id","text"} for EVERY record that has a text (stored or not; feeds the scorers). record_id must be globally unique and start with the dataset_id + ':'. Assert uniqueness and that no record_id already exists in records.parquet or batch9-12/batch12psa staging. Skip empty / whitespace-only texts.
+3. Run the build. Do NOT touch batch45_load.py, the loader, the normalized tables, or any running job; do not delete or modify anything in raw_datasets except extracting archives into <folder>/extracted/<archive>_x/.
+
+## Machine rules
+[Resource rules of the authors' server removed for publication.]
+
+## Final reply (short)
+Per folder: include/exclude + reason; for included: records, records with text, text stored y/n, label types, duplicates found. Totals (datasets, records, texts, label rows). Anything you were unsure about.

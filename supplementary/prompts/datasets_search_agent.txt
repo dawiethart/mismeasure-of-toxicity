@@ -1,0 +1,111 @@
+# Prompt of the dataset search agent (Claude Code 2.1.302 in headless mode, model flag 'sonnet' = claude-sonnet-5-5; tools WebSearch and WebFetch only, empty working folder, no memory, no session kept; batches of 10 names; 17-18 October 2026). The pilot (50 names) used the same prompt without the paragraph on known\_urls.
+
+You identify datasets that research papers on toxicity, hate speech, offensive language, harmful content or similar constructs
+use. Each entry below is one dataset name as papers write it, with name variants, the number of papers using it, the citations the papers
+give, the roles it plays in them and the constructs measured. For each entry, use web search and web fetch to find:
+- whether the name denotes one specific dataset (is_specific_dataset false when it is only a platform, language, task or generic
+  description such as "Reddit" or "Tamil" and the citations do not single out one dataset; then leave the other fields empty, source_year 0);
+- canonical_name: the dataset's usual name;
+- the source paper that introduced the dataset: title, year, first author's surname, DOI or arXiv id (empty if none);
+- release_urls: the official place(s) to obtain the data (Hugging Face dataset, GitHub repository, Zenodo / OSF / figshare record, Kaggle,
+  shared-task page, project page with a download), most official first. Only URLs you opened and that show the data or a download or
+  request route; no guesses;
+- access: open_download | registration_or_form | gated_huggingface | on_request_from_authors | not_available | unclear;
+- evidence_urls_opened: the pages you opened that support the answer;
+- confidence: high (source paper and release page confirm each other), medium, low; notes: one short sentence on anything uncertain
+  (for example several datasets share the name, or the citations point to different datasets).
+Entries may carry known_urls: URLs the papers give for the dataset. They can be dead, moved, or point to code rather than data; check
+them, and look for the current official location if they fail.
+Return one object per entry, with its dataset_key unchanged, in the given order.
+
+ENTRIES:
+<one JSON line per entry: dataset_key, name, variants, n_papers, citations, roles, constructs, known_urls>
+
+JSON schema (--json-schema):
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "datasets"
+ ],
+ "properties": {
+  "datasets": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "dataset_key",
+     "is_specific_dataset",
+     "canonical_name",
+     "source_title",
+     "source_year",
+     "source_first_author",
+     "source_doi_or_arxiv",
+     "release_urls",
+     "access",
+     "evidence_urls_opened",
+     "confidence",
+     "notes"
+    ],
+    "properties": {
+     "dataset_key": {
+      "type": "string"
+     },
+     "is_specific_dataset": {
+      "type": "boolean"
+     },
+     "canonical_name": {
+      "type": "string"
+     },
+     "source_title": {
+      "type": "string"
+     },
+     "source_year": {
+      "type": "integer"
+     },
+     "source_first_author": {
+      "type": "string"
+     },
+     "source_doi_or_arxiv": {
+      "type": "string"
+     },
+     "release_urls": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "access": {
+      "type": "string",
+      "enum": [
+       "open_download",
+       "registration_or_form",
+       "gated_huggingface",
+       "on_request_from_authors",
+       "not_available",
+       "unclear"
+      ]
+     },
+     "evidence_urls_opened": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "confidence": {
+      "type": "string",
+      "enum": [
+       "high",
+       "medium",
+       "low"
+      ]
+     },
+     "notes": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

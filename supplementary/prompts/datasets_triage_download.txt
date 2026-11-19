@@ -1,0 +1,185 @@
+# Prompt of the download triage agent (Claude Code headless, model flag 'sonnet', WebSearch and WebFetch only; batches of 8; 18 October 2026). The appended list of held datasets is shortened here.
+
+You prepare downloads for a research database of TEXT datasets with human labels for toxicity, hate speech, offensive or abusive
+language, harassment, cyberbullying, incivility, misogyny/sexism and similar constructs, which we re-score with toxicity classifiers.
+Each entry below is a dataset that published papers used; what we already know is attached (name variants, number of papers, source
+paper, URLs found earlier; these can be wrong). For each entry, use web search and web fetch (open the README / dataset card / file
+listing; do not download large files) and fill:
+- canonical_name.
+- scope: in_scope = a released set of texts (posts, comments, messages, sentences, conversations; any language) with human (or
+  crowd/expert) labels for one of the constructs above, or texts that come with published toxicity scores. Otherwise one of:
+  held_already (the same data is in our list below; give its id in held_as), images_audio_video (labels attach to images, memes,
+  audio or video; text-only parts of a multimodal set count as in_scope only if released as a separate text file), prompts_or_jailbreak_
+  or_red_teaming (harmful requests, jailbreak or red-teaming prompts, safety benchmarks of model behaviour), bias_or_stereotype_benchmark
+  (StereoSet, CrowS-Pairs, BBQ, BOLD style), non_abuse_task (sentiment, emotion, fake news, stance, ... without an abuse label),
+  generic_or_pretraining_corpus (unlabelled web or social media data), model_outputs_only, not_a_specific_dataset, other.
+  scope_reason: one short sentence.
+- held_as: the id from the list below if we hold the same dataset (also a copy or a superset/subset), else "".
+- release_url: the dataset's OWN official release (GitHub repo or folder, Hugging Face dataset, Zenodo / OSF / figshare / Mendeley /
+  Dataverse record, official download page), as a full https URL you opened; other_release_urls: mirrors or extra parts.
+- access: open_download | registration_or_form | gated_huggingface | kaggle | on_request_from_authors | not_available | unclear.
+- contains: texts | ids_only (tweet/post ids that must be rehydrated) | unclear.
+- licence as declared ("" if none); n_items (0 if not visible); languages; text_description (what a text is, one phrase);
+  human_label_columns (column or field names and their values, as far as visible).
+- old_scores: yes if the release ships scores from an automatic classifier or API for the texts (Perspective API attributes such as
+  TOXICITY, OpenAI moderation, Detoxify, HateBERT or other model probabilities); human labels do not count; unclear if you could not
+  see the files. If yes: old_scores_tool (e.g. "Perspective API"), old_scores_where (file and column names), old_scores_evidence (a
+  quoted README / paper / code line with its URL, and the scoring date if stated).
+- evidence_urls_opened; confidence (high / medium / low); notes (short: splits, what you could not check, anything odd).
+Before answering ids_only, unclear or not_available, follow the README's / card's links to the data (Zenodo, Drive, project page)
+and open the file listing. Never guess a URL or a column. Return one object per entry, with its dataset_key unchanged, in the given order.
+
+OUR HELD DATASETS (id | name):
+<list of the 511 registered datasets, one line each: id | name>
+
+
+ENTRIES:
+<one JSON line per entry>
+
+JSON schema (--json-schema):
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "datasets"
+ ],
+ "properties": {
+  "datasets": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "dataset_key",
+     "canonical_name",
+     "scope",
+     "scope_reason",
+     "held_as",
+     "release_url",
+     "other_release_urls",
+     "access",
+     "contains",
+     "licence",
+     "n_items",
+     "languages",
+     "text_description",
+     "human_label_columns",
+     "old_scores",
+     "old_scores_tool",
+     "old_scores_where",
+     "old_scores_evidence",
+     "evidence_urls_opened",
+     "confidence",
+     "notes"
+    ],
+    "properties": {
+     "dataset_key": {
+      "type": "string"
+     },
+     "canonical_name": {
+      "type": "string"
+     },
+     "scope": {
+      "type": "string",
+      "enum": [
+       "in_scope",
+       "held_already",
+       "images_audio_video",
+       "prompts_or_jailbreak_or_red_teaming",
+       "bias_or_stereotype_benchmark",
+       "non_abuse_task",
+       "generic_or_pretraining_corpus",
+       "model_outputs_only",
+       "not_a_specific_dataset",
+       "other"
+      ]
+     },
+     "scope_reason": {
+      "type": "string"
+     },
+     "held_as": {
+      "type": "string"
+     },
+     "release_url": {
+      "type": "string"
+     },
+     "other_release_urls": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "access": {
+      "type": "string",
+      "enum": [
+       "open_download",
+       "registration_or_form",
+       "gated_huggingface",
+       "kaggle",
+       "on_request_from_authors",
+       "not_available",
+       "unclear"
+      ]
+     },
+     "contains": {
+      "type": "string",
+      "enum": [
+       "texts",
+       "ids_only",
+       "unclear"
+      ]
+     },
+     "licence": {
+      "type": "string"
+     },
+     "n_items": {
+      "type": "integer"
+     },
+     "languages": {
+      "type": "string"
+     },
+     "text_description": {
+      "type": "string"
+     },
+     "human_label_columns": {
+      "type": "string"
+     },
+     "old_scores": {
+      "type": "string",
+      "enum": [
+       "yes",
+       "no",
+       "unclear"
+      ]
+     },
+     "old_scores_tool": {
+      "type": "string"
+     },
+     "old_scores_where": {
+      "type": "string"
+     },
+     "old_scores_evidence": {
+      "type": "string"
+     },
+     "evidence_urls_opened": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "confidence": {
+      "type": "string",
+      "enum": [
+       "high",
+       "medium",
+       "low"
+      ]
+     },
+     "notes": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

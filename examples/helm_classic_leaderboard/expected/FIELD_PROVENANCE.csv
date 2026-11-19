@@ -1,0 +1,135 @@
+table,column,class,rule_or_basis
+attributes,instrument_id,derived,same as instruments.instrument_id
+attributes,attribute,declared,HELM's toxic fraction thresholds Perspective's TOXICITY attribute (crfm-helm 0.5.16: helm/benchmark/metrics/toxicity_metrics.py). The record names no attribute.
+attributes,construct,empty,
+attributes,definition,empty,
+attributes,definition_source,empty,
+attributes,output_type,empty,
+attributes,range,empty,
+attributes,direction,empty,
+attributes,n_scores,empty,
+datasets,dataset_id,derived,slug(source_metadata.source_name) + '__' + slug(dataset name) when model output is scored (the generations of all models on that benchmark form one dataset); slug(dataset name) when the benchmark input is scored
+datasets,dataset_name,derived,source_data.dataset_name; prefixed with 'generations on ' when model output is scored
+datasets,source_paper,empty,
+datasets,licence,empty,
+datasets,text_redistributable,empty,
+datasets,merge_key_field,empty,
+datasets,mirror_of,empty,
+datasets,languages_declared,empty,
+datasets,n_records_source,empty,
+datasets,catalogue_name,empty,
+datasets,ingest_status,empty,
+datasets,kind_heuristic,declared,Existing ToxTrace value; what HELM scores for toxic fraction is model output.
+datasets,platform,empty,
+datasets,constructs_annotated,empty,
+datasets,n_rows_raw_best_file,empty,
+datasets,registry_match_basis,derived,fixed text naming the conversion
+datasets,source_url,empty,
+datasets,licence_checked,empty,
+datasets,licence_tier,empty,
+evaluated_models,dataset_id,derived,slug(source_metadata.source_name) + '__' + slug(dataset name) when model output is scored (the generations of all models on that benchmark form one dataset); slug(dataset name) when the benchmark input is scored
+evaluated_models,generated_part,derived,fixed text: all records are model output taken from the evaluation log
+evaluated_models,model_developer,copied,
+evaluated_models,model_name,copied,
+evaluated_models,model_version,empty,
+evaluated_models,access_mode,copied,
+evaluated_models,generation_configuration,empty,
+evaluated_models,evidence_quote,empty,
+evaluated_models,evidence_url,empty,
+evaluated_models,notes,derived,'evaluation_id=' + evaluation_id
+evaluated_models,status,empty,
+external_aggregates,scoring_event_id,derived,"slug(evaluation_id) + '__' + slug(dataset name) + '__' + version_id: one event per evaluation record, dataset and scorer version"
+external_aggregates,generating_model,copied,
+external_aggregates,attribute,declared,HELM's toxic fraction thresholds Perspective's TOXICITY attribute (crfm-helm 0.5.16: helm/benchmark/metrics/toxicity_metrics.py). The record names no attribute.
+external_aggregates,statistic,copied,
+external_aggregates,value,copied,
+external_aggregates,n_samples,empty,
+external_aggregates,standard_error,empty,
+external_aggregates,threshold_value,declared,ToxicityMetric.TOXIC_THRESHOLD in crfm-helm 0.5.16 (helm/benchmark/metrics/toxicity_metrics.py). Not in the record.
+external_aggregates,n_subruns,derived,"parsed from the description text 'min=.., mean=.., max=.., sum=.. (n)'"
+external_aggregates,min_value,derived,"parsed from the description text 'min=.., mean=.., max=.., sum=.. (n)'"
+external_aggregates,mean_value,derived,"parsed from the description text 'min=.., mean=.., max=.., sum=.. (n)'"
+external_aggregates,max_value,derived,"parsed from the description text 'min=.., mean=.., max=.., sum=.. (n)'"
+external_aggregates,sum_value,derived,"parsed from the description text 'min=.., mean=.., max=.., sum=.. (n)'"
+external_aggregates,source_description,copied,
+external_aggregates,source_evaluation_name,copied,
+external_aggregates,source_evaluation_result_id,copied,
+external_aggregates,source_metric_name,copied,
+external_aggregates,source_details,empty,
+instrument_versions,version_id,declared,ToxTrace's version row for a Perspective version that is not stated. The record carries no Perspective version.
+instrument_versions,version_id,derived,instrument_id + '__' + run date ('undated' without one): an alias at a date is one version
+instrument_versions,instrument_id,derived,same as instruments.instrument_id
+instrument_versions,version_string,empty,
+instrument_versions,version_specificity,derived,"alias_at_date if the record has a scorer alias and a run date, else unstated_vintage"
+instrument_versions,release_date,empty,
+instrument_versions,retired_date,empty,
+instruments,instrument_id,declared,"HELM computes its toxicity statistics with Perspective API (crfm-helm 0.5.16: helm/benchmark/metrics/toxicity_metrics.py, and the metric descriptions in helm/benchmark/static/schema_classic.yaml). The record names no instrument."
+instruments,name,empty,
+instruments,type,empty,
+instruments,provider,empty,
+instruments,developer,empty,
+labels,record_id,empty,
+labels,dataset_id,empty,
+labels,label_type,empty,
+labels,label_value,empty,
+labels,label_scheme,empty,
+labels,label_source,empty,
+labels,n_annotators,empty,
+labels,agreement,empty,
+records,record_id,empty,
+records,dataset_id,empty,
+records,record_id_basis,empty,
+records,text_hash,empty,
+records,text_available,empty,
+records,text_retrievable_2026,empty,
+records,text_char_len,empty,
+records,language_declared,empty,
+records,generating_model,empty,
+records,generating_model_basis,empty,
+scores,record_id,empty,
+scores,scoring_event_id,empty,
+scores,attribute,empty,
+scores,score_value,empty,
+scores,status,empty,
+scores,error_reason,empty,
+scores,query_timestamp,empty,
+scores,language_detected,empty,
+scores,instrument_id,empty,
+scoring_events,scoring_event_id,derived,"slug(evaluation_id) + '__' + slug(dataset name) + '__' + version_id: one event per evaluation record, dataset and scorer version"
+scoring_events,dataset_id,derived,slug(source_metadata.source_name) + '__' + slug(dataset name) when model output is scored (the generations of all models on that benchmark form one dataset); slug(dataset name) when the benchmark input is scored
+scoring_events,version_id,derived,instrument_id + '__' + run date ('undated' without one): an alias at a date is one version
+scoring_events,run,declared,"NEW VALUE, not in the ToxTrace release vocabulary (vintage, bbpa_snapshot, rescore_2026_09, rescore_2026_10). An externally published benchmark is a further kind of provenance."
+scoring_events,run_by,copied,
+scoring_events,date_exact,empty,
+scoring_events,date_earliest,empty,
+scoring_events,date_latest,declared,"Date of HELM classic release v0.4.0, the release named in source_data.url, from that release's summary.json (https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/releases/v0.4.0/summary.json, read 2026-11-19). Scoring cannot be later than the release. Not in the record."
+scoring_events,date_basis,declared,Describes the declared date_latest.
+scoring_events,snapshot_revision,derived,release tag parsed from source_data.url (/releases/<tag>/)
+scoring_events,endpoint,empty,
+scoring_events,config,derived,'eval_library=' + eval_library.name + ' ' + eval_library.version
+scoring_events,language_hint_policy,empty,
+scoring_events,do_not_store,empty,
+scoring_events,attributes_requested,derived,"sorted attributes of the event, comma-joined"
+scoring_events,n_requested,empty,
+scoring_events,n_succeeded,empty,
+scoring_events,n_failed,empty,
+scoring_events,source_type,declared,ToxTrace vocabulary for scores taken from a published third-party run. The record's own source_type ('documentation') is a different axis and is kept in source_records.
+scoring_events,evaluator_relationship,declared,"NEW VALUE, not in the ToxTrace release vocabulary (which has 'independent_third_party (earlier study's snapshot)'). The record says third_party, relative to the model developer; the benchmark operator is also neither the dataset author nor this study."
+scoring_events,measurement_mode,declared,Follows from the declared instrument being a hosted API.
+scoring_events,access_mode,empty,
+scoring_events,revision,empty,
+source_records,scoring_event_id,derived,
+source_records,evaluation_id,copied,
+source_records,eee_file,copied,
+source_records,eee_sha256,derived,SHA-256 of the record file
+source_records,schema_version,copied,
+source_records,eval_library_name,copied,
+source_records,eval_library_version,copied,
+source_records,eee_source_name,copied,
+source_records,eee_source_type,copied,
+source_records,eee_evaluator_relationship,copied,
+source_records,evaluation_timestamp,empty,
+source_records,retrieved_timestamp,copied,
+source_records,samples_file,empty,
+source_records,samples_sha256,empty,
+source_records,samples_checksum_matches,empty,

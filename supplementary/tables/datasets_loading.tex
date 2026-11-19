@@ -1,0 +1,26 @@
+\begin{table*}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{How the datasets were loaded. A load spec names the files, the text column, the id column and the label and score columns of one release; a shared build script applies it with fixed rules. Unchecked: the spec was written and checked by agents and by the build script's tests only, not by a person. Text: datasets whose texts are stored (licence declared).}\label{tab:datasets-loading}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.46\linewidth}rrrr@{}}
+\toprule
+Route & How the loader was specified & Datasets & Records & Text & Unchecked \\
+\midrule
+hand-written & Loader written for the dataset by hand (releases with published scores, the earlier study's datasets, pilots) & 178 & 7,533,497 & 46 & 33 \\
+sample & Hand-written loader; a sample of a larger corpus that ships published scores & 3 & 299,784 & 3 & -- \\
+batch 5 & Semi-automatic: largest file and detected text column; licence not checked, no text stored & 58 & 959,054 & 0 & 58 \\
+batch 6 & Load specs by review agents; download pass 9 & 92 & 3,105,641 & 48 & 92 \\
+batch 7 & Load specs by review agents; triage agent bucket & 25 & 363,452 & 7 & 25 \\
+batch 8 & Load specs by review agents; triage tail bucket & 24 & 524,667 & 8 & 24 \\
+batch 9 & Load specs by review agents; registered folders never reviewed & 27 & 461,913 & 10 & 27 \\
+batch 10 & Load specs by review agents; census download triage & 44 & 1,435,343 & 27 & 44 \\
+batch 11 & Load specs by review agents; red-teaming, jailbreak and prompt sets & 44 & 1,271,561 & 37 & 44 \\
+batch 12 & Load specs and build by one agent; gated Hugging Face sets and others & 13 & 512,905 & 12 & 13 \\
+batch 12psa & Hand-written; paired synthetic and real texts of an audit study & 2 & 69,856 & 1 & -- \\
+batch 13 & Load specs and build by one agent; Kaggle sets & 8 & 699,737 & 6 & 8 \\
+batch 14 & Hand-written; last downloads and a chat-log sample & 2 & 57,838 & 0 & -- \\
+\textbf{All} &  & 520 & 17,295,248 & 205 & 368 \\
+\bottomrule
+\end{tabular}
+\end{table*}

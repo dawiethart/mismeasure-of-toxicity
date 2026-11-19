@@ -1,0 +1,27 @@
+\begin{table*}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{LLM and agent steps used to find, download and load the datasets. Open-weight models ran on local GPUs with pinned revisions; Claude models ran through Claude Code, either as subagents of the analysis session or in headless mode with only web search and web fetch. Every step's output was checked by script (quotes against the text, URLs opened, ids resolved in OpenAlex, files parsed and counted) as described in the text.}\label{tab:datasets-llm-steps}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.3\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.11\linewidth}l@{}}
+\toprule
+Step & Model & Interface & When & Prompt \\
+\midrule
+Dataset extraction from census papers & Qwen3.8-27B-FP8 & vLLM, local GPU & Oct 2026 & Listing~\ref{lst:datasets-p2d-system} \\
+URL classification & Qwen3.8-27B-FP8 & vLLM, local GPU & Oct 2026 & Listing~\ref{lst:datasets-url} \\
+Search for datasets the rules could not link & claude-sonnet-5-5 & Claude Code headless (claude -p) & 17-18 Oct 2026 & Listing~\ref{lst:datasets-search-agent} \\
+Download triage of census datasets & claude-sonnet-5-5 & Claude Code headless (claude -p) & 18 Oct 2026 & Listing~\ref{lst:datasets-triage-download} \\
+Triage of census dataset names (agent bucket) & claude-opus-5-5 & Claude Code subagent & 2 Oct 2026 & Listing~\ref{lst:datasets-triage-agent} \\
+Triage of census dataset names (tail bucket) & claude-opus-5-5 & Claude Code subagent & 2 Oct 2026 & Listing~\ref{lst:datasets-triage-tail} \\
+Load specs, batch 9 & claude-opus-5-5 & Claude Code subagent & 18 Oct 2026 & Listing~\ref{lst:datasets-loadspec-b9} \\
+Load specs, batch 10 & claude-opus-5-5 & Claude Code subagent & 18 Oct 2026 & Listing~\ref{lst:datasets-loadspec-b10} \\
+Load specs, batch 11 & claude-opus-5-5 & Claude Code subagent & 18 Oct 2026 & Listing~\ref{lst:datasets-loadspec-b11} \\
+Load specs and build, batch 12 & claude-opus-5-5 & Claude Code subagent & 2026-10-19 & Listing~\ref{lst:datasets-loadspec-b12} \\
+Load specs and build, batch 13 & claude-opus-5-5 & Claude Code subagent & 2026-10-19 & Listing~\ref{lst:datasets-loadspec-b13} \\
+Relocating catalogue datasets without a live URL & claude-sonnet-5 & Claude Code subagent & 6 Sep 2026 & Listing~\ref{lst:datasets-relocate} \\
+Second search for datasets not found & claude-opus-5 & Claude Code subagent & 6 Sep 2026 & Listing~\ref{lst:datasets-deepsearch} \\
+Release locations in paper full texts (earlier pass) & not recorded & Claude Code subagent & Sep 2026 & Listing~\ref{lst:datasets-release-location} \\
+Construct coding of label columns & Qwen3.8-27B-FP8 & vLLM, local GPU & 8 Oct 2026 & Listing~\ref{lst:datasets-construct} \\
+\bottomrule
+\end{tabular}
+\end{table*}
