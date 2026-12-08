@@ -22,3 +22,10 @@ loading and LLM steps of the dataset pipeline, the judge prompt variants and the
 cross-judge comparison, Perspective scores by language, and the validity tables
 (datasets with human labels, criterion validity, known groups, scoreboards).
 They are `longtable` and `table*` environments and use the citation keys of the paper.
+
+Two CSV files hold full tables that the paper shortens:
+
+| File | Content |
+|---|---|
+| `tables/drift_by_dataset_instrument.csv` | drift for all 72 dataset–instrument pairs with archived and 2026 scores on the same texts (the paper's drift table shows the 27 pairs in which at least 1% of decisions at 0.5 flipped): old version and date range, means, mean and median difference, MAE, Pearson and Spearman correlation, prevalence at 0.5 before and after, and the share of flipped decisions in each direction |
+| `tables/trait_map.csv` | the trait map: which output column of which instrument is assigned to which of the eight traits (toxicity, identity attack or hate, insult or harassment, threat or violence, profanity, sexual content, offensive language, incivility) and whether the assignment is `clear` or `approximate`; only clear outputs enter the discriminant analyses and the factor analysis |
