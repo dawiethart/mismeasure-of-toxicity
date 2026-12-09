@@ -18,7 +18,7 @@ authors:
     affiliation: "TU Berlin"
   - family-names: "Tonneau"
     given-names: "Manuel"
-    affiliation: "University of Oxford"
+    affiliation: "Hasso Plattner Institute; Weizenbaum Institute"
   - family-names: "Batzner"
     given-names: "Jan"
     affiliation: "Weizenbaum Institute for the Networked Society; Technical University of Munich"
@@ -27,7 +27,7 @@ license:
   - MIT
   - CC-BY-4.0
 preferred-citation:
-  type: unpublished
+  type: article
   title: "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated"
   authors:
     - family-names: "Hartmann"
@@ -45,9 +45,15 @@ preferred-citation:
       affiliation: "TU Berlin"
     - family-names: "Tonneau"
       given-names: "Manuel"
-      affiliation: "University of Oxford"
+      affiliation: "Hasso Plattner Institute; Weizenbaum Institute"
     - family-names: "Batzner"
       given-names: "Jan"
       affiliation: "Weizenbaum Institute for the Networked Society; Technical University of Munich"
   year: 2026
-  notes: "Preprint"
+  journal: "arXiv preprint arXiv:2612.13623"
+  doi: "10.48550/arXiv.2612.13623"
+  url: "https://arxiv.org/abs/2612.13623"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.13623"
+      description: "arXiv identifier"

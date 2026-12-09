@@ -1,12 +1,12 @@
 # ToxTrace: converters, census aggregates and supplementary material
 
-Code and files for the preprint *The Mismeasure of Toxicity: Most Published
+Code and files for the paper *The Mismeasure of Toxicity: Most Published
 Scores Cannot Be Identified, Reproduced, or Validated* and the ToxTrace dataset.
 
 - Dataset: `Perspective-Successor/toxtrace` on Hugging Face (scores, record
   ids and text hashes) and `Perspective-Successor/toxtrace-texts` (texts of the
   datasets whose licence allows redistribution, gated).
-- Paper: preprint by David Hartmann, Anna Ricarda Luther, LK Seiling, Dimitri
+- Paper: [arXiv:2612.13623](https://arxiv.org/abs/2612.13623), by David Hartmann, Anna Ricarda Luther, LK Seiling, Dimitri
   Staufer, Manuel Tonneau and Jan Batzner; see [Citation](#citation).
 
 | Folder | Content |
@@ -210,17 +210,21 @@ See `census/README.md` and `supplementary/README.md`.
 - Anna Ricarda Luther (University of Bremen; ifib, Bremen)
 - LK Seiling (Weizenbaum Institute for the Networked Society, Berlin)
 - Dimitri Staufer (TU Berlin)
-- Manuel Tonneau (University of Oxford)
+- Manuel Tonneau (Hasso Plattner Institute, Potsdam; Weizenbaum Institute, Berlin)
 - Jan Batzner (Weizenbaum Institute for the Networked Society, Berlin; Technical University of Munich)
 
 ## Citation
 
-The paper is a preprint. If you use the converter, the census files or the
-ToxTrace data, please cite it (see also `CITATION.cff`):
+The paper is on arXiv ([2612.13623](https://arxiv.org/abs/2612.13623)). If you use the converter, the census
+files or the ToxTrace data, please cite it (see also `CITATION.cff`):
 
     @misc{hartmann2026mismeasure,
       title  = {The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated},
       author = {Hartmann, David and Luther, Anna Ricarda and Seiling, LK and Staufer, Dimitri and Tonneau, Manuel and Batzner, Jan},
       year   = {2026},
-      note   = {Preprint}
+      eprint = {2612.13623},
+      archivePrefix = {arXiv},
+      primaryClass  = {cs.CL},
+      doi    = {10.48550/arXiv.2612.13623},
+      url    = {https://arxiv.org/abs/2612.13623}
     }
